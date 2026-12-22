@@ -1,0 +1,77 @@
+[
+{
+"periodo": "2023-T1",
+"meios": 6,
+"leitos": 518
+},
+{
+"periodo": "2023-T2",
+"meios": 6,
+"leitos": 554
+},
+{
+"periodo": "2023-T3",
+"meios": 7,
+"leitos": 644
+},
+{
+"periodo": "2023-T4",
+"meios": 9,
+"leitos": 733
+},
+{
+"periodo": "2024-T1",
+"meios": 9,
+"leitos": 733
+},
+{
+"periodo": "2024-T2",
+"meios": 8,
+"leitos": 533
+},
+{
+"periodo": "2024-T3",
+"meios": 6,
+"leitos": 380
+},
+{
+"periodo": "2024-T4",
+"meios": 11,
+"leitos": 1072
+},
+{
+"periodo": "2025-T1",
+"meios": 11,
+"leitos": 1072
+},
+{
+"periodo": "2025-T2",
+"meios": 12,
+"leitos": 1152
+},
+{
+"periodo": "2025-T3",
+"meios": 12,
+"leitos": 1152
+},
+{
+"periodo": "2025-T4",
+"meios": 12,
+"leitos": 1162
+},
+{
+"periodo": "2026-T1",
+"meios": 14,
+"leitos": 1146
+},
+{
+"periodo": "2026-T2",
+"meios": 17,
+"leitos": 1201
+},
+{
+"periodo": "2026-T3",
+"meios": 17,
+"leitos": 1201
+}
+]

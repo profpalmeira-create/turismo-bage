@@ -1,0 +1,92 @@
+[
+{
+"segmento": "Lanchonetes e ambulantes",
+"ativas": 496,
+"mei": 390,
+"ab_ant": 87,
+"ab": 122,
+"bx_ant": 71,
+"bx": 72
+},
+{
+"segmento": "Transporte de passageiros",
+"ativas": 263,
+"mei": 221,
+"ab_ant": 57,
+"ab": 68,
+"bx_ant": 21,
+"bx": 51
+},
+{
+"segmento": "Restaurantes",
+"ativas": 144,
+"mei": 54,
+"ab_ant": 24,
+"ab": 15,
+"bx_ant": 17,
+"bx": 20
+},
+{
+"segmento": "Bares e bebidas",
+"ativas": 100,
+"mei": 67,
+"ab_ant": 15,
+"ab": 19,
+"bx_ant": 15,
+"bx": 14
+},
+{
+"segmento": "Eventos e feiras",
+"ativas": 97,
+"mei": 76,
+"ab_ant": 13,
+"ab": 26,
+"bx_ant": 13,
+"bx": 19
+},
+{
+"segmento": "Cultura e atrações",
+"ativas": 54,
+"mei": 45,
+"ab_ant": 18,
+"ab": 14,
+"bx_ant": 8,
+"bx": 6
+},
+{
+"segmento": "Esporte e lazer",
+"ativas": 51,
+"mei": 21,
+"ab_ant": 6,
+"ab": 2,
+"bx_ant": 6,
+"bx": 6
+},
+{
+"segmento": "Hospedagem",
+"ativas": 42,
+"mei": 15,
+"ab_ant": 2,
+"ab": 4,
+"bx_ant": 0,
+"bx": 0
+},
+{
+"segmento": "Agências e operadoras",
+"ativas": 39,
+"mei": 22,
+"ab_ant": 4,
+"ab": 3,
+"bx_ant": 2,
+"bx": 2
+},
+{
+"segmento": "Locação de veículos",
+"ativas": 4,
+"mei": 0,
+"ab_ant": 1,
+"ab": 0,
+"bx_ant": 1,
+"bx": 1
+}
+]

@@ -1,0 +1,3104 @@
+[
+{
+"mes": "2023-01",
+"segmento": "Todos",
+"aberturas": 16,
+"baixas": 9
+},
+{
+"mes": "2023-02",
+"segmento": "Todos",
+"aberturas": 18,
+"baixas": 8
+},
+{
+"mes": "2023-03",
+"segmento": "Todos",
+"aberturas": 24,
+"baixas": 9
+},
+{
+"mes": "2023-04",
+"segmento": "Todos",
+"aberturas": 15,
+"baixas": 9
+},
+{
+"mes": "2023-05",
+"segmento": "Todos",
+"aberturas": 13,
+"baixas": 11
+},
+{
+"mes": "2023-06",
+"segmento": "Todos",
+"aberturas": 9,
+"baixas": 12
+},
+{
+"mes": "2023-07",
+"segmento": "Todos",
+"aberturas": 14,
+"baixas": 15
+},
+{
+"mes": "2023-08",
+"segmento": "Todos",
+"aberturas": 17,
+"baixas": 10
+},
+{
+"mes": "2023-09",
+"segmento": "Todos",
+"aberturas": 14,
+"baixas": 11
+},
+{
+"mes": "2023-10",
+"segmento": "Todos",
+"aberturas": 17,
+"baixas": 12
+},
+{
+"mes": "2023-11",
+"segmento": "Todos",
+"aberturas": 10,
+"baixas": 14
+},
+{
+"mes": "2023-12",
+"segmento": "Todos",
+"aberturas": 11,
+"baixas": 17
+},
+{
+"mes": "2024-01",
+"segmento": "Todos",
+"aberturas": 21,
+"baixas": 19
+},
+{
+"mes": "2024-02",
+"segmento": "Todos",
+"aberturas": 18,
+"baixas": 10
+},
+{
+"mes": "2024-03",
+"segmento": "Todos",
+"aberturas": 15,
+"baixas": 11
+},
+{
+"mes": "2024-04",
+"segmento": "Todos",
+"aberturas": 21,
+"baixas": 13
+},
+{
+"mes": "2024-05",
+"segmento": "Todos",
+"aberturas": 16,
+"baixas": 10
+},
+{
+"mes": "2024-06",
+"segmento": "Todos",
+"aberturas": 14,
+"baixas": 8
+},
+{
+"mes": "2024-07",
+"segmento": "Todos",
+"aberturas": 10,
+"baixas": 8
+},
+{
+"mes": "2024-08",
+"segmento": "Todos",
+"aberturas": 17,
+"baixas": 12
+},
+{
+"mes": "2024-09",
+"segmento": "Todos",
+"aberturas": 18,
+"baixas": 14
+},
+{
+"mes": "2024-10",
+"segmento": "Todos",
+"aberturas": 18,
+"baixas": 10
+},
+{
+"mes": "2024-11",
+"segmento": "Todos",
+"aberturas": 14,
+"baixas": 12
+},
+{
+"mes": "2024-12",
+"segmento": "Todos",
+"aberturas": 12,
+"baixas": 2
+},
+{
+"mes": "2025-01",
+"segmento": "Todos",
+"aberturas": 38,
+"baixas": 16
+},
+{
+"mes": "2025-02",
+"segmento": "Todos",
+"aberturas": 19,
+"baixas": 8
+},
+{
+"mes": "2025-03",
+"segmento": "Todos",
+"aberturas": 18,
+"baixas": 21
+},
+{
+"mes": "2025-04",
+"segmento": "Todos",
+"aberturas": 12,
+"baixas": 17
+},
+{
+"mes": "2025-05",
+"segmento": "Todos",
+"aberturas": 19,
+"baixas": 17
+},
+{
+"mes": "2025-06",
+"segmento": "Todos",
+"aberturas": 9,
+"baixas": 10
+},
+{
+"mes": "2025-07",
+"segmento": "Todos",
+"aberturas": 25,
+"baixas": 18
+},
+{
+"mes": "2025-08",
+"segmento": "Todos",
+"aberturas": 20,
+"baixas": 9
+},
+{
+"mes": "2025-09",
+"segmento": "Todos",
+"aberturas": 22,
+"baixas": 10
+},
+{
+"mes": "2025-10",
+"segmento": "Todos",
+"aberturas": 22,
+"baixas": 13
+},
+{
+"mes": "2025-11",
+"segmento": "Todos",
+"aberturas": 23,
+"baixas": 15
+},
+{
+"mes": "2025-12",
+"segmento": "Todos",
+"aberturas": 15,
+"baixas": 10
+},
+{
+"mes": "2026-01",
+"segmento": "Todos",
+"aberturas": 29,
+"baixas": 17
+},
+{
+"mes": "2026-02",
+"segmento": "Todos",
+"aberturas": 17,
+"baixas": 13
+},
+{
+"mes": "2026-03",
+"segmento": "Todos",
+"aberturas": 34,
+"baixas": 23
+},
+{
+"mes": "2026-04",
+"segmento": "Todos",
+"aberturas": 16,
+"baixas": 16
+},
+{
+"mes": "2026-05",
+"segmento": "Todos",
+"aberturas": 16,
+"baixas": 22
+},
+{
+"mes": "2026-06",
+"segmento": "Todos",
+"aberturas": 19,
+"baixas": 18
+},
+{
+"mes": "2026-07",
+"segmento": "Todos",
+"aberturas": 21,
+"baixas": 14
+},
+{
+"mes": "2026-08",
+"segmento": "Todos",
+"aberturas": 27,
+"baixas": 21
+},
+{
+"mes": "2026-09",
+"segmento": "Todos",
+"aberturas": 25,
+"baixas": 16
+},
+{
+"mes": "2026-10",
+"segmento": "Todos",
+"aberturas": 29,
+"baixas": 17
+},
+{
+"mes": "2026-11",
+"segmento": "Todos",
+"aberturas": 40,
+"baixas": 14
+},
+{
+"mes": "2023-01",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-02",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-03",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2023-04",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-05",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-06",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-07",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-08",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2023-09",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-10",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2023-11",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-12",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-01",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-02",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-03",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2024-04",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 2
+},
+{
+"mes": "2024-05",
+"segmento": "Agências e operadoras",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2024-06",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-07",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-08",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-09",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-10",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-11",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-12",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-01",
+"segmento": "Agências e operadoras",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-02",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-03",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-04",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-05",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-06",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2025-07",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-08",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-09",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-10",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-11",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-12",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-01",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-02",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-03",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-04",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-05",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-06",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-07",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-08",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-09",
+"segmento": "Agências e operadoras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-10",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-11",
+"segmento": "Agências e operadoras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-01",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2023-02",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 2
+},
+{
+"mes": "2023-03",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2023-04",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2023-05",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-06",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2023-07",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2023-08",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-09",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-10",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2023-11",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-12",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2024-01",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 3
+},
+{
+"mes": "2024-02",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2024-03",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2024-04",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2024-05",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-06",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-07",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-08",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-09",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 2
+},
+{
+"mes": "2024-10",
+"segmento": "Bares e bebidas",
+"aberturas": 3,
+"baixas": 1
+},
+{
+"mes": "2024-11",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2024-12",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2025-01",
+"segmento": "Bares e bebidas",
+"aberturas": 4,
+"baixas": 1
+},
+{
+"mes": "2025-02",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-03",
+"segmento": "Bares e bebidas",
+"aberturas": 3,
+"baixas": 2
+},
+{
+"mes": "2025-04",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 3
+},
+{
+"mes": "2025-05",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 2
+},
+{
+"mes": "2025-06",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-07",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2025-08",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-09",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-10",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2025-11",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 2
+},
+{
+"mes": "2025-12",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2026-01",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2026-02",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 3
+},
+{
+"mes": "2026-03",
+"segmento": "Bares e bebidas",
+"aberturas": 5,
+"baixas": 1
+},
+{
+"mes": "2026-04",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-05",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 4
+},
+{
+"mes": "2026-06",
+"segmento": "Bares e bebidas",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2026-07",
+"segmento": "Bares e bebidas",
+"aberturas": 3,
+"baixas": 2
+},
+{
+"mes": "2026-08",
+"segmento": "Bares e bebidas",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2026-09",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-10",
+"segmento": "Bares e bebidas",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2026-11",
+"segmento": "Bares e bebidas",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-01",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-02",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-03",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-04",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-05",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-06",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-07",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-08",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-09",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-10",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-11",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-12",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-01",
+"segmento": "Cultura e atrações",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2024-02",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2024-03",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-04",
+"segmento": "Cultura e atrações",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2024-05",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2024-06",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-07",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-08",
+"segmento": "Cultura e atrações",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2024-09",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-10",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-11",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-12",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-01",
+"segmento": "Cultura e atrações",
+"aberturas": 4,
+"baixas": 0
+},
+{
+"mes": "2025-02",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-03",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 2
+},
+{
+"mes": "2025-04",
+"segmento": "Cultura e atrações",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2025-05",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2025-06",
+"segmento": "Cultura e atrações",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-07",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2025-08",
+"segmento": "Cultura e atrações",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2025-09",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-10",
+"segmento": "Cultura e atrações",
+"aberturas": 3,
+"baixas": 1
+},
+{
+"mes": "2025-11",
+"segmento": "Cultura e atrações",
+"aberturas": 2,
+"baixas": 2
+},
+{
+"mes": "2025-12",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-01",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-02",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-03",
+"segmento": "Cultura e atrações",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2026-04",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2026-05",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2026-06",
+"segmento": "Cultura e atrações",
+"aberturas": 3,
+"baixas": 1
+},
+{
+"mes": "2026-07",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-08",
+"segmento": "Cultura e atrações",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-09",
+"segmento": "Cultura e atrações",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-10",
+"segmento": "Cultura e atrações",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2026-11",
+"segmento": "Cultura e atrações",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2023-01",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-02",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-03",
+"segmento": "Esporte e lazer",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2023-04",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-05",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-06",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-07",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-08",
+"segmento": "Esporte e lazer",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2023-09",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2023-10",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-11",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-12",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-01",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-02",
+"segmento": "Esporte e lazer",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2024-03",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-04",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-05",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2024-06",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-07",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-08",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-09",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-10",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-11",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-12",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-01",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-02",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-03",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2025-04",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-05",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 3
+},
+{
+"mes": "2025-06",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-07",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-08",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-09",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-10",
+"segmento": "Esporte e lazer",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-11",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-12",
+"segmento": "Esporte e lazer",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2026-01",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-02",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-03",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-04",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2026-05",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-06",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-07",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-08",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-09",
+"segmento": "Esporte e lazer",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-10",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-11",
+"segmento": "Esporte e lazer",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-01",
+"segmento": "Eventos e feiras",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2023-02",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2023-03",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2023-04",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 2
+},
+{
+"mes": "2023-05",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2023-06",
+"segmento": "Eventos e feiras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-07",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2023-08",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-09",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 4
+},
+{
+"mes": "2023-10",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 2
+},
+{
+"mes": "2023-11",
+"segmento": "Eventos e feiras",
+"aberturas": 3,
+"baixas": 3
+},
+{
+"mes": "2023-12",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 3
+},
+{
+"mes": "2024-01",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-02",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2024-03",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2024-04",
+"segmento": "Eventos e feiras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-05",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-06",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 3
+},
+{
+"mes": "2024-07",
+"segmento": "Eventos e feiras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-08",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2024-09",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2024-10",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 2
+},
+{
+"mes": "2024-11",
+"segmento": "Eventos e feiras",
+"aberturas": 4,
+"baixas": 0
+},
+{
+"mes": "2024-12",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2025-01",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2025-02",
+"segmento": "Eventos e feiras",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2025-03",
+"segmento": "Eventos e feiras",
+"aberturas": 0,
+"baixas": 5
+},
+{
+"mes": "2025-04",
+"segmento": "Eventos e feiras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2025-05",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2025-06",
+"segmento": "Eventos e feiras",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-07",
+"segmento": "Eventos e feiras",
+"aberturas": 3,
+"baixas": 2
+},
+{
+"mes": "2025-08",
+"segmento": "Eventos e feiras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2025-09",
+"segmento": "Eventos e feiras",
+"aberturas": 3,
+"baixas": 1
+},
+{
+"mes": "2025-10",
+"segmento": "Eventos e feiras",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2025-11",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-12",
+"segmento": "Eventos e feiras",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2026-01",
+"segmento": "Eventos e feiras",
+"aberturas": 4,
+"baixas": 4
+},
+{
+"mes": "2026-02",
+"segmento": "Eventos e feiras",
+"aberturas": 3,
+"baixas": 2
+},
+{
+"mes": "2026-03",
+"segmento": "Eventos e feiras",
+"aberturas": 4,
+"baixas": 2
+},
+{
+"mes": "2026-04",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2026-05",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 2
+},
+{
+"mes": "2026-06",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 3
+},
+{
+"mes": "2026-07",
+"segmento": "Eventos e feiras",
+"aberturas": 3,
+"baixas": 2
+},
+{
+"mes": "2026-08",
+"segmento": "Eventos e feiras",
+"aberturas": 3,
+"baixas": 1
+},
+{
+"mes": "2026-09",
+"segmento": "Eventos e feiras",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-10",
+"segmento": "Eventos e feiras",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2026-11",
+"segmento": "Eventos e feiras",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2023-01",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-02",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-03",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-04",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-05",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-06",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-07",
+"segmento": "Hospedagem",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2023-08",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-09",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-10",
+"segmento": "Hospedagem",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-11",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-12",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-01",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-02",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-03",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-04",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-05",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-06",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-07",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-08",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-09",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-10",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-11",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-12",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-01",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-02",
+"segmento": "Hospedagem",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-03",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-04",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-05",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-06",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-07",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-08",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-09",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-10",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-11",
+"segmento": "Hospedagem",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-12",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-01",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-02",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-03",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-04",
+"segmento": "Hospedagem",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-05",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-06",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-07",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-08",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-09",
+"segmento": "Hospedagem",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-10",
+"segmento": "Hospedagem",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2026-11",
+"segmento": "Hospedagem",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-01",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 8,
+"baixas": 6
+},
+{
+"mes": "2023-02",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 11,
+"baixas": 2
+},
+{
+"mes": "2023-03",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 11,
+"baixas": 3
+},
+{
+"mes": "2023-04",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 5
+},
+{
+"mes": "2023-05",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 7,
+"baixas": 6
+},
+{
+"mes": "2023-06",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 7
+},
+{
+"mes": "2023-07",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 9
+},
+{
+"mes": "2023-08",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 7
+},
+{
+"mes": "2023-09",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 3
+},
+{
+"mes": "2023-10",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 6
+},
+{
+"mes": "2023-11",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 4,
+"baixas": 9
+},
+{
+"mes": "2023-12",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 4,
+"baixas": 5
+},
+{
+"mes": "2024-01",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 10,
+"baixas": 8
+},
+{
+"mes": "2024-02",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 8,
+"baixas": 5
+},
+{
+"mes": "2024-03",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 7,
+"baixas": 7
+},
+{
+"mes": "2024-04",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 4
+},
+{
+"mes": "2024-05",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 5
+},
+{
+"mes": "2024-06",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 3
+},
+{
+"mes": "2024-07",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 8,
+"baixas": 8
+},
+{
+"mes": "2024-08",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 8,
+"baixas": 4
+},
+{
+"mes": "2024-09",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 3
+},
+{
+"mes": "2024-10",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 5
+},
+{
+"mes": "2024-11",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 5,
+"baixas": 3
+},
+{
+"mes": "2024-12",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 4,
+"baixas": 1
+},
+{
+"mes": "2025-01",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 12,
+"baixas": 7
+},
+{
+"mes": "2025-02",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 14,
+"baixas": 5
+},
+{
+"mes": "2025-03",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 6
+},
+{
+"mes": "2025-04",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 7,
+"baixas": 11
+},
+{
+"mes": "2025-05",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 8,
+"baixas": 3
+},
+{
+"mes": "2025-06",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 2,
+"baixas": 7
+},
+{
+"mes": "2025-07",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 11
+},
+{
+"mes": "2025-08",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 3
+},
+{
+"mes": "2025-09",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 6
+},
+{
+"mes": "2025-10",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 7,
+"baixas": 5
+},
+{
+"mes": "2025-11",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 13,
+"baixas": 7
+},
+{
+"mes": "2025-12",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 7
+},
+{
+"mes": "2026-01",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 12,
+"baixas": 5
+},
+{
+"mes": "2026-02",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 5,
+"baixas": 3
+},
+{
+"mes": "2026-03",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 10,
+"baixas": 8
+},
+{
+"mes": "2026-04",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 9,
+"baixas": 5
+},
+{
+"mes": "2026-05",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 9
+},
+{
+"mes": "2026-06",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 4,
+"baixas": 7
+},
+{
+"mes": "2026-07",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 6,
+"baixas": 3
+},
+{
+"mes": "2026-08",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 11,
+"baixas": 13
+},
+{
+"mes": "2026-09",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 18,
+"baixas": 9
+},
+{
+"mes": "2026-10",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 14,
+"baixas": 4
+},
+{
+"mes": "2026-11",
+"segmento": "Lanchonetes e ambulantes",
+"aberturas": 27,
+"baixas": 6
+},
+{
+"mes": "2023-01",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-02",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-03",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-04",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-05",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-06",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-07",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-08",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-09",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-10",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-11",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-12",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-01",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-02",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-03",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-04",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-05",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2024-06",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-07",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-08",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-09",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-10",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-11",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2024-12",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-01",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-02",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-03",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-04",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-05",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-06",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-07",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-08",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-09",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-10",
+"segmento": "Locação de veículos",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2025-11",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-12",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-01",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-02",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-03",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-04",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-05",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-06",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-07",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-08",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-09",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-10",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2026-11",
+"segmento": "Locação de veículos",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-01",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-02",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-03",
+"segmento": "Restaurantes",
+"aberturas": 4,
+"baixas": 2
+},
+{
+"mes": "2023-04",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2023-05",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2023-06",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 3
+},
+{
+"mes": "2023-07",
+"segmento": "Restaurantes",
+"aberturas": 2,
+"baixas": 2
+},
+{
+"mes": "2023-08",
+"segmento": "Restaurantes",
+"aberturas": 4,
+"baixas": 0
+},
+{
+"mes": "2023-09",
+"segmento": "Restaurantes",
+"aberturas": 3,
+"baixas": 3
+},
+{
+"mes": "2023-10",
+"segmento": "Restaurantes",
+"aberturas": 4,
+"baixas": 1
+},
+{
+"mes": "2023-11",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-12",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2024-01",
+"segmento": "Restaurantes",
+"aberturas": 4,
+"baixas": 2
+},
+{
+"mes": "2024-02",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2024-03",
+"segmento": "Restaurantes",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2024-04",
+"segmento": "Restaurantes",
+"aberturas": 3,
+"baixas": 5
+},
+{
+"mes": "2024-05",
+"segmento": "Restaurantes",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2024-06",
+"segmento": "Restaurantes",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2024-07",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-08",
+"segmento": "Restaurantes",
+"aberturas": 2,
+"baixas": 4
+},
+{
+"mes": "2024-09",
+"segmento": "Restaurantes",
+"aberturas": 4,
+"baixas": 5
+},
+{
+"mes": "2024-10",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-11",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 4
+},
+{
+"mes": "2024-12",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2025-01",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 2
+},
+{
+"mes": "2025-02",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-03",
+"segmento": "Restaurantes",
+"aberturas": 3,
+"baixas": 1
+},
+{
+"mes": "2025-04",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2025-05",
+"segmento": "Restaurantes",
+"aberturas": 4,
+"baixas": 5
+},
+{
+"mes": "2025-06",
+"segmento": "Restaurantes",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-07",
+"segmento": "Restaurantes",
+"aberturas": 4,
+"baixas": 2
+},
+{
+"mes": "2025-08",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 0
+},
+{
+"mes": "2025-09",
+"segmento": "Restaurantes",
+"aberturas": 6,
+"baixas": 1
+},
+{
+"mes": "2025-10",
+"segmento": "Restaurantes",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-11",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 3
+},
+{
+"mes": "2025-12",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2026-01",
+"segmento": "Restaurantes",
+"aberturas": 2,
+"baixas": 3
+},
+{
+"mes": "2026-02",
+"segmento": "Restaurantes",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2026-03",
+"segmento": "Restaurantes",
+"aberturas": 4,
+"baixas": 3
+},
+{
+"mes": "2026-04",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 3
+},
+{
+"mes": "2026-05",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 3
+},
+{
+"mes": "2026-06",
+"segmento": "Restaurantes",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2026-07",
+"segmento": "Restaurantes",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2026-08",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 2
+},
+{
+"mes": "2026-09",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-10",
+"segmento": "Restaurantes",
+"aberturas": 1,
+"baixas": 2
+},
+{
+"mes": "2026-11",
+"segmento": "Restaurantes",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-01",
+"segmento": "Transporte de passageiros",
+"aberturas": 3,
+"baixas": 1
+},
+{
+"mes": "2023-02",
+"segmento": "Transporte de passageiros",
+"aberturas": 3,
+"baixas": 3
+},
+{
+"mes": "2023-03",
+"segmento": "Transporte de passageiros",
+"aberturas": 3,
+"baixas": 1
+},
+{
+"mes": "2023-04",
+"segmento": "Transporte de passageiros",
+"aberturas": 5,
+"baixas": 1
+},
+{
+"mes": "2023-05",
+"segmento": "Transporte de passageiros",
+"aberturas": 3,
+"baixas": 2
+},
+{
+"mes": "2023-06",
+"segmento": "Transporte de passageiros",
+"aberturas": 0,
+"baixas": 1
+},
+{
+"mes": "2023-07",
+"segmento": "Transporte de passageiros",
+"aberturas": 0,
+"baixas": 2
+},
+{
+"mes": "2023-08",
+"segmento": "Transporte de passageiros",
+"aberturas": 2,
+"baixas": 2
+},
+{
+"mes": "2023-09",
+"segmento": "Transporte de passageiros",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2023-10",
+"segmento": "Transporte de passageiros",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2023-11",
+"segmento": "Transporte de passageiros",
+"aberturas": 1,
+"baixas": 1
+},
+{
+"mes": "2023-12",
+"segmento": "Transporte de passageiros",
+"aberturas": 5,
+"baixas": 4
+},
+{
+"mes": "2024-01",
+"segmento": "Transporte de passageiros",
+"aberturas": 4,
+"baixas": 4
+},
+{
+"mes": "2024-02",
+"segmento": "Transporte de passageiros",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2024-03",
+"segmento": "Transporte de passageiros",
+"aberturas": 1,
+"baixas": 2
+},
+{
+"mes": "2024-04",
+"segmento": "Transporte de passageiros",
+"aberturas": 5,
+"baixas": 1
+},
+{
+"mes": "2024-05",
+"segmento": "Transporte de passageiros",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2024-06",
+"segmento": "Transporte de passageiros",
+"aberturas": 4,
+"baixas": 0
+},
+{
+"mes": "2024-07",
+"segmento": "Transporte de passageiros",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2024-08",
+"segmento": "Transporte de passageiros",
+"aberturas": 3,
+"baixas": 0
+},
+{
+"mes": "2024-09",
+"segmento": "Transporte de passageiros",
+"aberturas": 4,
+"baixas": 3
+},
+{
+"mes": "2024-10",
+"segmento": "Transporte de passageiros",
+"aberturas": 6,
+"baixas": 2
+},
+{
+"mes": "2024-11",
+"segmento": "Transporte de passageiros",
+"aberturas": 3,
+"baixas": 2
+},
+{
+"mes": "2024-12",
+"segmento": "Transporte de passageiros",
+"aberturas": 2,
+"baixas": 0
+},
+{
+"mes": "2025-01",
+"segmento": "Transporte de passageiros",
+"aberturas": 12,
+"baixas": 5
+},
+{
+"mes": "2025-02",
+"segmento": "Transporte de passageiros",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-03",
+"segmento": "Transporte de passageiros",
+"aberturas": 5,
+"baixas": 3
+},
+{
+"mes": "2025-04",
+"segmento": "Transporte de passageiros",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-05",
+"segmento": "Transporte de passageiros",
+"aberturas": 4,
+"baixas": 2
+},
+{
+"mes": "2025-06",
+"segmento": "Transporte de passageiros",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2025-07",
+"segmento": "Transporte de passageiros",
+"aberturas": 12,
+"baixas": 1
+},
+{
+"mes": "2025-08",
+"segmento": "Transporte de passageiros",
+"aberturas": 9,
+"baixas": 4
+},
+{
+"mes": "2025-09",
+"segmento": "Transporte de passageiros",
+"aberturas": 5,
+"baixas": 1
+},
+{
+"mes": "2025-10",
+"segmento": "Transporte de passageiros",
+"aberturas": 3,
+"baixas": 2
+},
+{
+"mes": "2025-11",
+"segmento": "Transporte de passageiros",
+"aberturas": 2,
+"baixas": 1
+},
+{
+"mes": "2025-12",
+"segmento": "Transporte de passageiros",
+"aberturas": 1,
+"baixas": 0
+},
+{
+"mes": "2026-01",
+"segmento": "Transporte de passageiros",
+"aberturas": 8,
+"baixas": 2
+},
+{
+"mes": "2026-02",
+"segmento": "Transporte de passageiros",
+"aberturas": 5,
+"baixas": 4
+},
+{
+"mes": "2026-03",
+"segmento": "Transporte de passageiros",
+"aberturas": 8,
+"baixas": 7
+},
+{
+"mes": "2026-04",
+"segmento": "Transporte de passageiros",
+"aberturas": 3,
+"baixas": 3
+},
+{
+"mes": "2026-05",
+"segmento": "Transporte de passageiros",
+"aberturas": 5,
+"baixas": 3
+},
+{
+"mes": "2026-06",
+"segmento": "Transporte de passageiros",
+"aberturas": 7,
+"baixas": 4
+},
+{
+"mes": "2026-07",
+"segmento": "Transporte de passageiros",
+"aberturas": 6,
+"baixas": 6
+},
+{
+"mes": "2026-08",
+"segmento": "Transporte de passageiros",
+"aberturas": 7,
+"baixas": 4
+},
+{
+"mes": "2026-09",
+"segmento": "Transporte de passageiros",
+"aberturas": 4,
+"baixas": 5
+},
+{
+"mes": "2026-10",
+"segmento": "Transporte de passageiros",
+"aberturas": 7,
+"baixas": 9
+},
+{
+"mes": "2026-11",
+"segmento": "Transporte de passageiros",
+"aberturas": 8,
+"baixas": 4
+}
+]

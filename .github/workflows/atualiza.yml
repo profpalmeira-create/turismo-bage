@@ -1,0 +1,36 @@
+name: Atualizar dados e publicar o site
+on:
+  schedule: [{cron: "17 9 * * 2"}]   # tercas; bases ja processadas nao sao baixadas de novo
+  workflow_dispatch:
+  push: {branches: [main], paths: ["site/**", "coleta/**", ".github/workflows/**"]}
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: {group: site, cancel-in-progress: false}
+jobs:
+  coleta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    environment: {name: github-pages, url: "${{ steps.p.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt && sudo apt-get update -q && sudo apt-get install -yq p7zip-full unzip
+      # cada fonte falha sozinha: se uma cair, o site mantem o ultimo dado dela
+      - {name: IBGE, id: ibge, continue-on-error: true, run: python coleta/ibge.py}
+      - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py}
+      - {name: Novo Caged, id: caged, continue-on-error: true, run: python coleta/caged.py}
+      - {name: Receita Federal, id: cnpj, continue-on-error: true, run: python coleta/cnpj.py}
+      - name: Guardar dados novos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || { git commit -m "Atualiza dados"; git pull --rebase origin main; git push; }
+      - uses: actions/upload-pages-artifact@v5
+        with: {path: site}
+      - {id: p, uses: actions/deploy-pages@v5}
+      - name: Avisar se alguma fonte falhou
+        if: ${{ contains(fromJSON('["failure"]'), steps.ibge.outcome) || steps.cadastur.outcome == 'failure' || steps.caged.outcome == 'failure' || steps.cnpj.outcome == 'failure' }}
+        run: |
+          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}"
+          exit 1
