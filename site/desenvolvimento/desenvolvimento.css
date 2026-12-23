@@ -1,0 +1,5 @@
+.topo.des{background:#1f3d4f}@media(prefers-color-scheme:dark){.topo.des{background:#182f3d}}
+.topo.des .lead,.topo.des .marca,.topo.des .kp dt{color:#bfd3dc}
+#tb-reg th,#tb-reg td{white-space:nowrap}#tb-reg th{white-space:normal}#tb-reg tr.rs td{font-weight:600;border-bottom:0}#tb-reg tr.g td{padding-top:16px;font-size:13px;color:var(--suave);font-weight:600}
+table.esq th,table.esq td{text-align:left}
+#tb-f td:nth-child(2),#tb-f td:nth-child(3),#tb-f td:nth-child(5){white-space:nowrap}

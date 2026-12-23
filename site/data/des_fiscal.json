@@ -1,0 +1,3114 @@
+{
+"ano": "2025",
+"linhas": {
+"Aceguá": {
+"2018": {
+"corrente": 26905744,
+"propria": 2148643,
+"transf": 24557048,
+"pop": 4759,
+"pessoal": 15161207,
+"invest": 344687,
+"despesa": 24645481
+},
+"2019": {
+"corrente": 29065650,
+"propria": 2792692,
+"transf": 25958354,
+"pop": 4858,
+"pessoal": 16088663,
+"invest": 600023,
+"despesa": 27192836
+},
+"2020": {
+"corrente": 31487565,
+"propria": 3197248,
+"transf": 28042924,
+"pop": 4901,
+"pessoal": 16843291,
+"invest": 1102601,
+"despesa": 28176000
+},
+"2021": {
+"corrente": 39034034,
+"propria": 4675474,
+"transf": 33676702,
+"pop": 4942,
+"pessoal": 17966791,
+"invest": 458201,
+"despesa": 29328525
+},
+"2022": {
+"corrente": 43400776,
+"propria": 4314560,
+"transf": 34495198,
+"pop": 4981,
+"pessoal": 22758057,
+"invest": 2341428,
+"despesa": 38296625
+},
+"2023": {
+"corrente": 46906113,
+"propria": 4509948,
+"transf": 40042854,
+"pop": 4981,
+"pessoal": 25480983,
+"invest": 2480373,
+"despesa": 46342799
+},
+"2024": {
+"corrente": 53638619,
+"propria": 6298674,
+"transf": 45074009,
+"pop": 4156,
+"pessoal": 29028275,
+"invest": 3781240,
+"despesa": 58006327
+},
+"2025": {
+"corrente": 58662945,
+"propria": 6576571,
+"transf": 47840075,
+"pop": 4156,
+"pessoal": 30175168,
+"invest": 1629611,
+"despesa": 56465988
+}
+},
+"Bagé": {
+"2018": {
+"corrente": 334587306,
+"propria": 73009397,
+"transf": 191829758,
+"pop": 121986,
+"pessoal": 253079051,
+"invest": 11534489,
+"despesa": 381239198
+},
+"2019": {
+"corrente": 368563809,
+"propria": 83648746,
+"transf": 202330115,
+"pop": 120943,
+"pessoal": 272128033,
+"invest": 8396051,
+"despesa": 408420620
+},
+"2020": {
+"corrente": 360850413,
+"propria": 80690010,
+"transf": 216272013,
+"pop": 121143,
+"pessoal": 288469137,
+"invest": 6489674,
+"despesa": 422289225
+},
+"2021": {
+"corrente": 464018603,
+"propria": 105672512,
+"transf": 250815764,
+"pop": 121335,
+"pessoal": 311949886,
+"invest": 7178624,
+"despesa": 460128826
+},
+"2022": {
+"corrente": 467142299,
+"propria": 119748692,
+"transf": 265677250,
+"pop": 121518,
+"pessoal": 338971578,
+"invest": 38740054,
+"despesa": 560125492
+},
+"2023": {
+"corrente": 512933789,
+"propria": 132355088,
+"transf": 285667994,
+"pop": 121518,
+"pessoal": 397343493,
+"invest": 14775258,
+"despesa": 622819360
+},
+"2024": {
+"corrente": 571026093,
+"propria": 140143961,
+"transf": 324091615,
+"pop": 113173,
+"pessoal": 451176152,
+"invest": 11148910,
+"despesa": 681762964
+},
+"2025": {
+"corrente": 621025446,
+"propria": 154630053,
+"transf": 346970110,
+"pop": 113173,
+"pessoal": 437792040,
+"invest": 27577233,
+"despesa": 701633450
+}
+},
+"Caçapava do Sul": {
+"2018": {
+"corrente": 90951107,
+"propria": 10630076,
+"transf": 69352843,
+"pop": 34644,
+"pessoal": 70980566,
+"invest": 2021499,
+"despesa": 105365057
+},
+"2019": {
+"corrente": 101841900,
+"propria": 12632988,
+"transf": 76367646,
+"pop": 33702,
+"pessoal": 79379700,
+"invest": 2617092,
+"despesa": 115498480
+},
+"2020": {
+"corrente": 111554903,
+"propria": 10755923,
+"transf": 85953621,
+"pop": 33624,
+"pessoal": 88992082,
+"invest": 5200398,
+"despesa": 123602664
+},
+"2021": {
+"corrente": 125445278,
+"propria": 14496960,
+"transf": 98215493,
+"pop": 33548,
+"pessoal": 98026986,
+"invest": 1840209,
+"despesa": 139225135
+},
+"2022": {
+"corrente": 142751932,
+"propria": 19130608,
+"transf": 104458712,
+"pop": 33476,
+"pessoal": 131992084,
+"invest": 7669898,
+"despesa": 179725432
+},
+"2023": {
+"corrente": 161637151,
+"propria": 21525240,
+"transf": 111208022,
+"pop": 33476,
+"pessoal": 150449546,
+"invest": 4785423,
+"despesa": 200761752
+},
+"2024": {
+"corrente": 169681720,
+"propria": 22863828,
+"transf": 123919934,
+"pop": 32447,
+"pessoal": 139646721,
+"invest": 4035095,
+"despesa": 202905843
+},
+"2025": {
+"corrente": 185661894,
+"propria": 24800281,
+"transf": 132453221,
+"pop": 32447,
+"pessoal": 140133931,
+"invest": 10631831,
+"despesa": 225548072
+}
+},
+"Candiota": {
+"2018": {
+"corrente": 71077373,
+"propria": 27270699,
+"transf": 30479475,
+"pop": 9362,
+"pessoal": 35287259,
+"invest": 711053,
+"despesa": 57756383
+},
+"2019": {
+"corrente": 78766508,
+"propria": 25744049,
+"transf": 35007123,
+"pop": 9519,
+"pessoal": 37385749,
+"invest": 2572630,
+"despesa": 68735259
+},
+"2020": {
+"corrente": 67528462,
+"propria": 19371240,
+"transf": 35333657,
+"pop": 9584,
+"pessoal": 37082320,
+"invest": 1950445,
+"despesa": 68327638
+},
+"2021": {
+"corrente": 85419387,
+"propria": 26890269,
+"transf": 44704770,
+"pop": 9647,
+"pessoal": 41349417,
+"invest": 301851,
+"despesa": 72627265
+},
+"2022": {
+"corrente": 100544733,
+"propria": 27680798,
+"transf": 72066457,
+"pop": 9707,
+"pessoal": 45464761,
+"invest": 1872771,
+"despesa": 101014731
+},
+"2023": {
+"corrente": 91043882,
+"propria": 20581695,
+"transf": 57442681,
+"pop": 9707,
+"pessoal": 53711178,
+"invest": 1753002,
+"despesa": 98735303
+},
+"2024": {
+"corrente": 107410281,
+"propria": 24022481,
+"transf": 70733371,
+"pop": 10418,
+"pessoal": 60963533,
+"invest": 2854071,
+"despesa": 112073053
+},
+"2025": {
+"corrente": 132293294,
+"propria": 29702041,
+"transf": 82185765,
+"pop": 10418,
+"pessoal": 65811998,
+"invest": 6229843,
+"despesa": 123305436
+}
+},
+"Dom Pedrito": {
+"2018": {
+"corrente": 111225397,
+"propria": 15205768,
+"transf": 81876044,
+"pop": 39853,
+"pessoal": 74838053,
+"invest": 1135247,
+"despesa": 108783793
+},
+"2019": {
+"corrente": 127298349,
+"propria": 13658441,
+"transf": 91534945,
+"pop": 38589,
+"pessoal": 82046770,
+"invest": 5069653,
+"despesa": 122352909
+},
+"2020": {
+"corrente": 130366867,
+"propria": 14023469,
+"transf": 101163362,
+"pop": 38461,
+"pessoal": 90343391,
+"invest": 6375738,
+"despesa": 129932314
+},
+"2021": {
+"corrente": 145807777,
+"propria": 18059429,
+"transf": 115942567,
+"pop": 38339,
+"pessoal": 93220017,
+"invest": 4824064,
+"despesa": 141956949
+},
+"2022": {
+"corrente": 173643251,
+"propria": 23891505,
+"transf": 124453684,
+"pop": 38222,
+"pessoal": 112104799,
+"invest": 5486202,
+"despesa": 174319774
+},
+"2023": {
+"corrente": 206779411,
+"propria": 27527134,
+"transf": 141616452,
+"pop": 38222,
+"pessoal": 114136505,
+"invest": 10016248,
+"despesa": 194661659
+},
+"2024": {
+"corrente": 217878182,
+"propria": 27989660,
+"transf": 154941131,
+"pop": 36559,
+"pessoal": 126060148,
+"invest": 12814524,
+"despesa": 217821837
+},
+"2025": {
+"corrente": 243223308,
+"propria": 31314813,
+"transf": 161492627,
+"pop": 36559,
+"pessoal": 136697219,
+"invest": 11073455,
+"despesa": 239572263
+}
+},
+"Hulha Negra": {
+"2018": {
+"corrente": 21642959,
+"propria": 1682661,
+"transf": 19600518,
+"pop": 6561,
+"pessoal": 12487873,
+"invest": 1172422,
+"despesa": 22783442
+},
+"2019": {
+"corrente": 24125675,
+"propria": 1971230,
+"transf": 21868974,
+"pop": 6714,
+"pessoal": 12899964,
+"invest": 1332718,
+"despesa": 24208429
+},
+"2020": {
+"corrente": 25566239,
+"propria": 1764266,
+"transf": 23382172,
+"pop": 6776,
+"pessoal": 13317309,
+"invest": 1560667,
+"despesa": 24496548
+},
+"2021": {
+"corrente": 30666684,
+"propria": 2196853,
+"transf": 28056412,
+"pop": 6836,
+"pessoal": 13792926,
+"invest": 1913497,
+"despesa": 27331266
+},
+"2022": {
+"corrente": 37114321,
+"propria": 2819664,
+"transf": 33071707,
+"pop": 6894,
+"pessoal": 16958144,
+"invest": 7480063,
+"despesa": 40194926
+},
+"2023": {
+"corrente": 39813014,
+"propria": 3247101,
+"transf": 35207558,
+"pop": 6894,
+"pessoal": 18577327,
+"invest": 4132822,
+"despesa": 39232392
+},
+"2024": {
+"corrente": 43810843,
+"propria": 3407499,
+"transf": 37758588,
+"pop": 5851,
+"pessoal": 19977869,
+"invest": 4172369,
+"despesa": 42824099
+},
+"2025": {
+"corrente": 47757803,
+"propria": 4567554,
+"transf": 41353222,
+"pop": 5851,
+"pessoal": 23040067,
+"invest": 2941046,
+"despesa": 44350077
+}
+},
+"Lavras do Sul": {
+"2018": {
+"corrente": 35344847,
+"propria": 4922573,
+"transf": 23910360,
+"pop": 7820,
+"pessoal": 22819436,
+"invest": 465475,
+"despesa": 33862331
+},
+"2019": {
+"corrente": 36128191,
+"propria": 5261385,
+"transf": 25197682,
+"pop": 7516,
+"pessoal": 24362661,
+"invest": 911686,
+"despesa": 38805859
+},
+"2020": {
+"corrente": 40839086,
+"propria": 5849484,
+"transf": 28585095,
+"pop": 7480,
+"pessoal": 26584510,
+"invest": 512417,
+"despesa": 38217360
+},
+"2021": {
+"corrente": 49619908,
+"propria": 7475367,
+"transf": 35893859,
+"pop": 7444,
+"pessoal": 28130954,
+"invest": 1553731,
+"despesa": 43700181
+},
+"2022": {
+"corrente": 57176966,
+"propria": 9446259,
+"transf": 36608736,
+"pop": 7410,
+"pessoal": 34572811,
+"invest": 3853792,
+"despesa": 57322183
+},
+"2023": {
+"corrente": 64640470,
+"propria": 9967405,
+"transf": 39780637,
+"pop": 7410,
+"pessoal": 35652599,
+"invest": 2351604,
+"despesa": 60731500
+},
+"2024": {
+"corrente": 63850843,
+"propria": 6677608,
+"transf": 45642422,
+"pop": 7458,
+"pessoal": 38593402,
+"invest": 2857205,
+"despesa": 66737890
+},
+"2025": {
+"corrente": 73189458,
+"propria": 7299742,
+"transf": 49608409,
+"pop": 7458,
+"pessoal": 43376530,
+"invest": 3195182,
+"despesa": 74868500
+}
+},
+"Alegrete": {
+"2018": {
+"corrente": 227070913,
+"propria": 38606128,
+"transf": 157246132,
+"pop": 78244,
+"pessoal": 134196420,
+"invest": 9535497,
+"despesa": 187295445
+},
+"2019": {
+"corrente": 224423781,
+"propria": 42106320,
+"transf": 147101120,
+"pop": 74173,
+"pessoal": 165691247,
+"invest": 14229318,
+"despesa": 236263372
+},
+"2020": {
+"corrente": 222537723,
+"propria": 44027241,
+"transf": 163610671,
+"pop": 73589,
+"pessoal": 176762522,
+"invest": 14395393,
+"despesa": 243255129
+},
+"2021": {
+"corrente": 263434371,
+"propria": 50840838,
+"transf": 190836827,
+"pop": 73028,
+"pessoal": 174985924,
+"invest": 6913510,
+"despesa": 251420763
+},
+"2022": {
+"corrente": 296846287,
+"propria": 60505447,
+"transf": 198087039,
+"pop": 72493,
+"pessoal": 185245639,
+"invest": 29977233,
+"despesa": 320360385
+},
+"2023": {
+"corrente": 328419848,
+"propria": 46970050,
+"transf": 227203509,
+"pop": 72493,
+"pessoal": 213298792,
+"invest": 26722314,
+"despesa": 355643811
+},
+"2024": {
+"corrente": 346918243,
+"propria": 66408285,
+"transf": 231759069,
+"pop": 71945,
+"pessoal": 218946625,
+"invest": 22265848,
+"despesa": 377835322
+},
+"2025": {
+"corrente": 361085819,
+"propria": 73097662,
+"transf": 244791239,
+"pop": 71945,
+"pessoal": 244923895,
+"invest": 15763619,
+"despesa": 425895226
+}
+},
+"Barra do Quaraí": {
+"2018": {
+"corrente": 20539010,
+"propria": 1942263,
+"transf": 18516120,
+"pop": 4212,
+"pessoal": 11675138,
+"invest": 200337,
+"despesa": 19841151
+},
+"2019": {
+"corrente": 22130020,
+"propria": 1277005,
+"transf": 20623216,
+"pop": 4202,
+"pessoal": 11627606,
+"invest": 494238,
+"despesa": 20537119
+},
+"2020": {
+"corrente": 25330886,
+"propria": 2644060,
+"transf": 22543045,
+"pop": 4215,
+"pessoal": 14589366,
+"invest": 345552,
+"despesa": 23611268
+},
+"2021": {
+"corrente": 26913020,
+"propria": 1509047,
+"transf": 25160318,
+"pop": 4227,
+"pessoal": 14147247,
+"invest": 34254,
+"despesa": 23105279
+},
+"2022": {
+"corrente": 31400369,
+"propria": 1499662,
+"transf": 28605634,
+"pop": 4238,
+"pessoal": 14928155,
+"invest": 1623428,
+"despesa": 26383504
+},
+"2023": {
+"corrente": 35175706,
+"propria": 3363223,
+"transf": 30579691,
+"pop": 4238,
+"pessoal": 17951071,
+"invest": 744733,
+"despesa": 31813070
+},
+"2024": {
+"corrente": 37767895,
+"propria": 2108953,
+"transf": 33680338,
+"pop": 4053,
+"pessoal": 16932776,
+"invest": 2467151,
+"despesa": 31848306
+},
+"2025": {
+"corrente": 41891948,
+"propria": 3630020,
+"transf": 35316270,
+"pop": 4053,
+"pessoal": 19223908,
+"invest": 1359928,
+"despesa": 35458641
+}
+},
+"Itacurubi": {
+"2018": {
+"corrente": 16158540,
+"propria": 1245780,
+"transf": 14014606,
+"pop": 3552,
+"pessoal": 8921633,
+"invest": 747112,
+"despesa": 15716914
+},
+"2019": {
+"corrente": 17703863,
+"propria": 1610561,
+"transf": 15304758,
+"pop": 3470,
+"pessoal": 9410956,
+"invest": 899686,
+"despesa": 16484082
+},
+"2020": {
+"corrente": 19017065,
+"propria": 1533378,
+"transf": 16576663,
+"pop": 3465,
+"pessoal": 9806965,
+"invest": 1253998,
+"despesa": 17128605
+},
+"2021": {
+"corrente": 23454413,
+"propria": 1056489,
+"transf": 21035667,
+"pop": 3460,
+"pessoal": 9618824,
+"invest": 2364912,
+"despesa": 20475370
+},
+"2022": {
+"corrente": 27903575,
+"propria": 1815001,
+"transf": 23863676,
+"pop": 3456,
+"pessoal": 12436100,
+"invest": 4380562,
+"despesa": 29338130
+},
+"2023": {
+"corrente": 31065789,
+"propria": 1815280,
+"transf": 27251019,
+"pop": 3456,
+"pessoal": 14175287,
+"invest": 2244086,
+"despesa": 30011901
+},
+"2024": {
+"corrente": 34817843,
+"propria": 2375664,
+"transf": 30353383,
+"pop": 2995,
+"pessoal": 14851104,
+"invest": 3462285,
+"despesa": 33447895
+},
+"2025": {
+"corrente": 37458321,
+"propria": 2298142,
+"transf": 32595901,
+"pop": 2995,
+"pessoal": 17803268,
+"invest": 2725815,
+"despesa": 37170819
+}
+},
+"Itaqui": {
+"2018": {
+"corrente": 114687319,
+"propria": 15785075,
+"transf": 87564173,
+"pop": 39049,
+"pessoal": 93105434,
+"invest": 4451267,
+"despesa": 127169131
+},
+"2019": {
+"corrente": 124925303,
+"propria": 16586257,
+"transf": 94448451,
+"pop": 37757,
+"pessoal": 105952007,
+"invest": 1361532,
+"despesa": 140680420
+},
+"2020": {
+"corrente": 131729647,
+"propria": 18899042,
+"transf": 99368879,
+"pop": 37620,
+"pessoal": 115176374,
+"invest": 1634817,
+"despesa": 151559155
+},
+"2021": {
+"corrente": 147531255,
+"propria": 24113312,
+"transf": 112382913,
+"pop": 37489,
+"pessoal": 111136631,
+"invest": 1031967,
+"despesa": 148015526
+},
+"2022": {
+"corrente": 165686785,
+"propria": 23473528,
+"transf": 122699485,
+"pop": 37363,
+"pessoal": 125638161,
+"invest": 9726788,
+"despesa": 175304934
+},
+"2023": {
+"corrente": 191457983,
+"propria": 28148564,
+"transf": 132751045,
+"pop": 37363,
+"pessoal": 123460912,
+"invest": 5181024,
+"despesa": 181196771
+},
+"2024": {
+"corrente": 200801625,
+"propria": 29732345,
+"transf": 141834055,
+"pop": 35408,
+"pessoal": 127841249,
+"invest": 24411221,
+"despesa": 212358676
+},
+"2025": {
+"corrente": 212805995,
+"propria": 32764474,
+"transf": 144924932,
+"pop": 35408,
+"pessoal": 138948877,
+"invest": 8031735,
+"despesa": 221264275
+}
+},
+"Maçambará": {
+"2018": {
+"corrente": 24019379,
+"propria": 1405220,
+"transf": 22306137,
+"pop": 4814,
+"pessoal": 12049885,
+"invest": 1748084,
+"despesa": 21309850
+},
+"2019": {
+"corrente": 26247840,
+"propria": 1943174,
+"transf": 23770099,
+"pop": 4613,
+"pessoal": 15285093,
+"invest": 5196065,
+"despesa": 29120375
+},
+"2020": {
+"corrente": 28101109,
+"propria": 1889609,
+"transf": 25852374,
+"pop": 4587,
+"pessoal": 17306503,
+"invest": 1881609,
+"despesa": 26492640
+},
+"2021": {
+"corrente": 34990813,
+"propria": 3159773,
+"transf": 31160337,
+"pop": 4562,
+"pessoal": 16279673,
+"invest": 4169167,
+"despesa": 29262950
+},
+"2022": {
+"corrente": 39499089,
+"propria": 2333126,
+"transf": 34971254,
+"pop": 4539,
+"pessoal": 18123767,
+"invest": 5174425,
+"despesa": 37877562
+},
+"2023": {
+"corrente": 44336194,
+"propria": 3378567,
+"transf": 39071852,
+"pop": 4539,
+"pessoal": 22387200,
+"invest": 5702096,
+"despesa": 45335594
+},
+"2024": {
+"corrente": 44215204,
+"propria": 3420717,
+"transf": 39569054,
+"pop": 4427,
+"pessoal": 22997920,
+"invest": 4089977,
+"despesa": 45615959
+},
+"2025": {
+"corrente": 46720830,
+"propria": 2858209,
+"transf": 42745067,
+"pop": 4427,
+"pessoal": 25077778,
+"invest": 757317,
+"despesa": 46121301
+}
+},
+"Manoel Viana": {
+"2018": {
+"corrente": 23357545,
+"propria": 2343315,
+"transf": 20513287,
+"pop": 7372,
+"pessoal": 13915918,
+"invest": 676814,
+"despesa": 22033212
+},
+"2019": {
+"corrente": 27992971,
+"propria": 2669452,
+"transf": 24873486,
+"pop": 7291,
+"pessoal": 15232982,
+"invest": 1647417,
+"despesa": 25049296
+},
+"2020": {
+"corrente": 27907452,
+"propria": 2975406,
+"transf": 23529741,
+"pop": 7299,
+"pessoal": 16899289,
+"invest": 2609549,
+"despesa": 26506413
+},
+"2021": {
+"corrente": 32841289,
+"propria": 3515268,
+"transf": 28361977,
+"pop": 7307,
+"pessoal": 17551965,
+"invest": 1037649,
+"despesa": 26724780
+},
+"2022": {
+"corrente": 36585264,
+"propria": 3430981,
+"transf": 31227038,
+"pop": 7315,
+"pessoal": 19363472,
+"invest": 4541608,
+"despesa": 34418523
+},
+"2023": {
+"corrente": 43670880,
+"propria": 5651584,
+"transf": 35272046,
+"pop": 7315,
+"pessoal": 20343706,
+"invest": 4557543,
+"despesa": 36844883
+},
+"2024": {
+"corrente": 46503329,
+"propria": 4421489,
+"transf": 38911933,
+"pop": 6732,
+"pessoal": 20658877,
+"invest": 10317014,
+"despesa": 47845598
+},
+"2025": {
+"corrente": 46997911,
+"propria": 6317765,
+"transf": 37781169,
+"pop": 6732,
+"pessoal": 26343178,
+"invest": 4138822,
+"despesa": 49300648
+}
+},
+"Quaraí": {
+"2018": {
+"corrente": 53297080,
+"propria": 5398882,
+"transf": 46851731,
+"pop": 23532,
+"pessoal": 23546817,
+"invest": 2519879,
+"despesa": 53701335
+},
+"2019": {
+"corrente": 57574000,
+"propria": 6225378,
+"transf": 49402255,
+"pop": 22771,
+"pessoal": 24723377,
+"invest": 2001403,
+"despesa": 57867757
+},
+"2020": {
+"corrente": 66714624,
+"propria": 7170186,
+"transf": 58136766,
+"pop": 22687,
+"pessoal": 27954764,
+"invest": 5747071,
+"despesa": 66246194
+},
+"2021": {
+"corrente": 77157774,
+"propria": 6415930,
+"transf": 69193848,
+"pop": 22607,
+"pessoal": 29939036,
+"invest": 1814756,
+"despesa": 66744626
+},
+"2022": {
+"corrente": 83693152,
+"propria": 7008857,
+"transf": 73575098,
+"pop": 22531,
+"pessoal": 39611878,
+"invest": 8027067,
+"despesa": 93506886
+},
+"2023": {
+"corrente": 97730507,
+"propria": 10994594,
+"transf": 82806350,
+"pop": 22531,
+"pessoal": 43473678,
+"invest": 3648202,
+"despesa": 98477366
+},
+"2024": {
+"corrente": 108293327,
+"propria": 10824574,
+"transf": 94022860,
+"pop": 23475,
+"pessoal": 49108070,
+"invest": 4256169,
+"despesa": 106733820
+},
+"2025": {
+"corrente": 127404367,
+"propria": 10926990,
+"transf": 109481355,
+"pop": 23475,
+"pessoal": 53367113,
+"invest": 6412388,
+"despesa": 121938102
+}
+},
+"Rosário do Sul": {
+"2018": {
+"corrente": 91612353,
+"propria": 9457902,
+"transf": 69284514,
+"pop": 40750,
+"pessoal": 59173863,
+"invest": 2510507,
+"despesa": 90438092
+},
+"2019": {
+"corrente": 99607567,
+"propria": 11033635,
+"transf": 73559095,
+"pop": 39535,
+"pessoal": 62773913,
+"invest": 2225395,
+"despesa": 97693538
+},
+"2020": {
+"corrente": 110922572,
+"propria": 11055719,
+"transf": 81857066,
+"pop": 39422,
+"pessoal": 69764443,
+"invest": 6974197,
+"despesa": 112034354
+},
+"2021": {
+"corrente": 120897223,
+"propria": 17512982,
+"transf": 94142940,
+"pop": 39314,
+"pessoal": 77419500,
+"invest": 4565467,
+"despesa": 128649418
+},
+"2022": {
+"corrente": 133529590,
+"propria": 16468079,
+"transf": 99003773,
+"pop": 39210,
+"pessoal": 90627856,
+"invest": 3622483,
+"despesa": 154884583
+},
+"2023": {
+"corrente": 151122958,
+"propria": 20249412,
+"transf": 108601007,
+"pop": 39210,
+"pessoal": 98002517,
+"invest": 3638064,
+"despesa": 167074819
+},
+"2024": {
+"corrente": 162890866,
+"propria": 19161914,
+"transf": 121600230,
+"pop": 36343,
+"pessoal": 105437079,
+"invest": 4578334,
+"despesa": 179082954
+},
+"2025": {
+"corrente": 182064989,
+"propria": 23392762,
+"transf": 129102475,
+"pop": 36343,
+"pessoal": 128496869,
+"invest": 4761202,
+"despesa": 210127910
+}
+},
+"Santa Margarida do Sul": {
+"2018": {
+"corrente": 19327254,
+"propria": 886342,
+"transf": 17908868,
+"pop": 2507,
+"pessoal": 8793915,
+"invest": 1807725,
+"despesa": 17334981
+},
+"2019": {
+"corrente": 20049206,
+"propria": 1352212,
+"transf": 18311529,
+"pop": 2545,
+"pessoal": 9625801,
+"invest": 3275655,
+"despesa": 20801144
+},
+"2020": {
+"corrente": 18726097,
+"propria": 1591835,
+"transf": 16962250,
+"pop": 2562,
+"pessoal": 9258352,
+"invest": 5748058,
+"despesa": 21581021
+},
+"2021": {
+"corrente": 23592517,
+"propria": 1749130,
+"transf": 21478501,
+"pop": 2578,
+"pessoal": 10165262,
+"invest": 3269439,
+"despesa": 22290087
+},
+"2022": {
+"corrente": 26747695,
+"propria": 1710550,
+"transf": 24130997,
+"pop": 2593,
+"pessoal": 12071665,
+"invest": 2676923,
+"despesa": 26671271
+},
+"2023": {
+"corrente": 30108904,
+"propria": 1534815,
+"transf": 26921623,
+"pop": 2593,
+"pessoal": 13896599,
+"invest": 1015595,
+"despesa": 27486036
+},
+"2024": {
+"corrente": 33979265,
+"propria": 2637149,
+"transf": 29815750,
+"pop": 2593,
+"pessoal": 14546554,
+"invest": 4182210,
+"despesa": 33081250
+},
+"2025": {
+"corrente": 40073643,
+"propria": 5953877,
+"transf": 32175649,
+"pop": 2593,
+"pessoal": 16829692,
+"invest": 7129844,
+"despesa": 41196653
+}
+},
+"Sant'Ana do Livramento": {
+"2018": {
+"corrente": 226589686,
+"propria": 56452211,
+"transf": 145986889,
+"pop": 82631,
+"pessoal": 153868747,
+"invest": 2383823,
+"despesa": 251234292
+},
+"2019": {
+"corrente": 235417300,
+"propria": 57775007,
+"transf": 154755813,
+"pop": 77763,
+"pessoal": 179057155,
+"invest": 4262327,
+"despesa": 292075370
+},
+"2020": {
+"corrente": 265804514,
+"propria": 36160031,
+"transf": 179993745,
+"pop": 77027,
+"pessoal": 195048168,
+"invest": 4615333,
+"despesa": 309231192
+},
+"2021": {
+"corrente": 302735298,
+"propria": 43565630,
+"transf": 197586024,
+"pop": 76321,
+"pessoal": 192965210,
+"invest": 2496666,
+"despesa": 329217714
+},
+"2022": {
+"corrente": 351426760,
+"propria": 57355762,
+"transf": 202987664,
+"pop": 75647,
+"pessoal": 194319241,
+"invest": 5687229,
+"despesa": 329431695
+},
+"2023": {
+"corrente": 390400339,
+"propria": 64345850,
+"transf": 218717470,
+"pop": 75647,
+"pessoal": 214777186,
+"invest": 9739054,
+"despesa": 390967440
+},
+"2024": {
+"corrente": 426284246,
+"propria": 64489789,
+"transf": 256038044,
+"pop": 83764,
+"pessoal": 245775884,
+"invest": 12522212,
+"despesa": 441290825
+},
+"2025": {
+"corrente": 421043311,
+"propria": 76806862,
+"transf": 276027757,
+"pop": 83764,
+"pessoal": 266081741,
+"invest": 20875212,
+"despesa": 490965514
+}
+},
+"São Borja": {
+"2018": {
+"corrente": 176327126,
+"propria": 25984034,
+"transf": 133181011,
+"pop": 62897,
+"pessoal": 106001936,
+"invest": 4025404,
+"despesa": 183048918
+},
+"2019": {
+"corrente": 194156102,
+"propria": 26893368,
+"transf": 142388512,
+"pop": 60557,
+"pessoal": 114520979,
+"invest": 13081554,
+"despesa": 197928021
+},
+"2020": {
+"corrente": 219247606,
+"propria": 29730066,
+"transf": 168616987,
+"pop": 60282,
+"pessoal": 116872485,
+"invest": 8487490,
+"despesa": 212743087
+},
+"2021": {
+"corrente": 237705704,
+"propria": 34288325,
+"transf": 183446456,
+"pop": 60019,
+"pessoal": 129018070,
+"invest": 3361427,
+"despesa": 232124580
+},
+"2022": {
+"corrente": 282640685,
+"propria": 41047388,
+"transf": 180786551,
+"pop": 59768,
+"pessoal": 156058087,
+"invest": 9024720,
+"despesa": 287715260
+},
+"2023": {
+"corrente": 313870430,
+"propria": 48307126,
+"transf": 224487339,
+"pop": 59768,
+"pessoal": 169253291,
+"invest": 5486201,
+"despesa": 319634330
+},
+"2024": {
+"corrente": 338733838,
+"propria": 52297478,
+"transf": 249000480,
+"pop": 58757,
+"pessoal": 184536485,
+"invest": 14784754,
+"despesa": 353668603
+},
+"2025": {
+"corrente": 362821782,
+"propria": 57108239,
+"transf": 263469268,
+"pop": 58757,
+"pessoal": 196704526,
+"invest": 5524553,
+"despesa": 373804694
+}
+},
+"São Gabriel": {
+"2018": {
+"corrente": 162966812,
+"propria": 19146353,
+"transf": 116977571,
+"pop": 62874,
+"pessoal": 84640376,
+"invest": 4477270,
+"despesa": 154600507
+},
+"2019": {
+"corrente": 163957712,
+"propria": 21232762,
+"transf": 128613452,
+"pop": 62061,
+"pessoal": 95330926,
+"invest": 6503387,
+"despesa": 169733906
+},
+"2020": {
+"corrente": 175491688,
+"propria": 22258845,
+"transf": 145584892,
+"pop": 62105,
+"pessoal": 104391672,
+"invest": 12363614,
+"despesa": 187648786
+},
+"2021": {
+"corrente": 204923650,
+"propria": 28091685,
+"transf": 162838425,
+"pop": 62147,
+"pessoal": 102124302,
+"invest": 10764917,
+"despesa": 198767758
+},
+"2022": {
+"corrente": 229905244,
+"propria": 36156120,
+"transf": 171065297,
+"pop": 62187,
+"pessoal": 129983705,
+"invest": 8255091,
+"despesa": 244853730
+},
+"2023": {
+"corrente": 245101661,
+"propria": 39576124,
+"transf": 186080991,
+"pop": 62187,
+"pessoal": 149495657,
+"invest": 4868140,
+"despesa": 267495037
+},
+"2024": {
+"corrente": 282335998,
+"propria": 38639576,
+"transf": 210357913,
+"pop": 58263,
+"pessoal": 155024043,
+"invest": 6263035,
+"despesa": 278327179
+},
+"2025": {
+"corrente": 299100916,
+"propria": 43069093,
+"transf": 218544611,
+"pop": 58263,
+"pessoal": 172932180,
+"invest": 16602860,
+"despesa": 319457527
+}
+},
+"Uruguaiana": {
+"2018": {
+"corrente": 270037986,
+"propria": 48731920,
+"transf": 200718540,
+"pop": 129720,
+"pessoal": 153975621,
+"invest": 3753732,
+"despesa": 245937552
+},
+"2019": {
+"corrente": 298223304,
+"propria": 55612255,
+"transf": 211412479,
+"pop": 127079,
+"pessoal": 167155776,
+"invest": 3571660,
+"despesa": 284296948
+},
+"2020": {
+"corrente": 335466246,
+"propria": 59285513,
+"transf": 239019135,
+"pop": 126970,
+"pessoal": 181250060,
+"invest": 5587009,
+"despesa": 292114250
+},
+"2021": {
+"corrente": 371297961,
+"propria": 71933126,
+"transf": 264326525,
+"pop": 126866,
+"pessoal": 187111729,
+"invest": 10013899,
+"despesa": 328686571
+},
+"2022": {
+"corrente": 399296029,
+"propria": 84170495,
+"transf": 283538951,
+"pop": 126766,
+"pessoal": 226546377,
+"invest": 16787131,
+"despesa": 415700037
+},
+"2023": {
+"corrente": 430202872,
+"propria": 88415022,
+"transf": 304463738,
+"pop": 126766,
+"pessoal": 240592441,
+"invest": 21448579,
+"despesa": 437356834
+},
+"2024": {
+"corrente": 484455098,
+"propria": 98251642,
+"transf": 348010132,
+"pop": 115100,
+"pessoal": 233379249,
+"invest": 18245066,
+"despesa": 443127923
+},
+"2025": {
+"corrente": 511002800,
+"propria": 105350508,
+"transf": 362673458,
+"pop": 115100,
+"pessoal": 292035985,
+"invest": 18042450,
+"despesa": 524048820
+}
+},
+"Amaral Ferrador": {
+"2018": {
+"corrente": 18118965,
+"propria": 750913,
+"transf": 17100045,
+"pop": 6817,
+"pessoal": 10494505,
+"invest": 516955,
+"despesa": 18396565
+},
+"2019": {
+"corrente": 19005290,
+"propria": 741554,
+"transf": 17984951,
+"pop": 6974,
+"pessoal": 10921381,
+"invest": 444647,
+"despesa": 19344367
+},
+"2020": {
+"corrente": 21165554,
+"propria": 901056,
+"transf": 19634183,
+"pop": 7031,
+"pessoal": 11822565,
+"invest": 768659,
+"despesa": 19056476
+},
+"2021": {
+"corrente": 24523154,
+"propria": 1017379,
+"transf": 22527410,
+"pop": 7085,
+"pessoal": 12590511,
+"invest": 1619413,
+"despesa": 22948707
+},
+"2022": {
+"corrente": 27299209,
+"propria": 1063636,
+"transf": 24742946,
+"pop": 7136,
+"pessoal": 15340354,
+"invest": 1336599,
+"despesa": 27619824
+},
+"2023": {
+"corrente": 29333854,
+"propria": 1674485,
+"transf": 26502071,
+"pop": 7136,
+"pessoal": 16226858,
+"invest": 1164883,
+"despesa": 29237152
+},
+"2024": {
+"corrente": 32725868,
+"propria": 1417745,
+"transf": 29695008,
+"pop": 5268,
+"pessoal": 15996245,
+"invest": 3321770,
+"despesa": 32865763
+},
+"2025": {
+"corrente": 38716621,
+"propria": 2464530,
+"transf": 34531584,
+"pop": 5268,
+"pessoal": 16935181,
+"invest": 2390988,
+"despesa": 35702156
+}
+},
+"Arroio do Padre": {
+"2018": {
+"corrente": 13235371,
+"propria": 339596,
+"transf": 12435962,
+"pop": 2895,
+"pessoal": 7207845,
+"invest": 750184,
+"despesa": 13389637
+},
+"2019": {
+"corrente": 14821330,
+"propria": 428485,
+"transf": 13769889,
+"pop": 2921,
+"pessoal": 7452022,
+"invest": 392272,
+"despesa": 13583219
+},
+"2020": {
+"corrente": 15497482,
+"propria": 399024,
+"transf": 14492115,
+"pop": 2937,
+"pessoal": 8387842,
+"invest": 773119,
+"despesa": 13528734
+},
+"2021": {
+"corrente": 18923003,
+"propria": 477790,
+"transf": 17422656,
+"pop": 2951,
+"pessoal": 8193684,
+"invest": 1026236,
+"despesa": 15141236
+},
+"2022": {
+"corrente": 22643453,
+"propria": 650844,
+"transf": 19997290,
+"pop": 2966,
+"pessoal": 9973407,
+"invest": 2062838,
+"despesa": 20391669
+},
+"2023": {
+"corrente": 24460497,
+"propria": 960028,
+"transf": 21354185,
+"pop": 2966,
+"pessoal": 11267127,
+"invest": 2522480,
+"despesa": 23063419
+},
+"2024": {
+"corrente": 27511559,
+"propria": 1078614,
+"transf": 24420872,
+"pop": 2638,
+"pessoal": 11646361,
+"invest": 3881252,
+"despesa": 25701457
+},
+"2025": {
+"corrente": 31073071,
+"propria": 1044348,
+"transf": 27044650,
+"pop": 2638,
+"pessoal": 13200712,
+"invest": 1315356,
+"despesa": 24274378
+}
+},
+"Arroio Grande": {
+"2018": {
+"corrente": 55792272,
+"propria": 6719460,
+"transf": 45506133,
+"pop": 18935,
+"pessoal": 33625119,
+"invest": 2791519,
+"despesa": 59140055
+},
+"2019": {
+"corrente": 61225488,
+"propria": 7252691,
+"transf": 49346305,
+"pop": 18351,
+"pessoal": 38305349,
+"invest": 4134392,
+"despesa": 66433883
+},
+"2020": {
+"corrente": 69435495,
+"propria": 12991176,
+"transf": 52682647,
+"pop": 18293,
+"pessoal": 38495355,
+"invest": 5189486,
+"despesa": 66340657
+},
+"2021": {
+"corrente": 74428932,
+"propria": 9443623,
+"transf": 60966863,
+"pop": 18238,
+"pessoal": 38676771,
+"invest": 3492716,
+"despesa": 76545515
+},
+"2022": {
+"corrente": 87812575,
+"propria": 13430527,
+"transf": 66321389,
+"pop": 18185,
+"pessoal": 46539080,
+"invest": 8832981,
+"despesa": 95159715
+},
+"2023": {
+"corrente": 99216374,
+"propria": 13355781,
+"transf": 73205751,
+"pop": 18185,
+"pessoal": 54244482,
+"invest": 6509529,
+"despesa": 102214837
+},
+"2024": {
+"corrente": 112419697,
+"propria": 14705899,
+"transf": 84376943,
+"pop": 17440,
+"pessoal": 63058823,
+"invest": 11460427,
+"despesa": 122091999
+},
+"2025": {
+"corrente": 119788073,
+"propria": 14004220,
+"transf": 93167061,
+"pop": 17440,
+"pessoal": 66217612,
+"invest": 1326029,
+"despesa": 120856117
+}
+},
+"Canguçu": {
+"2018": {
+"corrente": 132679955,
+"propria": 13360503,
+"transf": 100897746,
+"pop": 55956,
+"pessoal": 85879012,
+"invest": 6674496,
+"despesa": 129082217
+},
+"2019": {
+"corrente": 146780514,
+"propria": 16523940,
+"transf": 105966186,
+"pop": 55871,
+"pessoal": 93825162,
+"invest": 3172347,
+"despesa": 140157552
+},
+"2020": {
+"corrente": 159551264,
+"propria": 17867286,
+"transf": 121526046,
+"pop": 56045,
+"pessoal": 100497981,
+"invest": 7894548,
+"despesa": 145497212
+},
+"2021": {
+"corrente": 173253524,
+"propria": 21611027,
+"transf": 137305632,
+"pop": 56211,
+"pessoal": 94918557,
+"invest": 4478714,
+"despesa": 151588991
+},
+"2022": {
+"corrente": 206940693,
+"propria": 28754650,
+"transf": 142156854,
+"pop": 56370,
+"pessoal": 132555551,
+"invest": 13671273,
+"despesa": 213194616
+},
+"2023": {
+"corrente": 233542412,
+"propria": 30623789,
+"transf": 153886534,
+"pop": 56370,
+"pessoal": 135707952,
+"invest": 11459347,
+"despesa": 220191841
+},
+"2024": {
+"corrente": 251106724,
+"propria": 34618536,
+"transf": 175775301,
+"pop": 48922,
+"pessoal": 153493465,
+"invest": 8695704,
+"despesa": 238428361
+},
+"2025": {
+"corrente": 296162169,
+"propria": 38892629,
+"transf": 198379657,
+"pop": 48922,
+"pessoal": 178017159,
+"invest": 3690884,
+"despesa": 270159631
+}
+},
+"Capão do Leão": {
+"2018": {
+"corrente": 59893621,
+"propria": 5857194,
+"transf": 52968225,
+"pop": 25441,
+"pessoal": 34903499,
+"invest": 288902,
+"despesa": 58581394
+},
+"2019": {
+"corrente": 67000539,
+"propria": 7520495,
+"transf": 57994918,
+"pop": 25297,
+"pessoal": 39256072,
+"invest": 1432465,
+"despesa": 64282863
+},
+"2020": {
+"corrente": 72184405,
+"propria": 7190862,
+"transf": 64398493,
+"pop": 25354,
+"pessoal": 41509920,
+"invest": 1072346,
+"despesa": 69757766
+},
+"2021": {
+"corrente": 85026356,
+"propria": 8907241,
+"transf": 75257909,
+"pop": 25409,
+"pessoal": 42491450,
+"invest": 630393,
+"despesa": 72405741
+},
+"2022": {
+"corrente": 98968593,
+"propria": 13633522,
+"transf": 83131389,
+"pop": 25462,
+"pessoal": 52208320,
+"invest": 7077732,
+"despesa": 97854058
+},
+"2023": {
+"corrente": 108940264,
+"propria": 15135822,
+"transf": 88787801,
+"pop": 25462,
+"pessoal": 63663576,
+"invest": 4024785,
+"despesa": 108982009
+},
+"2024": {
+"corrente": 123746789,
+"propria": 15950119,
+"transf": 105081383,
+"pop": 27071,
+"pessoal": 62130368,
+"invest": 4448649,
+"despesa": 116715428
+},
+"2025": {
+"corrente": 134278201,
+"propria": 18457130,
+"transf": 105458838,
+"pop": 27071,
+"pessoal": 76081951,
+"invest": 11136462,
+"despesa": 143891221
+}
+},
+"Cerrito": {
+"2018": {
+"corrente": 19241163,
+"propria": 734512,
+"transf": 16568959,
+"pop": 6461,
+"pessoal": 10760673,
+"invest": 992364,
+"despesa": 19342935
+},
+"2019": {
+"corrente": 20826864,
+"propria": 990644,
+"transf": 17190337,
+"pop": 6136,
+"pessoal": 12537869,
+"invest": 1781904,
+"despesa": 22165096
+},
+"2020": {
+"corrente": 22687573,
+"propria": 1179418,
+"transf": 19616521,
+"pop": 6091,
+"pessoal": 14093382,
+"invest": 1985061,
+"despesa": 23530299
+},
+"2021": {
+"corrente": 26124275,
+"propria": 1500522,
+"transf": 22750742,
+"pop": 6047,
+"pessoal": 14015221,
+"invest": 3112108,
+"despesa": 25889101
+},
+"2022": {
+"corrente": 31650244,
+"propria": 2124746,
+"transf": 25211872,
+"pop": 6005,
+"pessoal": 17898122,
+"invest": 2755916,
+"despesa": 35515135
+},
+"2023": {
+"corrente": 33108761,
+"propria": 1703857,
+"transf": 27102514,
+"pop": 6005,
+"pessoal": 18883698,
+"invest": 534846,
+"despesa": 34545636
+},
+"2024": {
+"corrente": 39153427,
+"propria": 2089220,
+"transf": 32823616,
+"pop": 5847,
+"pessoal": 20503413,
+"invest": 3605437,
+"despesa": 40848508
+},
+"2025": {
+"corrente": 43466141,
+"propria": 2672548,
+"transf": 34818227,
+"pop": 5847,
+"pessoal": 23498735,
+"invest": 1896589,
+"despesa": 44292650
+}
+},
+"Chuí": {
+"2018": {
+"corrente": 20715545,
+"propria": 3143151,
+"transf": 16407700,
+"pop": 6456,
+"pessoal": 11352349,
+"invest": 503242,
+"despesa": 19608353
+},
+"2019": {
+"corrente": 21083670,
+"propria": 3742782,
+"transf": 16363104,
+"pop": 6635,
+"pessoal": 12557588,
+"invest": 1059922,
+"despesa": 21766456
+},
+"2020": {
+"corrente": 24723206,
+"propria": 3879597,
+"transf": 19239765,
+"pop": 6704,
+"pessoal": 13658281,
+"invest": 1485396,
+"despesa": 24299181
+},
+"2021": {
+"corrente": 28189279,
+"propria": 4405323,
+"transf": 23311310,
+"pop": 6770,
+"pessoal": 13686304,
+"invest": 886084,
+"despesa": 24550480
+},
+"2022": {
+"corrente": 32218855,
+"propria": 6268303,
+"transf": 24603500,
+"pop": 6832,
+"pessoal": 17230406,
+"invest": 3547168,
+"despesa": 34609335
+},
+"2023": {
+"corrente": 33780555,
+"propria": 7361542,
+"transf": 25065404,
+"pop": 6832,
+"pessoal": 19239577,
+"invest": 2561627,
+"despesa": 36622194
+},
+"2024": {
+"corrente": 37393622,
+"propria": 7466209,
+"transf": 27734243,
+"pop": 6438,
+"pessoal": 20547542,
+"invest": 3097337,
+"despesa": 39286079
+},
+"2025": {
+"corrente": 42021757,
+"propria": 8757924,
+"transf": 31894690,
+"pop": 6438,
+"pessoal": 23375864,
+"invest": 2041728,
+"despesa": 42912360
+}
+},
+"Herval": {
+"2018": {
+"corrente": 25591495,
+"propria": 2587611,
+"transf": 21134786,
+"pop": 6978,
+"pessoal": 17068948,
+"invest": 855492,
+"despesa": 25301901
+},
+"2019": {
+"corrente": 27020875,
+"propria": 2888782,
+"transf": 21971299,
+"pop": 6828,
+"pessoal": 18006215,
+"invest": 1297928,
+"despesa": 27651759
+},
+"2020": {
+"corrente": 29237486,
+"propria": 2988043,
+"transf": 24566646,
+"pop": 6821,
+"pessoal": 19606614,
+"invest": 701502,
+"despesa": 27820642
+},
+"2021": {
+"corrente": 36165719,
+"propria": 3294211,
+"transf": 31195842,
+"pop": 6814,
+"pessoal": 19401666,
+"invest": 3874210,
+"despesa": 32617612
+},
+"2022": {
+"corrente": 42378635,
+"propria": 4156571,
+"transf": 33041095,
+"pop": 6807,
+"pessoal": 23163842,
+"invest": 5116585,
+"despesa": 41861124
+},
+"2023": {
+"corrente": 45107396,
+"propria": 6415050,
+"transf": 36775736,
+"pop": 6807,
+"pessoal": 25705398,
+"invest": 3178742,
+"despesa": 43675792
+},
+"2024": {
+"corrente": 46467111,
+"propria": 4952465,
+"transf": 39541508,
+"pop": 6380,
+"pessoal": 26503377,
+"invest": 6197352,
+"despesa": 47731067
+},
+"2025": {
+"corrente": 58409584,
+"propria": 9488230,
+"transf": 41044981,
+"pop": 6380,
+"pessoal": 29959837,
+"invest": 6115450,
+"despesa": 54394073
+}
+},
+"Jaguarão": {
+"2018": {
+"corrente": 73106996,
+"propria": 11734484,
+"transf": 51823262,
+"pop": 28230,
+"pessoal": 39879852,
+"invest": 8162766,
+"despesa": 75151778
+},
+"2019": {
+"corrente": 79179488,
+"propria": 12878452,
+"transf": 55726977,
+"pop": 26869,
+"pessoal": 44110925,
+"invest": 4005144,
+"despesa": 77693091
+},
+"2020": {
+"corrente": 82712443,
+"propria": 13524548,
+"transf": 63192714,
+"pop": 26680,
+"pessoal": 47929164,
+"invest": 4712920,
+"despesa": 83091887
+},
+"2021": {
+"corrente": 94521514,
+"propria": 14733358,
+"transf": 73142934,
+"pop": 26500,
+"pessoal": 48073427,
+"invest": 8941103,
+"despesa": 92745316
+},
+"2022": {
+"corrente": 113532043,
+"propria": 18196794,
+"transf": 78711674,
+"pop": 26327,
+"pessoal": 61660644,
+"invest": 10190528,
+"despesa": 120081347
+},
+"2023": {
+"corrente": 126991535,
+"propria": 19450983,
+"transf": 85394278,
+"pop": 26327,
+"pessoal": 70415326,
+"invest": 16911114,
+"despesa": 138793197
+},
+"2024": {
+"corrente": 143526050,
+"propria": 22269706,
+"transf": 95420700,
+"pop": 26583,
+"pessoal": 77487064,
+"invest": 11525076,
+"despesa": 143974314
+},
+"2025": {
+"corrente": 152619517,
+"propria": 25081613,
+"transf": 102598836,
+"pop": 26583,
+"pessoal": 86953606,
+"invest": 12065859,
+"despesa": 166227319
+}
+},
+"Morro Redondo": {
+"2018": {
+"corrente": 17514097,
+"propria": 1061851,
+"transf": 16072559,
+"pop": 6548,
+"pessoal": 9807575,
+"invest": 805447,
+"despesa": 17934595
+},
+"2019": {
+"corrente": 19109636,
+"propria": 1200977,
+"transf": 17477091,
+"pop": 6546,
+"pessoal": 10660698,
+"invest": 898318,
+"despesa": 19187286
+},
+"2020": {
+"corrente": 20879175,
+"propria": 1277493,
+"transf": 19305528,
+"pop": 6568,
+"pessoal": 11208383,
+"invest": 859826,
+"despesa": 18885263
+},
+"2021": {
+"corrente": 25599278,
+"propria": 1419161,
+"transf": 23255460,
+"pop": 6589,
+"pessoal": 11785408,
+"invest": 1018013,
+"despesa": 21526774
+},
+"2022": {
+"corrente": 28432552,
+"propria": 1649948,
+"transf": 25237227,
+"pop": 6609,
+"pessoal": 14441397,
+"invest": 2723966,
+"despesa": 28976800
+},
+"2023": {
+"corrente": 32185912,
+"propria": 2075841,
+"transf": 28716775,
+"pop": 6609,
+"pessoal": 17239972,
+"invest": 1418147,
+"despesa": 32244812
+},
+"2024": {
+"corrente": 35521366,
+"propria": 2549318,
+"transf": 30836142,
+"pop": 5568,
+"pessoal": 16540908,
+"invest": 2657588,
+"despesa": 32980134
+},
+"2025": {
+"corrente": 39934948,
+"propria": 2639194,
+"transf": 34866837,
+"pop": 5568,
+"pessoal": 19182467,
+"invest": 1669689,
+"despesa": 37893706
+}
+},
+"Pedras Altas": {
+"2018": {
+"corrente": 18876228,
+"propria": 1085158,
+"transf": 15870877,
+"pop": 2181,
+"pessoal": 11533778,
+"invest": 226601,
+"despesa": 17276506
+},
+"2019": {
+"corrente": 21978681,
+"propria": 2030975,
+"transf": 17346419,
+"pop": 2010,
+"pessoal": 12067902,
+"invest": 872347,
+"despesa": 19456653
+},
+"2020": {
+"corrente": 22370384,
+"propria": 1644706,
+"transf": 18679939,
+"pop": 1982,
+"pessoal": 11770248,
+"invest": 1323796,
+"despesa": 20033380
+},
+"2021": {
+"corrente": 26041870,
+"propria": 1912720,
+"transf": 22512380,
+"pop": 1954,
+"pessoal": 11369615,
+"invest": 1296245,
+"despesa": 20495862
+},
+"2022": {
+"corrente": 32331975,
+"propria": 2055345,
+"transf": 25480395,
+"pop": 1928,
+"pessoal": 14644914,
+"invest": 3401062,
+"despesa": 30028248
+},
+"2023": {
+"corrente": 36756039,
+"propria": 2289679,
+"transf": 28598426,
+"pop": 1928,
+"pessoal": 16559207,
+"invest": 3478099,
+"despesa": 34308255
+},
+"2024": {
+"corrente": 40911078,
+"propria": 2209960,
+"transf": 31990536,
+"pop": 2213,
+"pessoal": 19928918,
+"invest": 3282388,
+"despesa": 43691355
+},
+"2025": {
+"corrente": 43116743,
+"propria": 2645527,
+"transf": 32590233,
+"pop": 2213,
+"pessoal": 20905744,
+"invest": 1507813,
+"despesa": 36659979
+}
+},
+"Pedro Osório": {
+"2018": {
+"corrente": 20383845,
+"propria": 2537078,
+"transf": 17582479,
+"pop": 8005,
+"pessoal": 11136483,
+"invest": 551787,
+"despesa": 19756267
+},
+"2019": {
+"corrente": 20709593,
+"propria": 2284913,
+"transf": 18145344,
+"pop": 7755,
+"pessoal": 11887076,
+"invest": 572623,
+"despesa": 21493426
+},
+"2020": {
+"corrente": 22892271,
+"propria": 1995161,
+"transf": 20795371,
+"pop": 7730,
+"pessoal": 11895005,
+"invest": 230866,
+"despesa": 25207177
+},
+"2021": {
+"corrente": 26465929,
+"propria": 1923072,
+"transf": 24342730,
+"pop": 7706,
+"pessoal": 11917723,
+"invest": 873510,
+"despesa": 23586952
+},
+"2022": {
+"corrente": 31302013,
+"propria": 2648466,
+"transf": 26964741,
+"pop": 7683,
+"pessoal": 15285582,
+"invest": 2471093,
+"despesa": 33801678
+},
+"2023": {
+"corrente": 36584825,
+"propria": 4652420,
+"transf": 29454475,
+"pop": 7683,
+"pessoal": 18880135,
+"invest": 2232778,
+"despesa": 39031958
+},
+"2024": {
+"corrente": 40832788,
+"propria": 4593888,
+"transf": 34474197,
+"pop": 7652,
+"pessoal": 18836466,
+"invest": 2914585,
+"despesa": 42321849
+},
+"2025": {
+"corrente": 41489527,
+"propria": 4802206,
+"transf": 35751192,
+"pop": 7652,
+"pessoal": 19346708,
+"invest": 2918274,
+"despesa": 42639779
+}
+},
+"Pelotas": {
+"2018": {
+"corrente": 886278281,
+"propria": 222986435,
+"transf": 504648378,
+"pop": 343651,
+"pessoal": 518670832,
+"invest": 30610978,
+"despesa": 932463773
+},
+"2019": {
+"corrente": 947812706,
+"propria": 239666608,
+"transf": 529850241,
+"pop": 341648,
+"pessoal": 543705454,
+"invest": 59007495,
+"despesa": 1026283888
+},
+"2020": {
+"corrente": 1090187602,
+"propria": 246352482,
+"transf": 659590044,
+"pop": 342405,
+"pessoal": 538143870,
+"invest": 35156780,
+"despesa": 1028610873
+},
+"2021": {
+"corrente": 1193098758,
+"propria": 298786380,
+"transf": 687456455,
+"pop": 343132,
+"pessoal": 598353379,
+"invest": 28251591,
+"despesa": 1186206519
+},
+"2022": {
+"corrente": 1328986527,
+"propria": 353745235,
+"transf": 700008940,
+"pop": 343826,
+"pessoal": 718683229,
+"invest": 52251627,
+"despesa": 1391090390
+},
+"2023": {
+"corrente": 1469555188,
+"propria": 394546419,
+"transf": 785564109,
+"pop": 343826,
+"pessoal": 784909254,
+"invest": 81129282,
+"despesa": 1584358746
+},
+"2024": {
+"corrente": 1699449531,
+"propria": 437653629,
+"transf": 954866174,
+"pop": 324026,
+"pessoal": 813014586,
+"invest": 44560520,
+"despesa": 1655045973
+},
+"2025": {
+"corrente": 1807264212,
+"propria": 481359825,
+"transf": 993614448,
+"pop": 324026,
+"pessoal": 909899635,
+"invest": 36792113,
+"despesa": 1764728775
+}
+},
+"Pinheiro Machado": {
+"2018": {
+"corrente": 39314574,
+"propria": 3903365,
+"transf": 33649403,
+"pop": 12944,
+"pessoal": 30539485,
+"invest": 398071,
+"despesa": 40262668
+},
+"2019": {
+"corrente": 42212451,
+"propria": 4743136,
+"transf": 35323885,
+"pop": 12351,
+"pessoal": 33356226,
+"invest": 1399167,
+"despesa": 44462865
+},
+"2020": {
+"corrente": 47749074,
+"propria": 5013368,
+"transf": 38419268,
+"pop": 12271,
+"pessoal": 37379808,
+"invest": 1794976,
+"despesa": 48279042
+},
+"2021": {
+"corrente": 55315283,
+"propria": 8183831,
+"transf": 44792871,
+"pop": 12195,
+"pessoal": 38127691,
+"invest": 2356268,
+"despesa": 53412820
+},
+"2022": {
+"corrente": 58007980,
+"propria": 7127239,
+"transf": 45830190,
+"pop": 12122,
+"pessoal": 39572714,
+"invest": 4806483,
+"despesa": 68582067
+},
+"2023": {
+"corrente": 70625278,
+"propria": 7640456,
+"transf": 50459149,
+"pop": 12122,
+"pessoal": 44537020,
+"invest": 4151822,
+"despesa": 78389922
+},
+"2024": {
+"corrente": 72011114,
+"propria": 8188154,
+"transf": 56296986,
+"pop": 11380,
+"pessoal": 46895270,
+"invest": 5806145,
+"despesa": 83873409
+},
+"2025": {
+"corrente": 79342815,
+"propria": 9444903,
+"transf": 60473518,
+"pop": 11380,
+"pessoal": 51141546,
+"invest": 7241313,
+"despesa": 90050261
+}
+},
+"Piratini": {
+"2018": {
+"corrente": 51384550,
+"propria": 3971055,
+"transf": 42728773,
+"pop": 20757,
+"pessoal": 34018573,
+"invest": 1406244,
+"despesa": 51795299
+},
+"2019": {
+"corrente": 56687251,
+"propria": 4281333,
+"transf": 46075561,
+"pop": 20621,
+"pessoal": 36505518,
+"invest": 947911,
+"despesa": 56365191
+},
+"2020": {
+"corrente": 65455631,
+"propria": 6842094,
+"transf": 52091713,
+"pop": 20663,
+"pessoal": 40366367,
+"invest": 2955668,
+"despesa": 63362117
+},
+"2021": {
+"corrente": 74636954,
+"propria": 8592889,
+"transf": 58911499,
+"pop": 20704,
+"pessoal": 39973191,
+"invest": 7911551,
+"despesa": 69070199
+},
+"2022": {
+"corrente": 88443910,
+"propria": 11359936,
+"transf": 63631401,
+"pop": 20743,
+"pessoal": 51249690,
+"invest": 3834231,
+"despesa": 88138957
+},
+"2023": {
+"corrente": 83717085,
+"propria": 10477247,
+"transf": 70895240,
+"pop": 20743,
+"pessoal": 56168812,
+"invest": 7172207,
+"despesa": 98717140
+},
+"2024": {
+"corrente": 92138154,
+"propria": 11539197,
+"transf": 77354437,
+"pop": 17434,
+"pessoal": 62614971,
+"invest": 5365741,
+"despesa": 105976754
+},
+"2025": {
+"corrente": 119361794,
+"propria": 16965820,
+"transf": 80921848,
+"pop": 17434,
+"pessoal": 65239393,
+"invest": 5509529,
+"despesa": 115198328
+}
+},
+"Rio Grande": {
+"2018": {
+"corrente": 625719928,
+"propria": 175101984,
+"transf": 365175428,
+"pop": 208641,
+"pessoal": 353111076,
+"invest": 14756213,
+"despesa": 614979785
+},
+"2019": {
+"corrente": 667875217,
+"propria": 178720081,
+"transf": 383831216,
+"pop": 210005,
+"pessoal": 367027893,
+"invest": 27107968,
+"despesa": 671883002
+},
+"2020": {
+"corrente": 662146647,
+"propria": 176830396,
+"transf": 409948304,
+"pop": 211005,
+"pessoal": 378299192,
+"invest": 30184189,
+"despesa": 691880839
+},
+"2021": {
+"corrente": 738021014,
+"propria": 205053302,
+"transf": 494519718,
+"pop": 211965,
+"pessoal": 399957810,
+"invest": 12760018,
+"despesa": 727653113
+},
+"2022": {
+"corrente": 836109072,
+"propria": 211868132,
+"transf": 511534246,
+"pop": 212881,
+"pessoal": 418785202,
+"invest": 57427607,
+"despesa": 867944278
+},
+"2023": {
+"corrente": 971344320,
+"propria": 257823394,
+"transf": 542613441,
+"pop": 212881,
+"pessoal": 578506907,
+"invest": 60261366,
+"despesa": 969139794
+},
+"2024": {
+"corrente": 1151105628,
+"propria": 278743143,
+"transf": 634376886,
+"pop": 191719,
+"pessoal": 637788671,
+"invest": 42568257,
+"despesa": 1010487113
+},
+"2025": {
+"corrente": 1171702971,
+"propria": 318475940,
+"transf": 649889960,
+"pop": 191719,
+"pessoal": 705767887,
+"invest": 24206643,
+"despesa": 1122845519
+}
+},
+"Santa Vitória do Palmar": {
+"2018": {
+"corrente": 114300906,
+"propria": 15595304,
+"transf": 88363700,
+"pop": 31352,
+"pessoal": 74172892,
+"invest": 4755410,
+"despesa": 121416427
+},
+"2019": {
+"corrente": 114099328,
+"propria": 16048566,
+"transf": 88219136,
+"pop": 29877,
+"pessoal": 79916653,
+"invest": 5246157,
+"despesa": 128148083
+},
+"2020": {
+"corrente": 137771964,
+"propria": 19515400,
+"transf": 108671460,
+"pop": 29676,
+"pessoal": 89943523,
+"invest": 6954958,
+"despesa": 142393764
+},
+"2021": {
+"corrente": 162268573,
+"propria": 24041803,
+"transf": 129080897,
+"pop": 29483,
+"pessoal": 96811018,
+"invest": 7341562,
+"despesa": 159311477
+},
+"2022": {
+"corrente": 172775894,
+"propria": 28455852,
+"transf": 128306917,
+"pop": 29298,
+"pessoal": 116299026,
+"invest": 9196082,
+"despesa": 192888874
+},
+"2023": {
+"corrente": 190248551,
+"propria": 28940040,
+"transf": 137857726,
+"pop": 29298,
+"pessoal": 119067824,
+"invest": 6614256,
+"despesa": 203628970
+},
+"2024": {
+"corrente": 209012932,
+"propria": 31920863,
+"transf": 149460625,
+"pop": 30953,
+"pessoal": 128166264,
+"invest": 6127827,
+"despesa": 219840516
+},
+"2025": {
+"corrente": 221811778,
+"propria": 33387173,
+"transf": 159554847,
+"pop": 30953,
+"pessoal": 138302464,
+"invest": 9737649,
+"despesa": 240253944
+}
+},
+"Santana da Boa Vista": {
+"2018": {
+"corrente": 26588588,
+"propria": 2901929,
+"transf": 19498211,
+"pop": 8424,
+"pessoal": 14506265,
+"invest": 582606,
+"despesa": 24259266
+},
+"2019": {
+"corrente": 27643281,
+"propria": 2791342,
+"transf": 21125275,
+"pop": 8130,
+"pessoal": 16890519,
+"invest": 1412956,
+"despesa": 27113381
+},
+"2020": {
+"corrente": 29295733,
+"propria": 2890229,
+"transf": 22990444,
+"pop": 8098,
+"pessoal": 18232494,
+"invest": 1465328,
+"despesa": 27393931
+},
+"2021": {
+"corrente": 34510404,
+"propria": 3021238,
+"transf": 27634200,
+"pop": 8067,
+"pessoal": 18656677,
+"invest": 1073317,
+"despesa": 28998241
+},
+"2022": {
+"corrente": 40809377,
+"propria": 3512828,
+"transf": 29521092,
+"pop": 8037,
+"pessoal": 23814777,
+"invest": 5400313,
+"despesa": 41421694
+},
+"2023": {
+"corrente": 46319005,
+"propria": 4380012,
+"transf": 31321206,
+"pop": 8037,
+"pessoal": 25489278,
+"invest": 1723382,
+"despesa": 41026722
+},
+"2024": {
+"corrente": 49827636,
+"propria": 5019660,
+"transf": 35004460,
+"pop": 7120,
+"pessoal": 26577276,
+"invest": 2988007,
+"despesa": 47616960
+},
+"2025": {
+"corrente": 53902952,
+"propria": 4408065,
+"transf": 38245693,
+"pop": 7120,
+"pessoal": 29738184,
+"invest": 3248482,
+"despesa": 53037276
+}
+},
+"São José do Norte": {
+"2018": {
+"corrente": 67575044,
+"propria": 7274553,
+"transf": 57540595,
+"pop": 27206,
+"pessoal": 37306387,
+"invest": 1543444,
+"despesa": 70877627
+},
+"2019": {
+"corrente": 72131811,
+"propria": 8364405,
+"transf": 62052700,
+"pop": 27410,
+"pessoal": 38144955,
+"invest": 2534585,
+"despesa": 74060106
+},
+"2020": {
+"corrente": 90513151,
+"propria": 8521358,
+"transf": 80392210,
+"pop": 27568,
+"pessoal": 42036976,
+"invest": 5540036,
+"despesa": 85642385
+},
+"2021": {
+"corrente": 103480019,
+"propria": 11900009,
+"transf": 89155919,
+"pop": 27721,
+"pessoal": 44803816,
+"invest": 5748123,
+"despesa": 93403933
+},
+"2022": {
+"corrente": 98619897,
+"propria": 8985363,
+"transf": 84623408,
+"pop": 27866,
+"pessoal": 48567875,
+"invest": 4424684,
+"despesa": 101432483
+},
+"2023": {
+"corrente": 115621281,
+"propria": 13558174,
+"transf": 96741458,
+"pop": 27866,
+"pessoal": 58001052,
+"invest": 10845999,
+"despesa": 125511032
+},
+"2024": {
+"corrente": 137341866,
+"propria": 14477306,
+"transf": 117948828,
+"pop": 25491,
+"pessoal": 59100664,
+"invest": 10042858,
+"despesa": 134113671
+},
+"2025": {
+"corrente": 131359227,
+"propria": 13947784,
+"transf": 111685585,
+"pop": 25491,
+"pessoal": 64793542,
+"invest": 4931567,
+"despesa": 136824608
+}
+},
+"São Lourenço do Sul": {
+"2018": {
+"corrente": 113824794,
+"propria": 15040091,
+"transf": 87657524,
+"pop": 44561,
+"pessoal": 72701279,
+"invest": 5507828,
+"despesa": 124734985
+},
+"2019": {
+"corrente": 124876543,
+"propria": 17073190,
+"transf": 93674695,
+"pop": 43625,
+"pessoal": 79738508,
+"invest": 4680867,
+"despesa": 134141288
+},
+"2020": {
+"corrente": 140704410,
+"propria": 17609985,
+"transf": 106298963,
+"pop": 43582,
+"pessoal": 87802762,
+"invest": 5963459,
+"despesa": 147930191
+},
+"2021": {
+"corrente": 150106020,
+"propria": 21051416,
+"transf": 115132032,
+"pop": 43540,
+"pessoal": 90290851,
+"invest": 8916408,
+"despesa": 151504587
+},
+"2022": {
+"corrente": 179207665,
+"propria": 27229635,
+"transf": 130101011,
+"pop": 43501,
+"pessoal": 96151837,
+"invest": 9623970,
+"despesa": 180936165
+},
+"2023": {
+"corrente": 198773516,
+"propria": 36000133,
+"transf": 136358258,
+"pop": 43501,
+"pessoal": 114192654,
+"invest": 8281897,
+"despesa": 203920951
+},
+"2024": {
+"corrente": 242233739,
+"propria": 38314643,
+"transf": 167247291,
+"pop": 41756,
+"pessoal": 127666550,
+"invest": 4505363,
+"despesa": 228377698
+},
+"2025": {
+"corrente": 251546766,
+"propria": 38400266,
+"transf": 175853736,
+"pop": 41756,
+"pessoal": 147222691,
+"invest": 2937736,
+"despesa": 254442888
+}
+},
+"Tavares": {
+"2018": {
+"corrente": 16611865,
+"propria": 924640,
+"transf": 15548918,
+"pop": 5561,
+"pessoal": 9696676,
+"invest": 1165274,
+"despesa": 16788671
+},
+"2019": {
+"corrente": 18472754,
+"propria": 1056949,
+"transf": 17073916,
+"pop": 5479,
+"pessoal": 10362188,
+"invest": 500613,
+"despesa": 17653022
+},
+"2020": {
+"corrente": 19817128,
+"propria": 1156262,
+"transf": 18587347,
+"pop": 5481,
+"pessoal": 11558768,
+"invest": 2289701,
+"despesa": 21090639
+},
+"2021": {
+"corrente": 23263036,
+"propria": 1306559,
+"transf": 21593662,
+"pop": 5483,
+"pessoal": 10987084,
+"invest": 1619266,
+"despesa": 22076796
+},
+"2022": {
+"corrente": 27578946,
+"propria": 1557968,
+"transf": 25026581,
+"pop": 5484,
+"pessoal": 13466485,
+"invest": 2078626,
+"despesa": 26864979
+},
+"2023": {
+"corrente": 30584611,
+"propria": 1664867,
+"transf": 27543477,
+"pop": 5484,
+"pessoal": 14386800,
+"invest": 4109306,
+"despesa": 30825599
+},
+"2024": {
+"corrente": 35597028,
+"propria": 1943494,
+"transf": 31904788,
+"pop": 5554,
+"pessoal": 15290236,
+"invest": 2658503,
+"despesa": 34335089
+},
+"2025": {
+"corrente": 39514377,
+"propria": 2220939,
+"transf": 35270937,
+"pop": 5554,
+"pessoal": 17089120,
+"invest": 5479483,
+"despesa": 39884370
+}
+},
+"Turuçu": {
+"2018": {
+"corrente": 44599505,
+"propria": 2955968,
+"transf": 39283694,
+"pop": 3585,
+"pessoal": 9357401,
+"invest": 273791,
+"despesa": 16294559
+},
+"2019": {
+"corrente": 18233270,
+"propria": 1219019,
+"transf": 16191538,
+"pop": 3455,
+"pessoal": 10298974,
+"invest": 747601,
+"despesa": 17876293
+},
+"2020": {
+"corrente": 19370398,
+"propria": 1325215,
+"transf": 17337869,
+"pop": 3438,
+"pessoal": 10481222,
+"invest": 1333191,
+"despesa": 18943105
+},
+"2021": {
+"corrente": 22608662,
+"propria": 1564343,
+"transf": 20066292,
+"pop": 3423,
+"pessoal": 10927220,
+"invest": 592810,
+"despesa": 20764527
+},
+"2022": {
+"corrente": 26973027,
+"propria": 1725571,
+"transf": 22907116,
+"pop": 3408,
+"pessoal": 14000638,
+"invest": 1419002,
+"despesa": 27494268
+},
+"2023": {
+"corrente": 28315284,
+"propria": 1962263,
+"transf": 24698134,
+"pop": 3408,
+"pessoal": 15191015,
+"invest": 1619933,
+"despesa": 28840564
+},
+"2024": {
+"corrente": 32747614,
+"propria": 2721735,
+"transf": 27801080,
+"pop": 3410,
+"pessoal": 14783065,
+"invest": 3106473,
+"despesa": 33584882
+},
+"2025": {
+"corrente": 36298907,
+"propria": 3052582,
+"transf": 31028229,
+"pop": 3410,
+"pessoal": 17188417,
+"invest": 2429063,
+"despesa": 37096609
+}
+}
+},
+"faltas": []
+}

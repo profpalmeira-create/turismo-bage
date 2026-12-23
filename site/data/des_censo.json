@@ -1,0 +1,432 @@
+{
+"Aceguá": {
+"envelhecimento": 98.63,
+"idade": 37.0,
+"renda": 1644.79,
+"renda_mediana": 1000.0,
+"alfab": 96.41,
+"superior": 6.69,
+"esgoto": 13.95,
+"cresc": -0.44
+},
+"Bagé": {
+"envelhecimento": 107.58,
+"idade": 37.0,
+"renda": 1662.21,
+"renda_mediana": 1150.0,
+"alfab": 96.54,
+"superior": 17.17,
+"esgoto": 85.17,
+"cresc": 0.08
+},
+"Caçapava do Sul": {
+"envelhecimento": 149.89,
+"idade": 41.0,
+"renda": 1519.48,
+"renda_mediana": 1133.33,
+"alfab": 94.26,
+"superior": 12.31,
+"esgoto": 55.15,
+"cresc": -0.3
+},
+"Candiota": {
+"envelhecimento": 65.9,
+"idade": 33.0,
+"renda": 1372.47,
+"renda_mediana": 1100.0,
+"alfab": 95.51,
+"superior": 9.02,
+"esgoto": 73.51,
+"cresc": 1.68
+},
+"Dom Pedrito": {
+"envelhecimento": 124.68,
+"idade": 39.0,
+"renda": 1515.04,
+"renda_mediana": 1066.67,
+"alfab": 95.65,
+"superior": 11.23,
+"esgoto": 88.15,
+"cresc": -0.42
+},
+"Hulha Negra": {
+"envelhecimento": 89.51,
+"idade": 36.0,
+"renda": 1219.72,
+"renda_mediana": 866.67,
+"alfab": 93.84,
+"superior": 5.92,
+"esgoto": 40.36,
+"cresc": -0.09
+},
+"Lavras do Sul": {
+"envelhecimento": 130.51,
+"idade": 40.0,
+"renda": 1521.74,
+"renda_mediana": 1066.67,
+"alfab": 93.56,
+"superior": 10.37,
+"esgoto": 56.63,
+"cresc": -0.58
+},
+"Alegrete": {
+"envelhecimento": 126.32,
+"idade": 39.0,
+"renda": 1653.21,
+"renda_mediana": 1183.33,
+"alfab": 95.79,
+"superior": 16.33,
+"esgoto": 76.45,
+"cresc": -0.58
+},
+"Barra do Quaraí": {
+"envelhecimento": 56.99,
+"idade": 32.0,
+"renda": 1229.26,
+"renda_mediana": 900.0,
+"alfab": 95.75,
+"superior": 9.67,
+"esgoto": 72.09,
+"cresc": 0.46
+},
+"Itacurubi": {
+"envelhecimento": 149.9,
+"idade": 43.0,
+"renda": 1298.07,
+"renda_mediana": 1141.33,
+"alfab": 93.64,
+"superior": 7.06,
+"esgoto": 31.79,
+"cresc": -1.15
+},
+"Itaqui": {
+"envelhecimento": 85.72,
+"idade": 35.0,
+"renda": 1442.82,
+"renda_mediana": 1033.33,
+"alfab": 95.37,
+"superior": 12.5,
+"esgoto": 74.42,
+"cresc": -0.54
+},
+"Maçambará": {
+"envelhecimento": 104.98,
+"idade": 39.0,
+"renda": 1297.03,
+"renda_mediana": 933.33,
+"alfab": 93.92,
+"superior": 7.93,
+"esgoto": 49.33,
+"cresc": -0.57
+},
+"Manoel Viana": {
+"envelhecimento": 137.3,
+"idade": 41.0,
+"renda": 1491.49,
+"renda_mediana": 1133.33,
+"alfab": 94.17,
+"superior": 11.81,
+"esgoto": 5.02,
+"cresc": -0.33
+},
+"Quaraí": {
+"envelhecimento": 99.28,
+"idade": 36.0,
+"renda": 1391.76,
+"renda_mediana": 1028.57,
+"alfab": 96.17,
+"superior": 11.68,
+"esgoto": 79.34,
+"cresc": 0.17
+},
+"Rosário do Sul": {
+"envelhecimento": 129.95,
+"idade": 39.0,
+"renda": 1627.08,
+"renda_mediana": 1150.0,
+"alfab": 95.07,
+"superior": 12.11,
+"esgoto": 69.86,
+"cresc": -0.67
+},
+"Santa Margarida do Sul": {
+"envelhecimento": 148.51,
+"idade": 44.0,
+"renda": 1610.73,
+"renda_mediana": 1166.67,
+"alfab": 90.97,
+"superior": 9.0,
+"esgoto": 5.5,
+"cresc": 0.83
+},
+"Sant'Ana do Livramento": {
+"envelhecimento": 107.99,
+"idade": 37.0,
+"renda": 1600.16,
+"renda_mediana": 1084.8,
+"alfab": 97.12,
+"superior": 14.71,
+"esgoto": 40.62,
+"cresc": 0.2
+},
+"São Borja": {
+"envelhecimento": 116.35,
+"idade": 38.0,
+"renda": 1568.58,
+"renda_mediana": 1100.0,
+"alfab": 94.88,
+"superior": 14.22,
+"esgoto": 37.54,
+"cresc": -0.27
+},
+"São Gabriel": {
+"envelhecimento": 114.93,
+"idade": 38.0,
+"renda": 1526.68,
+"renda_mediana": 1051.0,
+"alfab": 94.23,
+"superior": 12.07,
+"esgoto": 68.55,
+"cresc": -0.27
+},
+"Uruguaiana": {
+"envelhecimento": 83.86,
+"idade": 35.0,
+"renda": 1566.17,
+"renda_mediana": 1073.14,
+"alfab": 97.13,
+"superior": 15.47,
+"esgoto": 88.89,
+"cresc": -0.56
+},
+"Amaral Ferrador": {
+"envelhecimento": 116.17,
+"idade": 39.0,
+"renda": 1018.29,
+"renda_mediana": 800.0,
+"alfab": 93.03,
+"superior": 6.39,
+"esgoto": 3.03,
+"cresc": -1.48
+},
+"Arroio do Padre": {
+"envelhecimento": 170.91,
+"idade": 41.0,
+"renda": 1613.45,
+"renda_mediana": 1200.0,
+"alfab": 96.65,
+"superior": 6.59,
+"esgoto": 0.12,
+"cresc": -0.41
+},
+"Arroio Grande": {
+"envelhecimento": 129.19,
+"idade": 39.0,
+"renda": 1360.17,
+"renda_mediana": 1068.5,
+"alfab": 94.29,
+"superior": 13.45,
+"esgoto": 84.51,
+"cresc": -0.42
+},
+"Canguçu": {
+"envelhecimento": 147.39,
+"idade": 40.0,
+"renda": 1501.9,
+"renda_mediana": 1150.0,
+"alfab": 93.95,
+"superior": 8.09,
+"esgoto": 38.79,
+"cresc": -0.58
+},
+"Capão do Leão": {
+"envelhecimento": 82.93,
+"idade": 35.0,
+"renda": 1171.22,
+"renda_mediana": 933.33,
+"alfab": 95.1,
+"superior": 6.22,
+"esgoto": 38.03,
+"cresc": 0.72
+},
+"Cerrito": {
+"envelhecimento": 177.44,
+"idade": 44.0,
+"renda": 1229.98,
+"renda_mediana": 1000.0,
+"alfab": 92.45,
+"superior": 7.81,
+"esgoto": 32.0,
+"cresc": -0.81
+},
+"Chuí": {
+"envelhecimento": 88.49,
+"idade": 36.0,
+"renda": 1448.23,
+"renda_mediana": 1166.67,
+"alfab": 98.36,
+"superior": 9.25,
+"esgoto": 79.29,
+"cresc": 0.47
+},
+"Herval": {
+"envelhecimento": 133.79,
+"idade": 39.0,
+"renda": 1225.78,
+"renda_mediana": 970.67,
+"alfab": 95.0,
+"superior": 10.47,
+"esgoto": 60.16,
+"cresc": -0.72
+},
+"Jaguarão": {
+"envelhecimento": 133.13,
+"idade": 39.0,
+"renda": 1581.33,
+"renda_mediana": 1200.0,
+"alfab": 95.76,
+"superior": 15.96,
+"esgoto": 74.3,
+"cresc": -0.41
+},
+"Morro Redondo": {
+"envelhecimento": 180.56,
+"idade": 44.0,
+"renda": 1503.22,
+"renda_mediana": 1200.0,
+"alfab": 94.17,
+"superior": 13.09,
+"esgoto": 10.76,
+"cresc": -0.25
+},
+"Pedras Altas": {
+"envelhecimento": 120.39,
+"idade": 39.0,
+"renda": 1529.35,
+"renda_mediana": 1200.0,
+"alfab": 93.23,
+"superior": 9.44,
+"esgoto": 47.46,
+"cresc": -0.59
+},
+"Pedro Osório": {
+"envelhecimento": 142.97,
+"idade": 41.0,
+"renda": 1254.09,
+"renda_mediana": 906.0,
+"alfab": 93.6,
+"superior": 11.07,
+"esgoto": 67.54,
+"cresc": -0.36
+},
+"Pelotas": {
+"envelhecimento": 121.59,
+"idade": 38.0,
+"renda": 1959.93,
+"renda_mediana": 1212.0,
+"alfab": 97.19,
+"superior": 21.21,
+"esgoto": 78.46,
+"cresc": -0.07
+},
+"Pinheiro Machado": {
+"envelhecimento": 154.42,
+"idade": 42.0,
+"renda": 1416.97,
+"renda_mediana": 1050.0,
+"alfab": 93.01,
+"superior": 11.97,
+"esgoto": 75.95,
+"cresc": -1.08
+},
+"Piratini": {
+"envelhecimento": 167.86,
+"idade": 43.0,
+"renda": 1240.96,
+"renda_mediana": 1000.0,
+"alfab": 92.85,
+"superior": 10.14,
+"esgoto": 39.77,
+"cresc": -1.04
+},
+"Rio Grande": {
+"envelhecimento": 108.56,
+"idade": 37.0,
+"renda": 1671.01,
+"renda_mediana": 1200.0,
+"alfab": 96.74,
+"superior": 16.98,
+"esgoto": 39.64,
+"cresc": -0.23
+},
+"Santa Vitória do Palmar": {
+"envelhecimento": 118.86,
+"idade": 38.0,
+"renda": 1518.77,
+"renda_mediana": 1106.0,
+"alfab": 95.91,
+"superior": 16.08,
+"esgoto": 66.27,
+"cresc": 0.0
+},
+"Santana da Boa Vista": {
+"envelhecimento": 183.16,
+"idade": 45.0,
+"renda": 1182.47,
+"renda_mediana": 900.0,
+"alfab": 91.64,
+"superior": 7.76,
+"esgoto": 42.66,
+"cresc": -1.32
+},
+"São José do Norte": {
+"envelhecimento": 124.61,
+"idade": 39.0,
+"renda": 1183.51,
+"renda_mediana": 958.86,
+"alfab": 88.26,
+"superior": 6.36,
+"esgoto": 38.61,
+"cresc": -0.02
+},
+"São Lourenço do Sul": {
+"envelhecimento": 154.65,
+"idade": 41.0,
+"renda": 1750.71,
+"renda_mediana": 1212.0,
+"alfab": 96.05,
+"superior": 10.47,
+"esgoto": 54.33,
+"cresc": -0.22
+},
+"Tavares": {
+"envelhecimento": 166.15,
+"idade": 42.0,
+"renda": 1361.72,
+"renda_mediana": 1204.0,
+"alfab": 91.49,
+"superior": 6.5,
+"esgoto": 27.78,
+"cresc": -0.22
+},
+"Turuçu": {
+"envelhecimento": 141.45,
+"idade": 40.0,
+"renda": 1599.23,
+"renda_mediana": 1212.0,
+"alfab": 94.24,
+"superior": 5.89,
+"esgoto": 42.57,
+"cresc": -0.25
+},
+"RS": {
+"envelhecimento": 115.05,
+"idade": 38.0,
+"renda": 2042.12,
+"renda_mediana": 1333.33,
+"alfab": 96.89,
+"superior": 16.56,
+"esgoto": 63.48,
+"cresc": 0.15
+}
+}

@@ -1,0 +1,537 @@
+{
+"data": "01/12/2026",
+"linhas": {
+"Uruguaiana": {
+"op|Gás e óleo": 639.9,
+"fut|Eólica": 162.0
+},
+"Itaqui": {
+"op|Biomassa": 8.2,
+"fut|Biomassa": 12.09
+},
+"São Gabriel": {
+"op|Biomassa": 2.24,
+"op|Gás e óleo": 1.82
+},
+"Piratini": {
+"op|Biomassa": 10.0
+},
+"Alegrete": {
+"op|Biomassa": 8.73,
+"op|Gás e óleo": 3.2,
+"fut|Eólica": 335.25
+},
+"Pelotas": {
+"op|Gás e óleo": 1.78,
+"op|Eólica": 0.0,
+"op|Solar": 0.68
+},
+"Bagé": {
+"op|Gás e óleo": 3.55
+},
+"São Borja": {
+"op|Biomassa": 12.5,
+"op|Gás e óleo": 0.51
+},
+"Candiota": {
+"op|Carvão": 695.0
+},
+"Rio Grande": {
+"op|Hídrica": 0.7,
+"op|Eólica": 172.0,
+"op|Gás e óleo": 0.86,
+"op|Solar": 0.07
+},
+"Capão do Leão": {
+"op|Gás e óleo": 3.04,
+"op|Biomassa": 5.8
+},
+"Sant'Ana do Livramento": {
+"op|Eólica": 465.6
+},
+"Santa Vitória do Palmar": {
+"op|Eólica": 627.89,
+"fut|Eólica": 844.3
+},
+"Chuí": {
+"op|Eólica": 161.9
+},
+"Caçapava do Sul": {
+"op|Gás e óleo": 0.32
+},
+"Dom Pedrito": {
+"op|Biomassa": 1.2
+},
+"Hulha Negra": {
+"op|Gás e óleo": 0.8
+},
+"Canguçu": {
+"op|Gás e óleo": 0.09
+},
+"Quaraí": {
+"fut|Eólica": 281.25
+},
+"São Lourenço do Sul": {
+"op|Solar": 0.49
+},
+"Jaguarão": {
+"op|Solar": 0.15
+}
+},
+"rs": {
+"op": 9018.4,
+"fut": 1978.5
+},
+"usinas": [
+{
+"nome": "Uruguaiana",
+"mw": 639.9,
+"fonte": "Gás e óleo",
+"fase": "Operação",
+"municipios": [
+"Uruguaiana"
+]
+},
+{
+"nome": "Candiota III",
+"mw": 350.0,
+"fonte": "Carvão",
+"fase": "Operação",
+"municipios": [
+"Candiota"
+]
+},
+{
+"nome": "Pampa Sul",
+"mw": 345.0,
+"fonte": "Carvão",
+"fase": "Operação",
+"municipios": [
+"Candiota"
+]
+},
+{
+"nome": "Coxilha Negra 3",
+"mw": 105.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Sant'Ana do Livramento"
+]
+},
+{
+"nome": "Coxilha Negra 2",
+"mw": 100.8,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Sant'Ana do Livramento"
+]
+},
+{
+"nome": "Coxilha Negra 4",
+"mw": 96.6,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Sant'Ana do Livramento"
+]
+},
+{
+"nome": "Gran Sul 1",
+"mw": 55.8,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Gran Sul 2",
+"mw": 49.6,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Gran Sul 4",
+"mw": 49.6,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Gran Sul 5",
+"mw": 49.6,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Gran Sul 8",
+"mw": 49.6,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Três Divisas 1",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Quaraí"
+]
+},
+{
+"nome": "Três Divisas 3",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Quaraí"
+]
+},
+{
+"nome": "Três Divisas 5",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Quaraí",
+"Uruguaiana"
+]
+},
+{
+"nome": "Três Divisas 8",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete",
+"Uruguaiana"
+]
+},
+{
+"nome": "Três Divisas 13",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete",
+"Quaraí"
+]
+},
+{
+"nome": "Três Divisas 14",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete"
+]
+},
+{
+"nome": "Três Divisas 15",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete",
+"Quaraí"
+]
+},
+{
+"nome": "Três Divisas 16",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete"
+]
+},
+{
+"nome": "Canelões III",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Canelões VIII",
+"mw": 49.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Três Divisas 4",
+"mw": 45.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Quaraí",
+"Uruguaiana"
+]
+},
+{
+"nome": "Três Divisas 6",
+"mw": 45.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Uruguaiana"
+]
+},
+{
+"nome": "Três Divisas 9",
+"mw": 45.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete",
+"Uruguaiana"
+]
+},
+{
+"nome": "Três Divisas 10",
+"mw": 45.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete",
+"Uruguaiana"
+]
+},
+{
+"nome": "Três Divisas 11",
+"mw": 45.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete",
+"Quaraí"
+]
+},
+{
+"nome": "Três Divisas 12",
+"mw": 45.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete",
+"Quaraí"
+]
+},
+{
+"nome": "Canelões V",
+"mw": 45.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Canelões VI",
+"mw": 45.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Gran Sul 9",
+"mw": 43.4,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Três Divisas 2",
+"mw": 40.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Quaraí"
+]
+},
+{
+"nome": "Três Divisas 17",
+"mw": 40.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete"
+]
+},
+{
+"nome": "Gran Sul 3",
+"mw": 37.2,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Gran Sul 6",
+"mw": 37.2,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Canelões IV",
+"mw": 36.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Canelões VII",
+"mw": 36.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Três Divisas 18",
+"mw": 31.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Alegrete"
+]
+},
+{
+"nome": "Canelões I",
+"mw": 31.5,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Gran Sul 7",
+"mw": 31.0,
+"fonte": "Eólica",
+"fase": "Construção não iniciada",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Cerro Chato I (Antiga Coxilha Negra V)",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Sant'Ana do Livramento"
+]
+},
+{
+"nome": "Cerro Chato II (Antiga Coxilha Negra VI)",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Sant'Ana do Livramento"
+]
+},
+{
+"nome": "Cerro Chato III (Antiga Coxilha Negra VII)",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Sant'Ana do Livramento"
+]
+},
+{
+"nome": "Verace IV",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Verace VII",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Verace IX",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Chuí V",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Chuí"
+]
+},
+{
+"nome": "Verace V",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+},
+{
+"nome": "Coxilha Seca",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Sant'Ana do Livramento"
+]
+},
+{
+"nome": "Aura Mirim II",
+"mw": 30.0,
+"fonte": "Eólica",
+"fase": "Operação",
+"municipios": [
+"Santa Vitória do Palmar"
+]
+}
+]
+}
