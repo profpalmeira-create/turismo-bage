@@ -19,3 +19,7 @@ Se uma fonte falhar, o site mantém o último dado dela e a execução aparece c
 Antes da primeira publicação: **Settings > Pages > Source: GitHub Actions**.
 
 O site publica apenas totais. Os arquivos brutos ficam em `raw/`, que não vai para o repositório.
+
+## Autoria
+
+Elaborado por Eduardo Mauch Palmeira, Economista, Enogastroolivoturismo.

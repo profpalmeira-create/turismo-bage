@@ -24,3 +24,4 @@ section{padding:44px 0 4px;scroll-margin-top:46px}h2{font:400 30px/1.2 Georgia,s
 footer{border-top:1px solid var(--linha);margin-top:34px;padding:20px 0 46px;font-size:14px;color:var(--suave)}footer p{max-width:85ch}
 @media print{nav{display:none}.c{break-inside:avoid}.topo{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 .outro{margin:12px 0 0;font-size:15px}.outro a{color:var(--topot)}.topo.regiao{background:#5a2f22}@media(prefers-color-scheme:dark){.topo.regiao{background:#43241b}}
+.autor{margin:14px 0 0;font-size:15px}.topo .autor{color:var(--topot)}footer .autor{margin:0 0 10px;color:var(--tinta)}
