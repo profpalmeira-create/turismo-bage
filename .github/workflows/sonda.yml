@@ -1,0 +1,13 @@
+name: sonda
+on: {push: {branches: [sonda]}}
+permissions: {contents: read}
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - run: |
+          sudo apt-get install -yq p7zip-full >/dev/null
+          B="ftp://ftp.mtps.gov.br/pdet/microdados"
+          curl -s "$B/" ; echo ----; curl -s "$B/NOVO%20CAGED/"; echo ----; curl -s "$B/NOVO%20CAGED/2026/" ; echo ----; curl -s "$B/NOVO%20CAGED/2026/202610/"; echo ---- RAIS; curl -s "$B/RAIS/" | tail -5; curl -s "$B/RAIS/2025/"
+          curl -s -o f.7z "$B/NOVO%20CAGED/2026/202610/CAGEDFOR202610.7z"; 7z x -so f.7z 2>/dev/null | head -2
