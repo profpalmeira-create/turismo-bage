@@ -10,11 +10,6 @@
 "agora": 21
 },
 {
-"categoria": "Meios de hospedagem",
-"antes": 12,
-"agora": 17
-},
-{
 "categoria": "Transportadoras turísticas",
 "antes": 12,
 "agora": 12
@@ -53,5 +48,10 @@
 "categoria": "Acampamentos turísticos",
 "antes": 0,
 "agora": 1
+},
+{
+"categoria": "Meios de hospedagem",
+"antes": 12,
+"agora": null
 }
 ]
