@@ -35,6 +35,7 @@ jobs:
       - {name: "Desenvolvimento: Tesouro", id: des_fiscal, continue-on-error: true, run: python coleta/des_fiscal.py}
       - {name: "Desenvolvimento: Aneel", id: des_energia, continue-on-error: true, run: python coleta/des_energia.py}
       - {name: "Desenvolvimento: Idese e Cadastro Unico", id: des_social, continue-on-error: true, run: "pip install playwright && playwright install --with-deps chromium && python coleta/des_social.py"}
+      - {name: "Desenvolvimento: Novo Caged", id: des_caged, timeout-minutes: 120, continue-on-error: true, run: python coleta/des_caged.py}
       - {name: "Desenvolvimento: Receita Federal", id: des_cnpj, continue-on-error: true, run: python coleta/des_cnpj.py}
       - name: Guardar dados novos
         run: |
@@ -50,5 +51,5 @@ jobs:
           ${{ contains(toJSON(steps), '"outcome": "failure"') }}
         run: |
           echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Mapa ${{ steps.mapatur.outcome }}, Fungetur ${{ steps.fungetur.outcome }}, Fronteira ${{ steps.fronteira.outcome }}, ANTT ${{ steps.antt.outcome }}, Valor ${{ steps.valor.outcome }}, Indice ${{ steps.iatur.outcome }}, RAIS ${{ steps.rais.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}"
-          echo "Desenvolvimento: ibge ${{ steps.des_ibge.outcome }}, comex ${{ steps.des_comex.outcome }}, credito ${{ steps.des_credito.outcome }}, fiscal ${{ steps.des_fiscal.outcome }}, energia ${{ steps.des_energia.outcome }}, social ${{ steps.des_social.outcome }}, cnpj ${{ steps.des_cnpj.outcome }}"
+          echo "Desenvolvimento: ibge ${{ steps.des_ibge.outcome }}, comex ${{ steps.des_comex.outcome }}, credito ${{ steps.des_credito.outcome }}, fiscal ${{ steps.des_fiscal.outcome }}, energia ${{ steps.des_energia.outcome }}, social ${{ steps.des_social.outcome }}, caged ${{ steps.des_caged.outcome }}, cnpj ${{ steps.des_cnpj.outcome }}"
           exit 1
