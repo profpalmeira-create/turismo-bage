@@ -25,3 +25,5 @@ O site publica apenas totais. Os arquivos brutos ficam em `raw/`, que não vai p
 ## Autoria
 
 Elaborado por Eduardo Mauch Palmeira, Economista, Enogastroolivoturismo.
+
+Estudo dirigido elaborado pelo economista Eduardo Mauch Palmeira, baseado em dados públicos, solicitado pela Instância de Governança Regional Pampa Gaúcho de Turismo (APATUR).
