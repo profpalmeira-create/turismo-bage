@@ -16,7 +16,8 @@ def lista(caminho=""):
     return urllib.request.urlopen(r,timeout=90).read().decode()
 def ultima_base():
     for m in sorted(set(re.findall(r"/webdav/(20\d\d-\d\d)/",lista())),reverse=True):
-        if all(f"Estabelecimentos{i}.zip" in (x:=lista(m+"/")) for i in range(10)) and "Simples.zip" in x: return m
+        x=lista(m+"/")      # uma consulta por mes, nao uma por arquivo
+        if all(f"Estabelecimentos{i}.zip" in x for i in range(10)) and "Simples.zip" in x: return m
     raise SystemExit("nenhuma base completa encontrada")
 def baixa(mes,nome,dest,ex):
     u=f"{BASE}/{mes}/{nome}"
