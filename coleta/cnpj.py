@@ -36,7 +36,8 @@ def baixa(mes,nome,dest,ex):
 def coleta(mes):
     os.makedirs(RAW,exist_ok=True); marca=os.path.join(RAW,"base.txt")
     if not os.path.exists(marca) or open(marca).read()!=mes:
-        for f in glob.glob(RAW+"/*"): os.remove(f)
+        for f in glob.glob(RAW+"/*"):
+            if os.path.isfile(f): os.remove(f)      # raw/caged e de outro coletor
         open(marca,"w").write(mes)
     with ThreadPoolExecutor(8) as ex:
         for p in range(10):
@@ -105,5 +106,7 @@ def processa(mes):
     print(le("empresas_resumo"),len(X))
 if __name__=="__main__":
     mes=sys.argv[1] if len(sys.argv)>1 else ultima_base()
-    if len(sys.argv)<2 and (lambda q:(q.get("cnpj_base"),q.get("cnpj_versao")))(le("meta",{}))==(mes,VERSAO): print("base",mes,"ja processada")
+    q=le("meta",{}); atual=q.get("cnpj_base") or ""
+    if len(sys.argv)<2 and mes<atual: mes=atual      # listagem incompleta da Receita: nunca voltar a uma base mais antiga
+    if len(sys.argv)<2 and (atual,q.get("cnpj_versao"))==(mes,VERSAO): print("base",mes,"ja processada")
     else: coleta(mes); processa(mes)
