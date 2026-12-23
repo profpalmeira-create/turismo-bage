@@ -1,13 +1,19 @@
 name: sonda
 on: {push: {branches: [sonda]}}
-permissions: {contents: read}
+permissions: {contents: write}
 jobs:
   s:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 300
     steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt && sudo apt-get install -yq p7zip-full >/dev/null
+      - uses: actions/cache@v5
+        with: {path: raw/caged, key: "caged-${{ github.run_id }}", restore-keys: "caged-"}
+      - {name: RAIS, continue-on-error: true, run: cd coleta && python rais.py}
+      - {name: Caged, continue-on-error: true, run: python coleta/caged.py}
       - run: |
-          sudo apt-get install -yq p7zip-full >/dev/null
-          B="ftp://ftp.mtps.gov.br/pdet/microdados"
-          curl -s "$B/" ; echo ----; curl -s "$B/NOVO%20CAGED/"; echo ----; curl -s "$B/NOVO%20CAGED/2026/" ; echo ----; curl -s "$B/NOVO%20CAGED/2026/202610/"; echo ---- RAIS; curl -s "$B/RAIS/" | tail -5; curl -s "$B/RAIS/2025/"
-          curl -s -o f.7z "$B/NOVO%20CAGED/2026/202610/CAGEDFOR202610.7z"; 7z x -so f.7z 2>/dev/null | head -2
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add site/data && git commit -m "dados sonda" && git push
