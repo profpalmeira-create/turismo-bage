@@ -29,6 +29,7 @@
 "municipio": "Bagé",
 "no_mapa": true,
 "classe2019": "B",
+"igr": "sim",
 "regiao": "Pampa Gaúcho",
 "categoria": "Município turístico",
 "notas": [
@@ -76,6 +77,7 @@
 "municipio": "Aceguá",
 "no_mapa": true,
 "classe2019": "D",
+"igr": "sim",
 "regiao": "Pampa Gaúcho",
 "categoria": "Município de apoio ao turismo",
 "notas": [
@@ -126,6 +128,7 @@
 "municipio": "Hulha Negra",
 "no_mapa": true,
 "classe2019": null,
+"igr": "sim",
 "regiao": "Pampa Gaúcho",
 "categoria": "Município de apoio ao turismo",
 "notas": [
@@ -170,6 +173,7 @@
 "municipio": "Candiota",
 "no_mapa": true,
 "classe2019": "D",
+"igr": "sim",
 "regiao": "Pampa Gaúcho",
 "categoria": "Município com oferta turística complementar",
 "notas": [
@@ -219,12 +223,14 @@
 {
 "municipio": "Dom Pedrito",
 "no_mapa": false,
-"classe2019": "D"
+"classe2019": "D",
+"igr": "sim"
 },
 {
 "municipio": "Lavras do Sul",
 "no_mapa": true,
 "classe2019": "D",
+"igr": "sim",
 "regiao": "Pampa Gaúcho",
 "categoria": "Município de apoio ao turismo",
 "notas": [
@@ -266,17 +272,20 @@
 {
 "municipio": "Caçapava do Sul",
 "no_mapa": false,
-"classe2019": "C"
+"classe2019": "C",
+"igr": "sim"
 },
 {
 "municipio": "Pinheiro Machado",
 "no_mapa": false,
-"classe2019": "D"
+"classe2019": "D",
+"igr": "sim"
 },
 {
 "municipio": "Sant'Ana do Livramento",
 "no_mapa": true,
 "classe2019": "B",
+"igr": "sim",
 "regiao": "Pampa Gaúcho",
 "categoria": "Município turístico",
 "notas": [
@@ -318,37 +327,44 @@
 {
 "municipio": "Rosário do Sul",
 "no_mapa": false,
-"classe2019": "C"
+"classe2019": "C",
+"igr": "sim"
 },
 {
 "municipio": "Quaraí",
 "no_mapa": false,
-"classe2019": "D"
+"classe2019": "D",
+"igr": ""
 },
 {
 "municipio": "São Gabriel",
 "no_mapa": false,
-"classe2019": "B"
+"classe2019": "B",
+"igr": "sim"
 },
 {
 "municipio": "Alegrete",
 "no_mapa": false,
-"classe2019": "C"
+"classe2019": "C",
+"igr": "sim"
 },
 {
 "municipio": "Manoel Viana",
 "no_mapa": false,
-"classe2019": "D"
+"classe2019": "D",
+"igr": ""
 },
 {
 "municipio": "Barra do Quaraí",
 "no_mapa": false,
-"classe2019": "E"
+"classe2019": "E",
+"igr": ""
 },
 {
 "municipio": "Uruguaiana",
 "no_mapa": true,
 "classe2019": "B",
+"igr": "",
 "regiao": "Fronteira",
 "categoria": "Município turístico",
 "notas": [
@@ -390,17 +406,20 @@
 {
 "municipio": "Itaqui",
 "no_mapa": false,
-"classe2019": "D"
+"classe2019": "D",
+"igr": ""
 },
 {
 "municipio": "São Borja",
 "no_mapa": false,
-"classe2019": "C"
+"classe2019": "C",
+"igr": ""
 },
 {
 "municipio": "Jaguarão",
 "no_mapa": true,
 "classe2019": "C",
+"igr": "",
 "regiao": "Costa Doce Gaúcha",
 "categoria": "Município com oferta turística complementar",
 "notas": [
@@ -435,6 +454,95 @@
 12
 ],
 "plano": "Não",
+"inventario": "Não",
+"fungetur": "Não"
+},
+{
+"municipio": "Santa Margarida do Sul",
+"no_mapa": true,
+"classe2019": "E",
+"igr": "sim",
+"regiao": "Pampa Gaúcho",
+"categoria": "Município de apoio ao turismo",
+"notas": [
+0.0,
+0.13,
+0.0,
+23.14,
+40.54,
+0.81,
+42.86,
+100.0,
+6.19,
+0.87
+],
+"pos": [
+283,
+106,
+256,
+103,
+203,
+217,
+306,
+1,
+270,
+260
+],
+"hospedagens": 2,
+"leitos": 27,
+"meses": [
+1,
+2,
+3,
+12
+],
+"plano": "Sim",
+"inventario": "Não",
+"fungetur": "Sim"
+},
+{
+"municipio": "Pedras Altas",
+"no_mapa": false,
+"classe2019": null,
+"igr": "sim"
+},
+{
+"municipio": "Piratini",
+"no_mapa": true,
+"classe2019": "D",
+"igr": "adesão",
+"regiao": "Costa Doce Gaúcha",
+"categoria": "Município com oferta turística complementar",
+"notas": [
+56.0,
+0.23,
+0.01,
+27.72,
+33.78,
+0.95,
+54.07,
+85.41,
+10.61,
+1.01
+],
+"pos": [
+142,
+99,
+245,
+89,
+270,
+200,
+282,
+294,
+170,
+155
+],
+"hospedagens": 4,
+"leitos": 221,
+"meses": [
+9
+],
+"plano": "Sim",
 "inventario": "Não",
 "fungetur": "Não"
 }

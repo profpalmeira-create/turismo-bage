@@ -32,8 +32,8 @@
 "ano": 2023,
 "rs_n": 620,
 "rs_valor": 248168005,
-"n": 9,
-"valor": 8152841
+"n": 10,
+"valor": 8252841
 },
 {
 "ano": 2024,
@@ -46,8 +46,8 @@
 "ano": 2025,
 "rs_n": 315,
 "rs_valor": 145482947,
-"n": 4,
-"valor": 599019
+"n": 5,
+"valor": 699019
 },
 {
 "ano": 2026,
@@ -87,6 +87,11 @@
 "municipio": "Pinheiro Machado",
 "n": 1,
 "valor": 848600
+},
+{
+"municipio": "Piratini",
+"n": 2,
+"valor": 200000
 },
 {
 "municipio": "Rosário do Sul",

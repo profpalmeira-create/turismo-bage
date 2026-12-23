@@ -169,5 +169,32 @@
 "agencias": 3,
 "restaurantes": 0,
 "leitos": 402
+},
+{
+"municipio": "Santa Margarida do Sul",
+"total": 6,
+"hospedagem": 2,
+"guias": 0,
+"agencias": 0,
+"restaurantes": 3,
+"leitos": 22
+},
+{
+"municipio": "Pedras Altas",
+"total": 0,
+"hospedagem": 0,
+"guias": 0,
+"agencias": 0,
+"restaurantes": 0,
+"leitos": 0
+},
+{
+"municipio": "Piratini",
+"total": 3,
+"hospedagem": 0,
+"guias": 2,
+"agencias": 0,
+"restaurantes": 0,
+"leitos": 0
 }
 ]
