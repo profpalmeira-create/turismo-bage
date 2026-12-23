@@ -1,6 +1,6 @@
 name: Atualizar dados e publicar o site
 on:
-  schedule: [{cron: "17 9 * * 2"}]   # tercas; bases ja processadas nao sao baixadas de novo
+  schedule: [{cron: "17 9 * * 2,5"}]   # tercas e sextas; bases ja processadas nao sao baixadas de novo
   workflow_dispatch:
   push: {branches: [main], paths: ["site/**", "coleta/**", ".github/workflows/**"]}
 permissions: {contents: write, pages: write, id-token: write}
@@ -15,9 +15,13 @@ jobs:
       - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
       - run: pip install -r requirements.txt && sudo apt-get update -q && sudo apt-get install -yq p7zip-full unzip
+      - uses: actions/cache@v6   # registros mensais do Caged ja filtrados; se o cache sumir, sao baixados de novo
+        with: {path: raw/caged, key: "caged-${{ github.run_id }}", restore-keys: "caged-"}
       # cada fonte falha sozinha: se uma cair, o site mantem o ultimo dado dela
       - {name: IBGE, id: ibge, continue-on-error: true, run: python coleta/ibge.py}
       - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py}
+      - {name: Fronteira, id: fronteira, continue-on-error: true, run: python coleta/fronteira.py}
+      - {name: RAIS, id: rais, continue-on-error: true, run: python coleta/rais.py}
       - {name: Novo Caged, id: caged, continue-on-error: true, run: python coleta/caged.py}
       - {name: Receita Federal, id: cnpj, continue-on-error: true, run: python coleta/cnpj.py}
       - name: Guardar dados novos
@@ -30,7 +34,8 @@ jobs:
         with: {path: site}
       - {id: p, uses: actions/deploy-pages@v5}
       - name: Avisar se alguma fonte falhou
-        if: ${{ contains(fromJSON('["failure"]'), steps.ibge.outcome) || steps.cadastur.outcome == 'failure' || steps.caged.outcome == 'failure' || steps.cnpj.outcome == 'failure' }}
+        if: >-
+          ${{ contains(toJSON(steps), '"outcome": "failure"') }}
         run: |
-          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}"
+          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Fronteira ${{ steps.fronteira.outcome }}, RAIS ${{ steps.rais.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}"
           exit 1

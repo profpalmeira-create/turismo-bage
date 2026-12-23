@@ -27,3 +27,9 @@ def le(nome,padrao=None):
     except FileNotFoundError: return padrao
 def meta(**k):
     m=le("meta",{}); m.update(k); grava("meta",m)
+
+def periodo(a,m): return f"jan a {MESES[m-1]}" if m>1 else "jan"
+def mediana(v):
+    v=sorted(v); n=len(v); return None if not n else (v[n//2] if n%2 else (v[n//2-1]+v[n//2])/2)
+import unicodedata as _u
+def sem(s): return _u.normalize("NFD",str(s)).encode("ascii","ignore").decode().upper().strip()

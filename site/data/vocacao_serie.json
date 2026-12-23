@@ -1,0 +1,98 @@
+[
+{
+"ano": "2014",
+"olivais": 109.0,
+"vinhedos": 1437.0,
+"ovinos": 2370124.0,
+"bage_olivais": 0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2015",
+"olivais": 153.0,
+"vinhedos": 1478.0,
+"ovinos": 2205495.0,
+"bage_olivais": 4.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2016",
+"olivais": 169.0,
+"vinhedos": 1457.0,
+"ovinos": 1984495.0,
+"bage_olivais": 4.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2017",
+"olivais": 172.0,
+"vinhedos": 1784.0,
+"ovinos": 1866191.0,
+"bage_olivais": 4.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2018",
+"olivais": 172.0,
+"vinhedos": 1561.0,
+"ovinos": 1728935.0,
+"bage_olivais": 4.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2019",
+"olivais": 263.0,
+"vinhedos": 1540.0,
+"ovinos": 1647891.0,
+"bage_olivais": 20.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2020",
+"olivais": 463.0,
+"vinhedos": 1755.0,
+"ovinos": 1571221.0,
+"bage_olivais": 20.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2021",
+"olivais": 533.0,
+"vinhedos": 1758.0,
+"ovinos": 1615722.0,
+"bage_olivais": 20.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2022",
+"olivais": 921.0,
+"vinhedos": 1772.0,
+"ovinos": 1799648.0,
+"bage_olivais": 150.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2023",
+"olivais": 1066.0,
+"vinhedos": 1729.0,
+"ovinos": 1777682.0,
+"bage_olivais": 150.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2024",
+"olivais": 1098.0,
+"vinhedos": 1752.0,
+"ovinos": 1552877.0,
+"bage_olivais": 150.0,
+"bage_vinhedos": 149.0
+},
+{
+"ano": "2025",
+"olivais": 1170.0,
+"vinhedos": 1738.0,
+"ovinos": 1373164.0,
+"bage_olivais": 150.0,
+"bage_vinhedos": 149.0
+}
+]

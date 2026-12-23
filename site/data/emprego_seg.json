@@ -1,65 +1,112 @@
 [
 {
-"segmento": "Restaurantes",
-"admissoes": 113,
-"desligamentos": 112,
-"saldo": 1,
-"saldo_ant": -28
-},
-{
-"segmento": "Hospedagem",
-"admissoes": 81,
-"desligamentos": 74,
-"saldo": 7,
-"saldo_ant": -5
-},
-{
-"segmento": "Transporte de passageiros",
-"admissoes": 69,
-"desligamentos": 59,
-"saldo": 10,
-"saldo_ant": -2
-},
-{
-"segmento": "Lanchonetes e ambulantes",
-"admissoes": 57,
-"desligamentos": 78,
-"saldo": -21,
-"saldo_ant": 18
-},
-{
-"segmento": "Eventos e feiras",
-"admissoes": 5,
-"desligamentos": 3,
-"saldo": 2,
-"saldo_ant": 0
-},
-{
 "segmento": "Agências e operadoras",
+"dez": 8,
+"estoque": 4,
 "admissoes": 1,
 "desligamentos": 5,
 "saldo": -4,
-"saldo_ant": 0
+"saldo_ant": 0,
+"adm_ant": 1,
+"desl_ant": 1
 },
 {
 "segmento": "Bares e bebidas",
+"dez": 18,
+"estoque": 12,
 "admissoes": 1,
 "desligamentos": 7,
 "saldo": -6,
-"saldo_ant": 1
+"saldo_ant": 1,
+"adm_ant": 9,
+"desl_ant": 8
 },
 {
-"segmento": "Locação de veículos",
-"admissoes": 1,
+"segmento": "Cultura e atrações",
+"dez": 0,
+"estoque": 0,
+"admissoes": 0,
 "desligamentos": 0,
-"saldo": 1,
-"saldo_ant": 1
+"saldo": 0,
+"saldo_ant": 0,
+"adm_ant": 0,
+"desl_ant": 0
 },
 {
 "segmento": "Esporte e lazer",
+"dez": 9,
+"estoque": 8,
 "admissoes": 0,
 "desligamentos": 1,
 "saldo": -1,
-"saldo_ant": -6
+"saldo_ant": -6,
+"adm_ant": 1,
+"desl_ant": 7
+},
+{
+"segmento": "Eventos e feiras",
+"dez": 4,
+"estoque": 6,
+"admissoes": 5,
+"desligamentos": 3,
+"saldo": 2,
+"saldo_ant": 0,
+"adm_ant": 0,
+"desl_ant": 0
+},
+{
+"segmento": "Hospedagem",
+"dez": 174,
+"estoque": 181,
+"admissoes": 81,
+"desligamentos": 74,
+"saldo": 7,
+"saldo_ant": -5,
+"adm_ant": 94,
+"desl_ant": 99
+},
+{
+"segmento": "Lanchonetes e ambulantes",
+"dez": 188,
+"estoque": 167,
+"admissoes": 57,
+"desligamentos": 78,
+"saldo": -21,
+"saldo_ant": 18,
+"adm_ant": 96,
+"desl_ant": 78
+},
+{
+"segmento": "Locação de veículos",
+"dez": 2,
+"estoque": 3,
+"admissoes": 1,
+"desligamentos": 0,
+"saldo": 1,
+"saldo_ant": 1,
+"adm_ant": 1,
+"desl_ant": 0
+},
+{
+"segmento": "Restaurantes",
+"dez": 317,
+"estoque": 318,
+"admissoes": 113,
+"desligamentos": 112,
+"saldo": 1,
+"saldo_ant": -28,
+"adm_ant": 121,
+"desl_ant": 149
+},
+{
+"segmento": "Transporte de passageiros",
+"dez": 131,
+"estoque": 141,
+"admissoes": 69,
+"desligamentos": 59,
+"saldo": 10,
+"saldo_ant": -2,
+"adm_ant": 33,
+"desl_ant": 35
 }
 ]

@@ -1,0 +1,173 @@
+[
+{
+"municipio": "Bagé",
+"total": 109,
+"hospedagem": 17,
+"guias": 33,
+"agencias": 21,
+"restaurantes": 8,
+"leitos": 1201
+},
+{
+"municipio": "Aceguá",
+"total": 2,
+"hospedagem": 0,
+"guias": 0,
+"agencias": 1,
+"restaurantes": 0,
+"leitos": 0
+},
+{
+"municipio": "Hulha Negra",
+"total": 2,
+"hospedagem": 2,
+"guias": 0,
+"agencias": 0,
+"restaurantes": 0,
+"leitos": 35
+},
+{
+"municipio": "Candiota",
+"total": 9,
+"hospedagem": 0,
+"guias": 1,
+"agencias": 0,
+"restaurantes": 1,
+"leitos": 0
+},
+{
+"municipio": "Dom Pedrito",
+"total": 11,
+"hospedagem": 2,
+"guias": 1,
+"agencias": 2,
+"restaurantes": 0,
+"leitos": 70
+},
+{
+"municipio": "Lavras do Sul",
+"total": 6,
+"hospedagem": 2,
+"guias": 2,
+"agencias": 1,
+"restaurantes": 1,
+"leitos": 40
+},
+{
+"municipio": "Caçapava do Sul",
+"total": 19,
+"hospedagem": 3,
+"guias": 3,
+"agencias": 6,
+"restaurantes": 1,
+"leitos": 126
+},
+{
+"municipio": "Pinheiro Machado",
+"total": 6,
+"hospedagem": 1,
+"guias": 0,
+"agencias": 0,
+"restaurantes": 1,
+"leitos": 14
+},
+{
+"municipio": "Sant'Ana do Livramento",
+"total": 66,
+"hospedagem": 9,
+"guias": 10,
+"agencias": 20,
+"restaurantes": 2,
+"leitos": 1962
+},
+{
+"municipio": "Rosário do Sul",
+"total": 10,
+"hospedagem": 2,
+"guias": 0,
+"agencias": 2,
+"restaurantes": 0,
+"leitos": 177
+},
+{
+"municipio": "Quaraí",
+"total": 9,
+"hospedagem": 0,
+"guias": 2,
+"agencias": 3,
+"restaurantes": 1,
+"leitos": 0
+},
+{
+"municipio": "São Gabriel",
+"total": 12,
+"hospedagem": 4,
+"guias": 2,
+"agencias": 0,
+"restaurantes": 3,
+"leitos": 845
+},
+{
+"municipio": "Alegrete",
+"total": 33,
+"hospedagem": 7,
+"guias": 5,
+"agencias": 10,
+"restaurantes": 2,
+"leitos": 593
+},
+{
+"municipio": "Manoel Viana",
+"total": 0,
+"hospedagem": 0,
+"guias": 0,
+"agencias": 0,
+"restaurantes": 0,
+"leitos": 0
+},
+{
+"municipio": "Barra do Quaraí",
+"total": 3,
+"hospedagem": 0,
+"guias": 0,
+"agencias": 1,
+"restaurantes": 1,
+"leitos": 0
+},
+{
+"municipio": "Uruguaiana",
+"total": 43,
+"hospedagem": 10,
+"guias": 3,
+"agencias": 19,
+"restaurantes": 2,
+"leitos": 935
+},
+{
+"municipio": "Itaqui",
+"total": 10,
+"hospedagem": 1,
+"guias": 0,
+"agencias": 3,
+"restaurantes": 0,
+"leitos": 44
+},
+{
+"municipio": "São Borja",
+"total": 22,
+"hospedagem": 2,
+"guias": 7,
+"agencias": 7,
+"restaurantes": 0,
+"leitos": 180
+},
+{
+"municipio": "Jaguarão",
+"total": 14,
+"hospedagem": 8,
+"guias": 0,
+"agencias": 3,
+"restaurantes": 0,
+"leitos": 402
+}
+]

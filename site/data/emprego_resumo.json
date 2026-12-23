@@ -1,8 +1,12 @@
 [
 {
+"dez": 851,
+"estoque": 840,
 "admissoes": 328,
 "desligamentos": 339,
 "saldo": -11,
-"saldo_ant": -21
+"saldo_ant": -21,
+"adm_ant": 356,
+"desl_ant": 377
 }
 ]

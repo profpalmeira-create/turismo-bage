@@ -1,0 +1,154 @@
+[
+{
+"municipio": "Bagé",
+"populacao": 121929,
+"pib_pc": 36208,
+"olivais": 150.0,
+"vinhedos": 149.0,
+"ovinos": 80507.0
+},
+{
+"municipio": "Aceguá",
+"populacao": 4251,
+"pib_pc": 89941,
+"olivais": 13.0,
+"vinhedos": 0,
+"ovinos": 21117.0
+},
+{
+"municipio": "Hulha Negra",
+"populacao": 6102,
+"pib_pc": 37506,
+"olivais": 45.0,
+"vinhedos": 20.0,
+"ovinos": 9173.0
+},
+{
+"municipio": "Candiota",
+"populacao": 11012,
+"pib_pc": 154321,
+"olivais": 104.0,
+"vinhedos": 222.0,
+"ovinos": 9997.0
+},
+{
+"municipio": "Dom Pedrito",
+"populacao": 38080,
+"pib_pc": 60089,
+"olivais": 217.0,
+"vinhedos": 109.0,
+"ovinos": 83062.0
+},
+{
+"municipio": "Lavras do Sul",
+"populacao": 7290,
+"pib_pc": 50733,
+"olivais": 0,
+"vinhedos": 8.0,
+"ovinos": 62795.0
+},
+{
+"municipio": "Caçapava do Sul",
+"populacao": 33501,
+"pib_pc": 35098,
+"olivais": 138.0,
+"vinhedos": 28.0,
+"ovinos": 55515.0
+},
+{
+"municipio": "Pinheiro Machado",
+"populacao": 11394,
+"pib_pc": 31411,
+"olivais": 230.0,
+"vinhedos": 108.0,
+"ovinos": 85845.0
+},
+{
+"municipio": "Sant'Ana do Livramento",
+"populacao": 87330,
+"pib_pc": 35997,
+"olivais": 142.0,
+"vinhedos": 984.0,
+"ovinos": 264133.0
+},
+{
+"municipio": "Rosário do Sul",
+"populacao": 37673,
+"pib_pc": 39772,
+"olivais": 31.0,
+"vinhedos": 19.0,
+"ovinos": 112213.0
+},
+{
+"municipio": "Quaraí",
+"populacao": 23995,
+"pib_pc": 30009,
+"olivais": 1.0,
+"vinhedos": 74.0,
+"ovinos": 127154.0
+},
+{
+"municipio": "São Gabriel",
+"populacao": 60090,
+"pib_pc": 44648,
+"olivais": 72.0,
+"vinhedos": 0,
+"ovinos": 63261.0
+},
+{
+"municipio": "Alegrete",
+"populacao": 74285,
+"pib_pc": 41758,
+"olivais": 15.0,
+"vinhedos": 7.0,
+"ovinos": 171278.0
+},
+{
+"municipio": "Manoel Viana",
+"populacao": 6915,
+"pib_pc": 43867,
+"olivais": 0,
+"vinhedos": 0,
+"ovinos": 12575.0
+},
+{
+"municipio": "Barra do Quaraí",
+"populacao": 4340,
+"pib_pc": 76634,
+"olivais": 0,
+"vinhedos": 0,
+"ovinos": 8979.0
+},
+{
+"municipio": "Uruguaiana",
+"populacao": 120818,
+"pib_pc": 32409,
+"olivais": 0,
+"vinhedos": 7.0,
+"ovinos": 119937.0
+},
+{
+"municipio": "Itaqui",
+"populacao": 36811,
+"pib_pc": 56204,
+"olivais": 0,
+"vinhedos": 0,
+"ovinos": 21277.0
+},
+{
+"municipio": "São Borja",
+"populacao": 61311,
+"pib_pc": 41598,
+"olivais": 12.0,
+"vinhedos": 3.0,
+"ovinos": 33457.0
+},
+{
+"municipio": "Jaguarão",
+"populacao": 27396,
+"pib_pc": 37772,
+"olivais": 0,
+"vinhedos": 0,
+"ovinos": 30889.0
+}
+]

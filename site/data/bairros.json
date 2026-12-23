@@ -1,50 +1,62 @@
 [
 {
 "bairro": "Centro",
-"ativas": 410
+"ativas": 410,
+"novas": 54
 },
 {
 "bairro": "Getúlio Vargas",
-"ativas": 172
+"ativas": 172,
+"novas": 31
 },
 {
 "bairro": "Tarumã",
-"ativas": 78
+"ativas": 78,
+"novas": 13
 },
 {
 "bairro": "Castro Alves",
-"ativas": 72
+"ativas": 72,
+"novas": 13
 },
 {
 "bairro": "São Judas",
-"ativas": 63
+"ativas": 63,
+"novas": 12
 },
 {
 "bairro": "Menino Deus",
-"ativas": 63
+"ativas": 63,
+"novas": 13
 },
 {
 "bairro": "São Jorge",
-"ativas": 50
+"ativas": 50,
+"novas": 10
 },
 {
 "bairro": "Industrial I",
-"ativas": 46
+"ativas": 46,
+"novas": 11
 },
 {
 "bairro": "Passo do Príncipe",
-"ativas": 37
+"ativas": 37,
+"novas": 10
 },
 {
 "bairro": "Pedras Brancas",
-"ativas": 36
+"ativas": 36,
+"novas": 8
 },
 {
 "bairro": "Estrela D'Alva",
-"ativas": 35
+"ativas": 35,
+"novas": 8
 },
 {
 "bairro": "Habitar Brasil",
-"ativas": 35
+"ativas": 35,
+"novas": 14
 }
 ]

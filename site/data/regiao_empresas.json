@@ -1,0 +1,401 @@
+[
+{
+"municipio": "Bagé",
+"ativas": 1290,
+"mei": 911,
+"segmentos": {
+"Agências e operadoras": 39,
+"Bares e bebidas": 100,
+"Cultura e atrações": 54,
+"Esporte e lazer": 51,
+"Eventos e feiras": 97,
+"Hospedagem": 42,
+"Lanchonetes e ambulantes": 496,
+"Locação de veículos": 4,
+"Restaurantes": 144,
+"Transporte de passageiros": 263
+},
+"ab_ant": 227,
+"ab": 273,
+"bx_ant": 154,
+"bx": 191
+},
+{
+"municipio": "Aceguá",
+"ativas": 45,
+"mei": 33,
+"segmentos": {
+"Agências e operadoras": 1,
+"Bares e bebidas": 2,
+"Cultura e atrações": 0,
+"Esporte e lazer": 0,
+"Eventos e feiras": 2,
+"Hospedagem": 2,
+"Lanchonetes e ambulantes": 23,
+"Locação de veículos": 0,
+"Restaurantes": 11,
+"Transporte de passageiros": 4
+},
+"ab_ant": 8,
+"ab": 8,
+"bx_ant": 5,
+"bx": 4
+},
+{
+"municipio": "Hulha Negra",
+"ativas": 39,
+"mei": 31,
+"segmentos": {
+"Agências e operadoras": 2,
+"Bares e bebidas": 9,
+"Cultura e atrações": 1,
+"Esporte e lazer": 0,
+"Eventos e feiras": 5,
+"Hospedagem": 2,
+"Lanchonetes e ambulantes": 10,
+"Locação de veículos": 0,
+"Restaurantes": 8,
+"Transporte de passageiros": 2
+},
+"ab_ant": 7,
+"ab": 9,
+"bx_ant": 1,
+"bx": 10
+},
+{
+"municipio": "Candiota",
+"ativas": 139,
+"mei": 82,
+"segmentos": {
+"Agências e operadoras": 5,
+"Bares e bebidas": 9,
+"Cultura e atrações": 4,
+"Esporte e lazer": 6,
+"Eventos e feiras": 11,
+"Hospedagem": 13,
+"Lanchonetes e ambulantes": 53,
+"Locação de veículos": 1,
+"Restaurantes": 18,
+"Transporte de passageiros": 19
+},
+"ab_ant": 15,
+"ab": 20,
+"bx_ant": 13,
+"bx": 18
+},
+{
+"municipio": "Dom Pedrito",
+"ativas": 346,
+"mei": 257,
+"segmentos": {
+"Agências e operadoras": 10,
+"Bares e bebidas": 22,
+"Cultura e atrações": 11,
+"Esporte e lazer": 16,
+"Eventos e feiras": 24,
+"Hospedagem": 14,
+"Lanchonetes e ambulantes": 121,
+"Locação de veículos": 1,
+"Restaurantes": 26,
+"Transporte de passageiros": 101
+},
+"ab_ant": 48,
+"ab": 59,
+"bx_ant": 49,
+"bx": 57
+},
+{
+"municipio": "Lavras do Sul",
+"ativas": 118,
+"mei": 89,
+"segmentos": {
+"Agências e operadoras": 2,
+"Bares e bebidas": 18,
+"Cultura e atrações": 2,
+"Esporte e lazer": 0,
+"Eventos e feiras": 11,
+"Hospedagem": 10,
+"Lanchonetes e ambulantes": 44,
+"Locação de veículos": 1,
+"Restaurantes": 6,
+"Transporte de passageiros": 24
+},
+"ab_ant": 13,
+"ab": 20,
+"bx_ant": 7,
+"bx": 10
+},
+{
+"municipio": "Caçapava do Sul",
+"ativas": 252,
+"mei": 146,
+"segmentos": {
+"Agências e operadoras": 14,
+"Bares e bebidas": 19,
+"Cultura e atrações": 15,
+"Esporte e lazer": 10,
+"Eventos e feiras": 19,
+"Hospedagem": 18,
+"Lanchonetes e ambulantes": 75,
+"Locação de veículos": 0,
+"Restaurantes": 41,
+"Transporte de passageiros": 41
+},
+"ab_ant": 39,
+"ab": 46,
+"bx_ant": 30,
+"bx": 32
+},
+{
+"municipio": "Pinheiro Machado",
+"ativas": 90,
+"mei": 66,
+"segmentos": {
+"Agências e operadoras": 0,
+"Bares e bebidas": 14,
+"Cultura e atrações": 5,
+"Esporte e lazer": 6,
+"Eventos e feiras": 3,
+"Hospedagem": 6,
+"Lanchonetes e ambulantes": 34,
+"Locação de veículos": 1,
+"Restaurantes": 9,
+"Transporte de passageiros": 12
+},
+"ab_ant": 15,
+"ab": 14,
+"bx_ant": 10,
+"bx": 13
+},
+{
+"municipio": "Sant'Ana do Livramento",
+"ativas": 1233,
+"mei": 861,
+"segmentos": {
+"Agências e operadoras": 63,
+"Bares e bebidas": 34,
+"Cultura e atrações": 57,
+"Esporte e lazer": 48,
+"Eventos e feiras": 85,
+"Hospedagem": 57,
+"Lanchonetes e ambulantes": 353,
+"Locação de veículos": 8,
+"Restaurantes": 107,
+"Transporte de passageiros": 421
+},
+"ab_ant": 183,
+"ab": 333,
+"bx_ant": 77,
+"bx": 121
+},
+{
+"municipio": "Rosário do Sul",
+"ativas": 344,
+"mei": 221,
+"segmentos": {
+"Agências e operadoras": 6,
+"Bares e bebidas": 24,
+"Cultura e atrações": 15,
+"Esporte e lazer": 14,
+"Eventos e feiras": 20,
+"Hospedagem": 15,
+"Lanchonetes e ambulantes": 161,
+"Locação de veículos": 0,
+"Restaurantes": 35,
+"Transporte de passageiros": 54
+},
+"ab_ant": 48,
+"ab": 54,
+"bx_ant": 35,
+"bx": 41
+},
+{
+"municipio": "Quaraí",
+"ativas": 221,
+"mei": 150,
+"segmentos": {
+"Agências e operadoras": 8,
+"Bares e bebidas": 7,
+"Cultura e atrações": 9,
+"Esporte e lazer": 14,
+"Eventos e feiras": 13,
+"Hospedagem": 4,
+"Lanchonetes e ambulantes": 111,
+"Locação de veículos": 0,
+"Restaurantes": 22,
+"Transporte de passageiros": 33
+},
+"ab_ant": 36,
+"ab": 30,
+"bx_ant": 18,
+"bx": 25
+},
+{
+"municipio": "São Gabriel",
+"ativas": 569,
+"mei": 378,
+"segmentos": {
+"Agências e operadoras": 16,
+"Bares e bebidas": 57,
+"Cultura e atrações": 32,
+"Esporte e lazer": 25,
+"Eventos e feiras": 33,
+"Hospedagem": 55,
+"Lanchonetes e ambulantes": 172,
+"Locação de veículos": 3,
+"Restaurantes": 58,
+"Transporte de passageiros": 118
+},
+"ab_ant": 95,
+"ab": 103,
+"bx_ant": 63,
+"bx": 72
+},
+{
+"municipio": "Alegrete",
+"ativas": 925,
+"mei": 668,
+"segmentos": {
+"Agências e operadoras": 17,
+"Bares e bebidas": 67,
+"Cultura e atrações": 29,
+"Esporte e lazer": 37,
+"Eventos e feiras": 58,
+"Hospedagem": 22,
+"Lanchonetes e ambulantes": 346,
+"Locação de veículos": 4,
+"Restaurantes": 50,
+"Transporte de passageiros": 295
+},
+"ab_ant": 194,
+"ab": 197,
+"bx_ant": 66,
+"bx": 131
+},
+{
+"municipio": "Manoel Viana",
+"ativas": 82,
+"mei": 61,
+"segmentos": {
+"Agências e operadoras": 1,
+"Bares e bebidas": 20,
+"Cultura e atrações": 3,
+"Esporte e lazer": 3,
+"Eventos e feiras": 7,
+"Hospedagem": 2,
+"Lanchonetes e ambulantes": 24,
+"Locação de veículos": 0,
+"Restaurantes": 3,
+"Transporte de passageiros": 19
+},
+"ab_ant": 15,
+"ab": 7,
+"bx_ant": 5,
+"bx": 7
+},
+{
+"municipio": "Barra do Quaraí",
+"ativas": 60,
+"mei": 46,
+"segmentos": {
+"Agências e operadoras": 3,
+"Bares e bebidas": 7,
+"Cultura e atrações": 0,
+"Esporte e lazer": 1,
+"Eventos e feiras": 1,
+"Hospedagem": 2,
+"Lanchonetes e ambulantes": 32,
+"Locação de veículos": 1,
+"Restaurantes": 3,
+"Transporte de passageiros": 10
+},
+"ab_ant": 8,
+"ab": 15,
+"bx_ant": 5,
+"bx": 8
+},
+{
+"municipio": "Uruguaiana",
+"ativas": 1345,
+"mei": 958,
+"segmentos": {
+"Agências e operadoras": 47,
+"Bares e bebidas": 84,
+"Cultura e atrações": 34,
+"Esporte e lazer": 52,
+"Eventos e feiras": 84,
+"Hospedagem": 49,
+"Lanchonetes e ambulantes": 539,
+"Locação de veículos": 5,
+"Restaurantes": 140,
+"Transporte de passageiros": 311
+},
+"ab_ant": 268,
+"ab": 289,
+"bx_ant": 144,
+"bx": 185
+},
+{
+"municipio": "Itaqui",
+"ativas": 311,
+"mei": 192,
+"segmentos": {
+"Agências e operadoras": 5,
+"Bares e bebidas": 23,
+"Cultura e atrações": 16,
+"Esporte e lazer": 17,
+"Eventos e feiras": 32,
+"Hospedagem": 10,
+"Lanchonetes e ambulantes": 120,
+"Locação de veículos": 2,
+"Restaurantes": 33,
+"Transporte de passageiros": 53
+},
+"ab_ant": 50,
+"ab": 51,
+"bx_ant": 30,
+"bx": 29
+},
+{
+"municipio": "São Borja",
+"ativas": 533,
+"mei": 343,
+"segmentos": {
+"Agências e operadoras": 13,
+"Bares e bebidas": 44,
+"Cultura e atrações": 25,
+"Esporte e lazer": 30,
+"Eventos e feiras": 36,
+"Hospedagem": 27,
+"Lanchonetes e ambulantes": 188,
+"Locação de veículos": 5,
+"Restaurantes": 52,
+"Transporte de passageiros": 113
+},
+"ab_ant": 82,
+"ab": 101,
+"bx_ant": 47,
+"bx": 72
+},
+{
+"municipio": "Jaguarão",
+"ativas": 364,
+"mei": 257,
+"segmentos": {
+"Agências e operadoras": 12,
+"Bares e bebidas": 16,
+"Cultura e atrações": 14,
+"Esporte e lazer": 23,
+"Eventos e feiras": 26,
+"Hospedagem": 21,
+"Lanchonetes e ambulantes": 152,
+"Locação de veículos": 1,
+"Restaurantes": 37,
+"Transporte de passageiros": 62
+},
+"ab_ant": 39,
+"ab": 62,
+"bx_ant": 32,
+"bx": 56
+}
+]

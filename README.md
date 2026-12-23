@@ -1,15 +1,19 @@
-# Turismo de Bagé em dados
+# Pampa em Números
 
-Site estático com indicadores do turismo de Bagé (RS), atualizado por GitHub Actions a partir de fontes públicas.
+Site estático com indicadores do turismo em Bagé e em 19 municípios da Campanha e da Fronteira gaúcha, atualizado por GitHub Actions a partir de fontes públicas.
+
+Dois painéis, uma coleta: `site/index.html` (Bagé) e `site/regiao/index.html` (Campanha, Pampa e Fronteira).
 
 | Fonte | Script | Ritmo da fonte |
 |---|---|---|
 | Receita Federal, Dados Abertos do CNPJ | `coleta/cnpj.py` | mensal |
 | Ministério do Trabalho, Novo Caged | `coleta/caged.py` | mensal |
+| Ministério do Trabalho, RAIS Vínculos | `coleta/rais.py` | anual (mudar `ANO` quando sair a nova base) |
+| Ministério do Turismo (chegadas), Banco Central e Anac | `coleta/fronteira.py` | mensal |
 | Ministério do Turismo, Cadastur | `coleta/cadastur.py` | trimestral |
-| IBGE, Sidra | `coleta/ibge.py` | anual |
+| IBGE, Sidra (população, PIB, olivais, vinhedos, ovinos) | `coleta/ibge.py` | anual |
 
-A rotina roda toda terça-feira e só baixa bases novas. Para rodar na hora: aba **Actions**, "Atualizar dados e publicar o site", **Run workflow**.
+A rotina roda às terças e sextas e só baixa bases novas. Para rodar na hora: aba **Actions**, "Atualizar dados e publicar o site", **Run workflow**.
 Se uma fonte falhar, o site mantém o último dado dela e a execução aparece com erro.
 
 Antes da primeira publicação: **Settings > Pages > Source: GitHub Actions**.

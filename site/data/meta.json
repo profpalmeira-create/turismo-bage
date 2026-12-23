@@ -11,5 +11,15 @@
 "caged_ate": "out/2026",
 "caged_ano": "2026",
 "caged_ano_ant": "2025",
-"caged_periodo": "jan a out"
+"caged_periodo": "jan a out",
+"pam_ano": "2025",
+"pop_ano": "2026",
+"chegadas_periodo": "jan a nov",
+"chegadas_ano": "2026",
+"chegadas_ano_ant": "2025",
+"anac_base": "Dec 2026",
+"anac_ate": "nov/2026",
+"cnpj_versao": 2,
+"rais_ano": "2025",
+"caged_versao": 1
 }
