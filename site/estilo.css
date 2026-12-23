@@ -25,3 +25,4 @@ footer{border-top:1px solid var(--linha);margin-top:34px;padding:20px 0 46px;fon
 @media print{nav{display:none}.c{break-inside:avoid}.topo{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 .outro{margin:12px 0 0;font-size:15px}.outro a{color:var(--topot)}.topo.regiao{background:#5a2f22}@media(prefers-color-scheme:dark){.topo.regiao{background:#43241b}}
 .autor{margin:14px 0 0;font-size:15px}.topo .autor{color:var(--topot)}footer .autor{margin:0 0 10px;color:var(--tinta)}
+.topo .w{position:relative}.logo{position:absolute;top:0;right:20px;width:clamp(124px,21vw,250px);height:auto}@media(max-width:760px){.logo{top:-14px}.topo .marca{padding-right:140px;min-height:34px}}
