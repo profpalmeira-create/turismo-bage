@@ -1,0 +1,65 @@
+[
+{
+"segmento": "Restaurantes",
+"admissoes": 113,
+"desligamentos": 112,
+"saldo": 1,
+"saldo_ant": -28
+},
+{
+"segmento": "Hospedagem",
+"admissoes": 81,
+"desligamentos": 74,
+"saldo": 7,
+"saldo_ant": -5
+},
+{
+"segmento": "Transporte de passageiros",
+"admissoes": 69,
+"desligamentos": 59,
+"saldo": 10,
+"saldo_ant": -2
+},
+{
+"segmento": "Lanchonetes e ambulantes",
+"admissoes": 57,
+"desligamentos": 78,
+"saldo": -21,
+"saldo_ant": 18
+},
+{
+"segmento": "Eventos e feiras",
+"admissoes": 5,
+"desligamentos": 3,
+"saldo": 2,
+"saldo_ant": 0
+},
+{
+"segmento": "Agências e operadoras",
+"admissoes": 1,
+"desligamentos": 5,
+"saldo": -4,
+"saldo_ant": 0
+},
+{
+"segmento": "Bares e bebidas",
+"admissoes": 1,
+"desligamentos": 7,
+"saldo": -6,
+"saldo_ant": 1
+},
+{
+"segmento": "Locação de veículos",
+"admissoes": 1,
+"desligamentos": 0,
+"saldo": 1,
+"saldo_ant": 1
+},
+{
+"segmento": "Esporte e lazer",
+"admissoes": 0,
+"desligamentos": 1,
+"saldo": -1,
+"saldo_ant": -6
+}
+]

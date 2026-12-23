@@ -1,0 +1,112 @@
+[
+{
+"mes": "2025-01",
+"admissoes": 30,
+"desligamentos": 40
+},
+{
+"mes": "2025-02",
+"admissoes": 35,
+"desligamentos": 45
+},
+{
+"mes": "2025-03",
+"admissoes": 42,
+"desligamentos": 45
+},
+{
+"mes": "2025-04",
+"admissoes": 62,
+"desligamentos": 45
+},
+{
+"mes": "2025-05",
+"admissoes": 30,
+"desligamentos": 26
+},
+{
+"mes": "2025-06",
+"admissoes": 23,
+"desligamentos": 35
+},
+{
+"mes": "2025-07",
+"admissoes": 37,
+"desligamentos": 28
+},
+{
+"mes": "2025-08",
+"admissoes": 29,
+"desligamentos": 31
+},
+{
+"mes": "2025-09",
+"admissoes": 36,
+"desligamentos": 39
+},
+{
+"mes": "2025-10",
+"admissoes": 32,
+"desligamentos": 43
+},
+{
+"mes": "2025-11",
+"admissoes": 41,
+"desligamentos": 38
+},
+{
+"mes": "2025-12",
+"admissoes": 22,
+"desligamentos": 35
+},
+{
+"mes": "2026-01",
+"admissoes": 20,
+"desligamentos": 38
+},
+{
+"mes": "2026-02",
+"admissoes": 19,
+"desligamentos": 24
+},
+{
+"mes": "2026-03",
+"admissoes": 36,
+"desligamentos": 36
+},
+{
+"mes": "2026-04",
+"admissoes": 32,
+"desligamentos": 33
+},
+{
+"mes": "2026-05",
+"admissoes": 30,
+"desligamentos": 33
+},
+{
+"mes": "2026-06",
+"admissoes": 38,
+"desligamentos": 30
+},
+{
+"mes": "2026-07",
+"admissoes": 44,
+"desligamentos": 27
+},
+{
+"mes": "2026-08",
+"admissoes": 46,
+"desligamentos": 48
+},
+{
+"mes": "2026-09",
+"admissoes": 24,
+"desligamentos": 27
+},
+{
+"mes": "2026-10",
+"admissoes": 39,
+"desligamentos": 43
+}
+]

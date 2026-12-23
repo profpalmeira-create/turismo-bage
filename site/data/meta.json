@@ -6,5 +6,10 @@
 "cnpj_periodo": "jan a nov",
 "cnpj_ano": "2026",
 "cnpj_ano_ant": "2025",
-"cnpj_ate": "nov/2026"
+"cnpj_ate": "nov/2026",
+"caged_ref": "202610",
+"caged_ate": "out/2026",
+"caged_ano": "2026",
+"caged_ano_ant": "2025",
+"caged_periodo": "jan a out"
 }
