@@ -188,5 +188,35 @@
 "saldo_ant": 18,
 "adm_ant": 120,
 "desl_ant": 102
+},
+{
+"municipio": "Santa Margarida do Sul",
+"dez": 13,
+"admissoes": 6,
+"desligamentos": 6,
+"saldo": 0,
+"saldo_ant": 4,
+"adm_ant": 9,
+"desl_ant": 5
+},
+{
+"municipio": "Pedras Altas",
+"dez": 0,
+"admissoes": 0,
+"desligamentos": 0,
+"saldo": 0,
+"saldo_ant": -1,
+"adm_ant": 0,
+"desl_ant": 1
+},
+{
+"municipio": "Piratini",
+"dez": 35,
+"admissoes": 7,
+"desligamentos": 9,
+"saldo": -2,
+"saldo_ant": 4,
+"adm_ant": 15,
+"desl_ant": 11
 }
 ]
