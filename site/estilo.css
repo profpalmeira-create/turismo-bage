@@ -26,3 +26,11 @@ footer{border-top:1px solid var(--linha);margin-top:34px;padding:20px 0 46px;fon
 .outro{margin:12px 0 0;font-size:15px}.outro a{color:var(--topot)}.topo.regiao{background:#5a2f22}@media(prefers-color-scheme:dark){.topo.regiao{background:#43241b}}
 .autor{margin:14px 0 0;font-size:15px}.topo .autor{color:var(--topot)}footer .autor{margin:0 0 10px;color:var(--tinta)}
 .topo .w{position:relative}.logo{position:absolute;top:0;right:20px;width:clamp(124px,21vw,250px);height:auto}@media(max-width:760px){.logo{top:-14px}.topo .marca{padding-right:140px;min-height:34px}}
+.apatur{display:flex;align-items:center;gap:12px;margin:18px 0 0;color:var(--topot);text-decoration:none;font-size:14px;line-height:1.35;width:fit-content}.apatur img{background:#fff;border-radius:6px;padding:4px;width:74px;height:auto;flex:none}.apatur span{max-width:24ch}.apatur:hover span{text-decoration:underline}
+@media(min-width:961px){.apatur{position:absolute;right:20px;top:88px;margin:0;width:250px}}
+.igr{display:flex;gap:18px;align-items:center;border-top:1px solid var(--linha);padding:16px 0 4px}.igr img{background:#fff;border-radius:6px;padding:5px;flex:none;width:100px;height:auto}.igr p{margin:0;font-size:15px;max-width:75ch}
+:root{--m1:var(--c1);--m2:color-mix(in oklab,var(--c1) 58%,var(--esc0));--m3:color-mix(in oklab,var(--c1) 26%,var(--esc0));--m0:color-mix(in oklab,var(--c0) 38%,var(--papel))}
+.m0{background:var(--m0)}.m1{background:var(--m1)}.m2{background:var(--m2)}.m3{background:var(--m3)}
+.cat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin:0 0 16px}.cat>div{border-top:6px solid var(--m1);padding-top:10px}.cat .k2{border-color:var(--m2)}.cat .k3{border-color:var(--m3)}.cat .k0{border-color:var(--c0)}.cat p{margin:0;font-size:14px;color:var(--suave)}.cat .cid{color:var(--tinta);font-size:15px;font-weight:600;margin-top:8px}
+.n2{font-size:23px;line-height:1.3}.esq th,.esq td{text-align:left}.mes{min-width:640px}.mes th,.mes td{text-align:center;padding:6px 2px;border:0}.mes th:first-child,.mes td:first-child{text-align:left;padding-right:10px;width:170px}.mes i{display:block;height:22px;border-radius:3px;background:var(--esc0)}.mes i.on{background:var(--c1)}
+.mes{table-layout:fixed}

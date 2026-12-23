@@ -1,0 +1,442 @@
+{
+"dimensoes": [
+"Governança",
+"Recursos Culturais/Naturais",
+"Serviços Turísticos",
+"Infraestrutura Transporte",
+"Estrutura Econômica",
+"Especialização Turística",
+"Conectividade Internet",
+"Segurança",
+"Saúde",
+"Demanda"
+],
+"mediana": [
+56.0,
+0.0,
+0.26,
+15.14,
+44.34,
+1.29,
+73.06,
+98.51,
+11.26,
+1.01
+],
+"municipios_rs": 317,
+"cidades": [
+{
+"municipio": "Bagé",
+"no_mapa": true,
+"classe2019": "B",
+"regiao": "Pampa Gaúcho",
+"categoria": "Município turístico",
+"notas": [
+74.0,
+0.09,
+31.46,
+40.69,
+45.54,
+2.82,
+80.41,
+98.04,
+14.03,
+3.8
+],
+"pos": [
+42,
+116,
+18,
+19,
+151,
+42,
+77,
+166,
+123,
+12
+],
+"hospedagens": 20,
+"leitos": 1586,
+"meses": [
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11
+],
+"plano": "Sim",
+"inventario": "Sim",
+"fungetur": "Não"
+},
+{
+"municipio": "Aceguá",
+"no_mapa": true,
+"classe2019": "D",
+"regiao": "Pampa Gaúcho",
+"categoria": "Município de apoio ao turismo",
+"notas": [
+14.0,
+0.03,
+0.0,
+27.79,
+52.31,
+1.16,
+37.5,
+100.0,
+18.48,
+0.46
+],
+"pos": [
+219,
+129,
+256,
+87,
+83,
+173,
+312,
+1,
+72,
+280
+],
+"hospedagens": 1,
+"leitos": 12,
+"meses": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12
+],
+"plano": "Sim",
+"inventario": "Não",
+"fungetur": "Não"
+},
+{
+"municipio": "Hulha Negra",
+"no_mapa": true,
+"classe2019": null,
+"regiao": "Pampa Gaúcho",
+"categoria": "Município de apoio ao turismo",
+"notas": [
+14.0,
+0.05,
+0.0,
+32.45,
+36.55,
+0.24,
+47.98,
+96.93,
+2.5,
+0.42
+],
+"pos": [
+219,
+124,
+256,
+57,
+242,
+280,
+294,
+183,
+317,
+283
+],
+"hospedagens": 1,
+"leitos": 16,
+"meses": [
+3,
+4,
+5,
+6,
+7,
+8
+],
+"plano": "Não",
+"inventario": "Não",
+"fungetur": "Não"
+},
+{
+"municipio": "Candiota",
+"no_mapa": true,
+"classe2019": "D",
+"regiao": "Pampa Gaúcho",
+"categoria": "Município com oferta turística complementar",
+"notas": [
+14.0,
+0.0,
+26.66,
+31.27,
+47.62,
+2.77,
+60.91,
+83.56,
+9.69,
+0.45
+],
+"pos": [
+219,
+135,
+43,
+68,
+124,
+45,
+251,
+300,
+189,
+281
+],
+"hospedagens": 8,
+"leitos": 200,
+"meses": [
+1,
+2,
+3,
+4,
+5,
+6,
+7,
+8,
+9,
+10,
+11,
+12
+],
+"plano": "Não",
+"inventario": "Não",
+"fungetur": "Não"
+},
+{
+"municipio": "Dom Pedrito",
+"no_mapa": false,
+"classe2019": "D"
+},
+{
+"municipio": "Lavras do Sul",
+"no_mapa": true,
+"classe2019": "D",
+"regiao": "Pampa Gaúcho",
+"categoria": "Município de apoio ao turismo",
+"notas": [
+14.0,
+0.07,
+0.01,
+3.28,
+41.8,
+1.01,
+68.19,
+100.0,
+14.25,
+0.42
+],
+"pos": [
+219,
+120,
+245,
+295,
+192,
+192,
+201,
+1,
+119,
+283
+],
+"hospedagens": 17,
+"leitos": 212,
+"meses": [
+1,
+2,
+11,
+12
+],
+"plano": "Não",
+"inventario": "Sim",
+"fungetur": "Não"
+},
+{
+"municipio": "Caçapava do Sul",
+"no_mapa": false,
+"classe2019": "C"
+},
+{
+"municipio": "Pinheiro Machado",
+"no_mapa": false,
+"classe2019": "D"
+},
+{
+"municipio": "Sant'Ana do Livramento",
+"no_mapa": true,
+"classe2019": "B",
+"regiao": "Pampa Gaúcho",
+"categoria": "Município turístico",
+"notas": [
+74.0,
+5.45,
+32.17,
+31.15,
+43.93,
+4.1,
+77.73,
+92.42,
+11.47,
+0.81
+],
+"pos": [
+42,
+14,
+13,
+69,
+165,
+23,
+113,
+255,
+157,
+275
+],
+"hospedagens": 37,
+"leitos": 2000,
+"meses": [
+2,
+4,
+7,
+11
+],
+"plano": "Sim",
+"inventario": "Não",
+"fungetur": "Não"
+},
+{
+"municipio": "Rosário do Sul",
+"no_mapa": false,
+"classe2019": "C"
+},
+{
+"municipio": "Quaraí",
+"no_mapa": false,
+"classe2019": "D"
+},
+{
+"municipio": "São Gabriel",
+"no_mapa": false,
+"classe2019": "B"
+},
+{
+"municipio": "Alegrete",
+"no_mapa": false,
+"classe2019": "C"
+},
+{
+"municipio": "Manoel Viana",
+"no_mapa": false,
+"classe2019": "D"
+},
+{
+"municipio": "Barra do Quaraí",
+"no_mapa": false,
+"classe2019": "E"
+},
+{
+"municipio": "Uruguaiana",
+"no_mapa": true,
+"classe2019": "B",
+"regiao": "Fronteira",
+"categoria": "Município turístico",
+"notas": [
+60.0,
+0.0,
+34.55,
+40.7,
+46.87,
+2.25,
+78.49,
+92.02,
+14.39,
+7.33
+],
+"pos": [
+132,
+135,
+9,
+18,
+134,
+68,
+104,
+262,
+118,
+7
+],
+"hospedagens": 16,
+"leitos": 1320,
+"meses": [
+1,
+2,
+3,
+12
+],
+"plano": "Sim",
+"inventario": "Não",
+"fungetur": "Não"
+},
+{
+"municipio": "Itaqui",
+"no_mapa": false,
+"classe2019": "D"
+},
+{
+"municipio": "São Borja",
+"no_mapa": false,
+"classe2019": "C"
+},
+{
+"municipio": "Jaguarão",
+"no_mapa": true,
+"classe2019": "C",
+"regiao": "Costa Doce Gaúcha",
+"categoria": "Município com oferta turística complementar",
+"notas": [
+56.0,
+0.13,
+26.0,
+26.7,
+40.39,
+3.33,
+79.22,
+98.25,
+9.72,
+0.06
+],
+"pos": [
+142,
+106,
+44,
+93,
+207,
+31,
+95,
+161,
+187,
+310
+],
+"hospedagens": 14,
+"leitos": 450,
+"meses": [
+1,
+2,
+12
+],
+"plano": "Não",
+"inventario": "Não",
+"fungetur": "Não"
+}
+]
+}

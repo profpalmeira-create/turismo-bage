@@ -11,6 +11,8 @@ Dois painéis, uma coleta: `site/index.html` (Bagé) e `site/regiao/index.html` 
 | Ministério do Trabalho, RAIS Vínculos | `coleta/rais.py` | anual (mudar `ANO` quando sair a nova base) |
 | Ministério do Turismo (chegadas), Banco Central e Anac | `coleta/fronteira.py` | mensal |
 | Ministério do Turismo, Cadastur | `coleta/cadastur.py` | trimestral |
+| Ministério do Turismo, Mapa do Turismo Brasileiro | `coleta/mapatur.py` | contínuo (categoria, notas e respostas dos municípios) |
+| Ministério do Turismo, Fungetur | `coleta/fungetur.py` | periódico, um arquivo por ano |
 | IBGE, Sidra (população, PIB, olivais, vinhedos, ovinos) | `coleta/ibge.py` | anual |
 
 A rotina roda às terças e sextas e só baixa bases novas. Para rodar na hora: aba **Actions**, "Atualizar dados e publicar o site", **Run workflow**.

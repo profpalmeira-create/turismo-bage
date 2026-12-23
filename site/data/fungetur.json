@@ -1,0 +1,97 @@
+{
+"anos": [
+{
+"ano": 2019,
+"rs_n": 15,
+"rs_valor": 39892408,
+"n": 1,
+"valor": 1720971
+},
+{
+"ano": 2020,
+"rs_n": 34,
+"rs_valor": 94199505,
+"n": 0,
+"valor": 0
+},
+{
+"ano": 2021,
+"rs_n": 296,
+"rs_valor": 118423754,
+"n": 5,
+"valor": 1500093
+},
+{
+"ano": 2022,
+"rs_n": 72,
+"rs_valor": 101943222,
+"n": 0,
+"valor": 0
+},
+{
+"ano": 2023,
+"rs_n": 620,
+"rs_valor": 248168005,
+"n": 9,
+"valor": 8152841
+},
+{
+"ano": 2024,
+"rs_n": 437,
+"rs_valor": 260179546,
+"n": 4,
+"valor": 767200
+},
+{
+"ano": 2025,
+"rs_n": 315,
+"rs_valor": 145482947,
+"n": 4,
+"valor": 599019
+},
+{
+"ano": 2026,
+"rs_n": 22,
+"rs_valor": 10010448,
+"n": 0,
+"valor": 0
+}
+],
+"cidades": [
+{
+"municipio": "Candiota",
+"n": 1,
+"valor": 4534400
+},
+{
+"municipio": "São Borja",
+"n": 14,
+"valor": 2736418
+},
+{
+"municipio": "Alegrete",
+"n": 1,
+"valor": 1720971
+},
+{
+"municipio": "São Gabriel",
+"n": 2,
+"valor": 1592535
+},
+{
+"municipio": "Uruguaiana",
+"n": 3,
+"valor": 1107200
+},
+{
+"municipio": "Pinheiro Machado",
+"n": 1,
+"valor": 848600
+},
+{
+"municipio": "Rosário do Sul",
+"n": 1,
+"valor": 200000
+}
+]
+}
