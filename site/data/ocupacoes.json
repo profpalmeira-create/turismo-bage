@@ -1,0 +1,51 @@
+[
+{
+"ocupacao": "Auxiliar de serviços de alimentação",
+"admissoes": 52,
+"saldo": 2,
+"salario": 1900,
+"salario_ant": 1695
+},
+{
+"ocupacao": "Camareiro de hotel",
+"admissoes": 44,
+"saldo": 1,
+"salario": 1830,
+"salario_ant": 1610
+},
+{
+"ocupacao": "Motorista de ônibus rodoviário",
+"admissoes": 33,
+"saldo": 14,
+"salario": 3043,
+"salario_ant": 2940
+},
+{
+"ocupacao": "Atendente de lanchonete",
+"admissoes": 29,
+"saldo": -3,
+"salario": 1830,
+"salario_ant": 1595
+},
+{
+"ocupacao": "Cozinheiro geral",
+"admissoes": 25,
+"saldo": -7,
+"salario": 1830,
+"salario_ant": 1695
+},
+{
+"ocupacao": "Garçom",
+"admissoes": 21,
+"saldo": -9,
+"salario": 1577,
+"salario_ant": 1830
+},
+{
+"ocupacao": "Recepcionista de hotel",
+"admissoes": 15,
+"saldo": 4,
+"salario": 1830,
+"salario_ant": 1705
+}
+]

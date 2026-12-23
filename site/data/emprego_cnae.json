@@ -1,0 +1,212 @@
+[
+{
+"cnae": "4922101",
+"estoque": 18,
+"admissoes": 4,
+"desligamentos": 8,
+"saldo": -4,
+"saldo_ant": 0,
+"adm_ant": 5,
+"desl_ant": 5
+},
+{
+"cnae": "4923001",
+"estoque": 0,
+"admissoes": 0,
+"desligamentos": 6,
+"saldo": -6,
+"saldo_ant": 5,
+"adm_ant": 5,
+"desl_ant": 0
+},
+{
+"cnae": "4929901",
+"estoque": 1,
+"admissoes": 1,
+"desligamentos": 1,
+"saldo": 0,
+"saldo_ant": 0,
+"adm_ant": 0,
+"desl_ant": 0
+},
+{
+"cnae": "4929902",
+"estoque": 119,
+"admissoes": 64,
+"desligamentos": 44,
+"saldo": 20,
+"saldo_ant": -7,
+"adm_ant": 23,
+"desl_ant": 30
+},
+{
+"cnae": "4929904",
+"estoque": 3,
+"admissoes": 0,
+"desligamentos": 0,
+"saldo": 0,
+"saldo_ant": 0,
+"adm_ant": 0,
+"desl_ant": 0
+},
+{
+"cnae": "5510801",
+"estoque": 171,
+"admissoes": 79,
+"desligamentos": 70,
+"saldo": 9,
+"saldo_ant": -6,
+"adm_ant": 90,
+"desl_ant": 96
+},
+{
+"cnae": "5590602",
+"estoque": 1,
+"admissoes": 0,
+"desligamentos": 0,
+"saldo": 0,
+"saldo_ant": 0,
+"adm_ant": 0,
+"desl_ant": 0
+},
+{
+"cnae": "5590603",
+"estoque": 6,
+"admissoes": 2,
+"desligamentos": 3,
+"saldo": -1,
+"saldo_ant": 1,
+"adm_ant": 3,
+"desl_ant": 2
+},
+{
+"cnae": "5590699",
+"estoque": 3,
+"admissoes": 0,
+"desligamentos": 1,
+"saldo": -1,
+"saldo_ant": 0,
+"adm_ant": 1,
+"desl_ant": 1
+},
+{
+"cnae": "5611201",
+"estoque": 338,
+"admissoes": 113,
+"desligamentos": 112,
+"saldo": 1,
+"saldo_ant": -28,
+"adm_ant": 121,
+"desl_ant": 149
+},
+{
+"cnae": "5611203",
+"estoque": 170,
+"admissoes": 56,
+"desligamentos": 73,
+"saldo": -17,
+"saldo_ant": 23,
+"adm_ant": 95,
+"desl_ant": 72
+},
+{
+"cnae": "5611204",
+"estoque": 8,
+"admissoes": 1,
+"desligamentos": 3,
+"saldo": -2,
+"saldo_ant": -2,
+"adm_ant": 2,
+"desl_ant": 4
+},
+{
+"cnae": "5611205",
+"estoque": 5,
+"admissoes": 0,
+"desligamentos": 4,
+"saldo": -4,
+"saldo_ant": 3,
+"adm_ant": 7,
+"desl_ant": 4
+},
+{
+"cnae": "5612100",
+"estoque": 11,
+"admissoes": 1,
+"desligamentos": 5,
+"saldo": -4,
+"saldo_ant": -5,
+"adm_ant": 1,
+"desl_ant": 6
+},
+{
+"cnae": "7711000",
+"estoque": 5,
+"admissoes": 1,
+"desligamentos": 0,
+"saldo": 1,
+"saldo_ant": 1,
+"adm_ant": 1,
+"desl_ant": 0
+},
+{
+"cnae": "7721700",
+"estoque": 1,
+"admissoes": 0,
+"desligamentos": 0,
+"saldo": 0,
+"saldo_ant": 0,
+"adm_ant": 0,
+"desl_ant": 0
+},
+{
+"cnae": "7911200",
+"estoque": 4,
+"admissoes": 1,
+"desligamentos": 4,
+"saldo": -3,
+"saldo_ant": 0,
+"adm_ant": 1,
+"desl_ant": 1
+},
+{
+"cnae": "7990200",
+"estoque": 0,
+"admissoes": 0,
+"desligamentos": 1,
+"saldo": -1,
+"saldo_ant": 0,
+"adm_ant": 0,
+"desl_ant": 0
+},
+{
+"cnae": "8230001",
+"estoque": 11,
+"admissoes": 5,
+"desligamentos": 3,
+"saldo": 2,
+"saldo_ant": 0,
+"adm_ant": 0,
+"desl_ant": 0
+},
+{
+"cnae": "9329801",
+"estoque": 4,
+"admissoes": 0,
+"desligamentos": 0,
+"saldo": 0,
+"saldo_ant": 0,
+"adm_ant": 0,
+"desl_ant": 0
+},
+{
+"cnae": "9329899",
+"estoque": 5,
+"admissoes": 0,
+"desligamentos": 1,
+"saldo": -1,
+"saldo_ant": -6,
+"adm_ant": 1,
+"desl_ant": 7
+}
+]
