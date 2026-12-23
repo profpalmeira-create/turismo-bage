@@ -3,7 +3,7 @@ import collections,json,os,subprocess
 from caged import baixa,conecta,fx_idade,fx_instr
 from comum import ACTS,RAW,grava,le,mediana,meta,segmento,sem
 from regiao import CAGED
-ANO=2025; VERSAO=1; BAGE="430160"
+ANO=2025; VERSAO=2; BAGE="430160"
 def main():
     r=le("rais") or {}
     if r.get("ano")==ANO and r.get("versao")==VERSAO: print("RAIS",ANO,"ja processada"); return
@@ -18,6 +18,7 @@ def main():
         raise SystemExit(f"coluna nao encontrada {op}")
     im=next(i for i,x in enumerate(H) if x.startswith("municipio") and "trab" not in x); ix=col(("subclasse",)); ia=col(("vinculo ativo",),("ativo","31/12")); it=next(i for i,x in enumerate(H) if x.startswith("tipo vinculo"))
     ise=col(("sexo",)); ii=next(i for i,x in enumerate(H) if x.startswith("idade")); ig=col(("escolaridade",),("instrucao",)); isa=next((i for i,x in enumerate(H) if ("rem" in x and "med" in x and "nom" in x)),None)
+    iab=next((i for i,x in enumerate(H) if "abandonado" in x),None); aband=collections.Counter()
     est=collections.defaultdict(collections.Counter); tot=collections.Counter(); rs=collections.Counter(); tv=collections.Counter(); pf=collections.defaultdict(collections.Counter); sal=collections.defaultdict(list); um=None
     for l in p.stdout:
         q=l.decode(cod,"replace").rstrip("\r\n").replace('"',"").split(d)
@@ -28,6 +29,8 @@ def main():
         t=q[it].strip().lstrip("0"); sub=q[ix].strip().zfill(7)
         if mu==BAGE: tv[t,sub in ACTS]+=1
         if t in("30","31","35","40","80","90","95","96","97"): continue   # estatutarios, avulsos, dirigentes e contratos por lei ficam fora do Caged
+        if iab is not None and q[iab].strip()=="1":   # vinculo que a empresa deixou de declarar: o estoque do Caged tambem nao conta
+            aband[mu==BAGE,sub in ACTS]+=1; continue
         tot["RS"]+=1; tot[mu]+=mu in CAGED
         if sub in ACTS:
             rs[segmento(sub)]+=1
@@ -38,7 +41,7 @@ def main():
                     v=float(q[isa].replace(".","").replace(",",".") if "," in q[isa] else q[isa] or 0)
                     if v>0: sal[segmento(sub)].append(v); sal["Turismo (total)"].append(v)
     if p.wait(): raise SystemExit("7z da RAIS com defeito")
-    os.remove(loc); print("tipos de vinculo em Bage",tv)
+    os.remove(loc); print("tipos de vinculo em Bage",tv,"abandonados",aband)
     b=sum(est[BAGE].values()); print("Bage ACT",b,"Bage total",tot[BAGE],"RS ACT",sum(rs.values()),"RS total",tot["RS"])
     if b<300: raise SystemExit("estoque suspeito, nada publicado")
     grava("rais",dict(ano=ANO,versao=VERSAO,estoque=est,total=tot,rs_seg=rs))
