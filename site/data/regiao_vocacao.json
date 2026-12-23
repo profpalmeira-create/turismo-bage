@@ -150,5 +150,29 @@
 "olivais": 0,
 "vinhedos": 0,
 "ovinos": 30889.0
+},
+{
+"municipio": "Santa Margarida do Sul",
+"populacao": 2661,
+"pib_pc": 104589,
+"olivais": 42.0,
+"vinhedos": 22.0,
+"ovinos": 16191.0
+},
+{
+"municipio": "Pedras Altas",
+"populacao": 2099,
+"pib_pc": 82350,
+"olivais": 49.0,
+"vinhedos": 9.0,
+"ovinos": 22723.0
+},
+{
+"municipio": "Piratini",
+"populacao": 17770,
+"pib_pc": 41889,
+"olivais": 45.0,
+"vinhedos": 10.0,
+"ovinos": 62655.0
 }
 ]

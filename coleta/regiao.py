@@ -9,6 +9,6 @@ M=[("4301602","8531","Bagé","Pampa Gaúcho"),("4300034","1118","Aceguá","Vizin
 assert len({m[0] for m in M})==len({m[1] for m in M})==22
 RFB={r:n for _,r,n,_ in M}; CAGED={i[:6]:n for i,_,n,_ in M}; IBGE={i:n for i,_,n,_ in M}; GRUPO={n:g for *_,n,g in M}
 # cidades com divisa internacional onde a legislacao de lojas francas (free shops) se aplica: ver pagina "Sobre"
-# integrantes da Apatur, a instancia de governanca regional (IGR) do Pampa Gaucho (apaturrs.org, dez/2026); Piratini esta em adesao
+# integrantes da Apatur, a instancia de governanca regional (IGR) do Pampa Gaucho (apaturrs.org, dez/2026); Piratini esta em transicao da Costa Doce para a Apatur
 APATUR="Aceguá|Alegrete|Bagé|Caçapava do Sul|Candiota|Dom Pedrito|Hulha Negra|Lavras do Sul|Pedras Altas|Pinheiro Machado|Rosário do Sul|Santa Margarida do Sul|Sant'Ana do Livramento|São Gabriel".split("|"); ADESAO=["Piratini"]
 assert len(APATUR)==14 and set(APATUR+ADESAO)<={m[2] for m in M}

@@ -1,6 +1,6 @@
 # Pampa em Números
 
-Site estático com indicadores do turismo em Bagé e em 19 municípios da Campanha e da Fronteira gaúcha, atualizado por GitHub Actions a partir de fontes públicas.
+Site estático com indicadores do turismo em Bagé e em 22 municípios da Campanha e da Fronteira gaúcha, atualizado por GitHub Actions a partir de fontes públicas.
 
 Dois painéis, uma coleta: `site/index.html` (Bagé) e `site/regiao/index.html` (Campanha, Pampa e Fronteira).
 

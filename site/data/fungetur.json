@@ -5,56 +5,72 @@
 "rs_n": 15,
 "rs_valor": 39892408,
 "n": 1,
-"valor": 1720971
+"valor": 1720971,
+"ap_n": 1,
+"ap_valor": 1720971
 },
 {
 "ano": 2020,
 "rs_n": 34,
 "rs_valor": 94199505,
 "n": 0,
-"valor": 0
+"valor": 0,
+"ap_n": 0,
+"ap_valor": 0
 },
 {
 "ano": 2021,
 "rs_n": 296,
 "rs_valor": 118423754,
 "n": 5,
-"valor": 1500093
+"valor": 1500093,
+"ap_n": 1,
+"ap_valor": 120093
 },
 {
 "ano": 2022,
 "rs_n": 72,
 "rs_valor": 101943222,
 "n": 0,
-"valor": 0
+"valor": 0,
+"ap_n": 0,
+"ap_valor": 0
 },
 {
 "ano": 2023,
 "rs_n": 620,
 "rs_valor": 248168005,
 "n": 10,
-"valor": 8252841
+"valor": 8252841,
+"ap_n": 3,
+"ap_valor": 6855442
 },
 {
 "ano": 2024,
 "rs_n": 437,
 "rs_valor": 260179546,
 "n": 4,
-"valor": 767200
+"valor": 767200,
+"ap_n": 1,
+"ap_valor": 200000
 },
 {
 "ano": 2025,
 "rs_n": 315,
 "rs_valor": 145482947,
 "n": 5,
-"valor": 699019
+"valor": 699019,
+"ap_n": 0,
+"ap_valor": 0
 },
 {
 "ano": 2026,
 "rs_n": 22,
 "rs_valor": 10010448,
 "n": 0,
-"valor": 0
+"valor": 0,
+"ap_n": 0,
+"ap_valor": 0
 }
 ],
 "cidades": [
