@@ -8,7 +8,7 @@ from comum import ACTS,DADOS,MESES,RAW,SEGMENTOS,grava,le,mediana,meta,periodo,s
 from regiao import RFB
 BASE="https://arquivos.receitafederal.gov.br/public.php/webdav";TOKEN="YggdBLfdninEJX9" # compartilhamento publico da Receita
 AUT={"Authorization":"Basic "+base64.b64encode((TOKEN+":").encode()).decode()}
-VERSAO=2            # aumente ao mudar o calculo, para reprocessar a mesma base
+VERSAO=3            # aumente ao mudar o calculo, para reprocessar a mesma base
 COD="8531"          # Bage na tabela Municipios da Receita (nao e o codigo do IBGE)
 PEDACO=64*2**20
 def lista(caminho=""):

@@ -3,7 +3,7 @@ import collections,json,os,subprocess
 from caged import baixa,conecta,fx_idade,fx_instr
 from comum import ACTS,RAW,grava,le,mediana,meta,segmento,sem
 from regiao import CAGED
-ANO=2025; VERSAO=2; BAGE="430160"
+ANO=2025; VERSAO=3; BAGE="430160"
 def main():
     r=le("rais") or {}
     if r.get("ano")==ANO and r.get("versao")==VERSAO: print("RAIS",ANO,"ja processada"); return

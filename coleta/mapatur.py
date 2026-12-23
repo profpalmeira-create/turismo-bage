@@ -5,11 +5,11 @@ import datetime,re,statistics,subprocess,time
 from python_calamine import CalamineWorkbook
 import io
 from comum import grava,meta,sem
-from regiao import IBGE
+from regiao import ADESAO,APATUR,IBGE
 B="https://sistema.mapa.turismo.gov.br/geolocalizacao/api/public/relatorio/"
 CAT={"MUNICIPIO TURISTICO":"Município turístico","MUNICIPIO COM OFERTA TURISTICA COMPLEMENTAR":"Município com oferta turística complementar","MUNICIPIO DE APOIO AO TURISMO":"Município de apoio ao turismo"}
 # classe na categorizacao de 2019 (dados.turismo.gov.br); quem nao aparece estava fora do Mapa
-C19={"Bagé":"B","Aceguá":"D","Candiota":"D","Dom Pedrito":"D","Lavras do Sul":"D","Caçapava do Sul":"C","Pinheiro Machado":"D","Sant'Ana do Livramento":"B","Rosário do Sul":"C","Quaraí":"D","São Gabriel":"B","Alegrete":"C","Manoel Viana":"D","Barra do Quaraí":"E","Uruguaiana":"B","Itaqui":"D","São Borja":"C","Jaguarão":"C"}
+C19={"Bagé":"B","Aceguá":"D","Candiota":"D","Dom Pedrito":"D","Lavras do Sul":"D","Caçapava do Sul":"C","Pinheiro Machado":"D","Sant'Ana do Livramento":"B","Rosário do Sul":"C","Quaraí":"D","São Gabriel":"B","Alegrete":"C","Manoel Viana":"D","Barra do Quaraí":"E","Uruguaiana":"B","Itaqui":"D","São Borja":"C","Jaguarão":"C","Santa Margarida do Sul":"E","Piratini":"D"}
 def planilha(u):
     for i in range(4):
         b=subprocess.run(["curl","-sL","-m","240",B+u],capture_output=True).stdout
@@ -51,5 +51,5 @@ if __name__=="__main__":
             d={k:r[i] for k,i in C.items()}
             M[n].update(hospedagens=inteiro(d["hospedagens"]),leitos=inteiro(d["leitos"]),meses=meses(d["fluxo"]),**{k:str(d[k]).strip() or None for k in("plano","inventario","fungetur")})
     grava("mapatur",dict(dimensoes=DM,mediana=[round(statistics.median(c),2) for c in col],municipios_rs=len(L),
-        cidades=[dict(municipio=n,no_mapa=n in M,classe2019=C19.get(n),**M.get(n,{})) for n in IBGE.values()]))
+        cidades=[dict(municipio=n,no_mapa=n in M,classe2019=C19.get(n),igr="sim" if n in APATUR else "adesão" if n in ADESAO else "",**M.get(n,{})) for n in IBGE.values()]))
     meta(mapatur_data=datetime.date.today().strftime("%d/%m/%Y")); print(len(L),"municipios do RS;",len(M),"do recorte no Mapa")
