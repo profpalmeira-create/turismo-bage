@@ -1,0 +1,1519 @@
+{
+"serie": [
+{
+"mes": "2025-01",
+"territorio": "Região",
+"parcial": false,
+"vx": 216,
+"vd": 74,
+"vn": 41,
+"px": 6067,
+"pd": 2639,
+"pn": 1532
+},
+{
+"mes": "2025-02",
+"territorio": "Região",
+"parcial": false,
+"vx": 248,
+"vd": 82,
+"vn": 50,
+"px": 6783,
+"pd": 2686,
+"pn": 1660
+},
+{
+"mes": "2025-03",
+"territorio": "Região",
+"parcial": false,
+"vx": 240,
+"vd": 83,
+"vn": 57,
+"px": 6098,
+"pd": 2726,
+"pn": 2012
+},
+{
+"mes": "2025-04",
+"territorio": "Região",
+"parcial": false,
+"vx": 328,
+"vd": 103,
+"vn": 60,
+"px": 8875,
+"pd": 3354,
+"pn": 2103
+},
+{
+"mes": "2025-05",
+"territorio": "Região",
+"parcial": false,
+"vx": 251,
+"vd": 108,
+"vn": 58,
+"px": 6456,
+"pd": 3766,
+"pn": 2138
+},
+{
+"mes": "2025-06",
+"territorio": "Região",
+"parcial": false,
+"vx": 292,
+"vd": 103,
+"vn": 61,
+"px": 7915,
+"pd": 3548,
+"pn": 2191
+},
+{
+"mes": "2025-07",
+"territorio": "Região",
+"parcial": false,
+"vx": 348,
+"vd": 105,
+"vn": 67,
+"px": 9598,
+"pd": 3507,
+"pn": 2318
+},
+{
+"mes": "2025-08",
+"territorio": "Região",
+"parcial": false,
+"vx": 277,
+"vd": 108,
+"vn": 56,
+"px": 7184,
+"pd": 3678,
+"pn": 1747
+},
+{
+"mes": "2025-09",
+"territorio": "Região",
+"parcial": false,
+"vx": 331,
+"vd": 94,
+"vn": 68,
+"px": 8574,
+"pd": 3035,
+"pn": 2250
+},
+{
+"mes": "2025-10",
+"territorio": "Região",
+"parcial": false,
+"vx": 365,
+"vd": 103,
+"vn": 92,
+"px": 9415,
+"pd": 3303,
+"pn": 3075
+},
+{
+"mes": "2025-11",
+"territorio": "Região",
+"parcial": false,
+"vx": 352,
+"vd": 107,
+"vn": 103,
+"px": 9514,
+"pd": 3595,
+"pn": 3562
+},
+{
+"mes": "2025-12",
+"territorio": "Região",
+"parcial": false,
+"vx": 343,
+"vd": 107,
+"vn": 108,
+"px": 9342,
+"pd": 3551,
+"pn": 3648
+},
+{
+"mes": "2026-01",
+"territorio": "Região",
+"parcial": false,
+"vx": 284,
+"vd": 86,
+"vn": 67,
+"px": 7539,
+"pd": 2900,
+"pn": 2294
+},
+{
+"mes": "2026-02",
+"territorio": "Região",
+"parcial": false,
+"vx": 234,
+"vd": 81,
+"vn": 49,
+"px": 6034,
+"pd": 2615,
+"pn": 1657
+},
+{
+"mes": "2026-03",
+"territorio": "Região",
+"parcial": false,
+"vx": 266,
+"vd": 69,
+"vn": 54,
+"px": 6465,
+"pd": 2283,
+"pn": 1898
+},
+{
+"mes": "2026-04",
+"territorio": "Região",
+"parcial": false,
+"vx": 323,
+"vd": 76,
+"vn": 70,
+"px": 8692,
+"pd": 2378,
+"pn": 2466
+},
+{
+"mes": "2026-05",
+"territorio": "Região",
+"parcial": false,
+"vx": 331,
+"vd": 87,
+"vn": 94,
+"px": 8889,
+"pd": 2928,
+"pn": 3364
+},
+{
+"mes": "2026-06",
+"territorio": "Região",
+"parcial": false,
+"vx": 330,
+"vd": 96,
+"vn": 87,
+"px": 9049,
+"pd": 3284,
+"pn": 3155
+},
+{
+"mes": "2026-07",
+"territorio": "Região",
+"parcial": false,
+"vx": 371,
+"vd": 104,
+"vn": 88,
+"px": 10391,
+"pd": 3500,
+"pn": 3275
+},
+{
+"mes": "2026-08",
+"territorio": "Região",
+"parcial": false,
+"vx": 288,
+"vd": 70,
+"vn": 68,
+"px": 7198,
+"pd": 2144,
+"pn": 2348
+},
+{
+"mes": "2026-09",
+"territorio": "Região",
+"parcial": false,
+"vx": 346,
+"vd": 89,
+"vn": 80,
+"px": 9029,
+"pd": 2721,
+"pn": 2777
+},
+{
+"mes": "2026-10",
+"territorio": "Região",
+"parcial": true,
+"vx": 320,
+"vd": 80,
+"vn": 107,
+"px": 8312,
+"pd": 2301,
+"pn": 3406
+},
+{
+"mes": "2026-11",
+"territorio": "Região",
+"parcial": false,
+"vx": 374,
+"vd": 156,
+"vn": 126,
+"px": 10160,
+"pd": 5077,
+"pn": 4452
+},
+{
+"mes": "2025-01",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 158,
+"vd": 48,
+"vn": 39,
+"px": 4438,
+"pd": 1525,
+"pn": 1447
+},
+{
+"mes": "2025-02",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 200,
+"vd": 64,
+"vn": 48,
+"px": 5531,
+"pd": 1912,
+"pn": 1625
+},
+{
+"mes": "2025-03",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 195,
+"vd": 67,
+"vn": 55,
+"px": 5180,
+"pd": 2119,
+"pn": 1952
+},
+{
+"mes": "2025-04",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 226,
+"vd": 71,
+"vn": 58,
+"px": 6268,
+"pd": 2339,
+"pn": 2078
+},
+{
+"mes": "2025-05",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 183,
+"vd": 101,
+"vn": 56,
+"px": 4758,
+"pd": 3457,
+"pn": 2088
+},
+{
+"mes": "2025-06",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 245,
+"vd": 92,
+"vn": 61,
+"px": 6539,
+"pd": 3136,
+"pn": 2191
+},
+{
+"mes": "2025-07",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 283,
+"vd": 86,
+"vn": 64,
+"px": 7783,
+"pd": 2927,
+"pn": 2207
+},
+{
+"mes": "2025-08",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 213,
+"vd": 99,
+"vn": 54,
+"px": 5526,
+"pd": 3299,
+"pn": 1702
+},
+{
+"mes": "2025-09",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 223,
+"vd": 78,
+"vn": 64,
+"px": 5707,
+"pd": 2494,
+"pn": 2112
+},
+{
+"mes": "2025-10",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 269,
+"vd": 77,
+"vn": 89,
+"px": 7034,
+"pd": 2523,
+"pn": 3007
+},
+{
+"mes": "2025-11",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 273,
+"vd": 89,
+"vn": 95,
+"px": 7420,
+"pd": 3044,
+"pn": 3322
+},
+{
+"mes": "2025-12",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 314,
+"vd": 98,
+"vn": 104,
+"px": 8404,
+"pd": 3280,
+"pn": 3555
+},
+{
+"mes": "2026-01",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 225,
+"vd": 74,
+"vn": 66,
+"px": 5903,
+"pd": 2442,
+"pn": 2255
+},
+{
+"mes": "2026-02",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 197,
+"vd": 71,
+"vn": 46,
+"px": 5222,
+"pd": 2301,
+"pn": 1580
+},
+{
+"mes": "2026-03",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 203,
+"vd": 61,
+"vn": 53,
+"px": 5020,
+"pd": 2038,
+"pn": 1869
+},
+{
+"mes": "2026-04",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 215,
+"vd": 59,
+"vn": 69,
+"px": 5687,
+"pd": 1995,
+"pn": 2442
+},
+{
+"mes": "2026-05",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 268,
+"vd": 83,
+"vn": 90,
+"px": 7285,
+"pd": 2835,
+"pn": 3282
+},
+{
+"mes": "2026-06",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 276,
+"vd": 95,
+"vn": 87,
+"px": 7391,
+"pd": 3238,
+"pn": 3155
+},
+{
+"mes": "2026-07",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 272,
+"vd": 88,
+"vn": 81,
+"px": 7363,
+"pd": 2873,
+"pn": 3090
+},
+{
+"mes": "2026-08",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 220,
+"vd": 58,
+"vn": 65,
+"px": 5350,
+"pd": 1727,
+"pn": 2294
+},
+{
+"mes": "2026-09",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 239,
+"vd": 60,
+"vn": 74,
+"px": 6159,
+"pd": 1838,
+"pn": 2635
+},
+{
+"mes": "2026-10",
+"territorio": "Apatur",
+"parcial": true,
+"vx": 220,
+"vd": 60,
+"vn": 97,
+"px": 5651,
+"pd": 1781,
+"pn": 3236
+},
+{
+"mes": "2026-11",
+"territorio": "Apatur",
+"parcial": false,
+"vx": 299,
+"vd": 118,
+"vn": 118,
+"px": 8081,
+"pd": 3706,
+"pn": 4228
+},
+{
+"mes": "2025-01",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 2,
+"vd": 1,
+"vn": 0,
+"px": 82,
+"pd": 25,
+"pn": 0
+},
+{
+"mes": "2025-02",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 3,
+"vd": 0,
+"vn": 6,
+"px": 86,
+"pd": 0,
+"pn": 123
+},
+{
+"mes": "2025-03",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 1,
+"vd": 1,
+"vn": 4,
+"px": 39,
+"pd": 21,
+"pn": 125
+},
+{
+"mes": "2025-04",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 1,
+"vd": 3,
+"vn": 2,
+"px": 28,
+"pd": 79,
+"pn": 40
+},
+{
+"mes": "2025-05",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 0,
+"vd": 1,
+"vn": 3,
+"px": 0,
+"pd": 40,
+"pn": 93
+},
+{
+"mes": "2025-06",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 2,
+"vd": 3,
+"vn": 3,
+"px": 73,
+"pd": 93,
+"pn": 66
+},
+{
+"mes": "2025-07",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 1,
+"vd": 0,
+"vn": 3,
+"px": 26,
+"pd": 0,
+"pn": 82
+},
+{
+"mes": "2025-08",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 0,
+"vd": 0,
+"vn": 1,
+"px": 0,
+"pd": 0,
+"pn": 12
+},
+{
+"mes": "2025-09",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 6,
+"vd": 2,
+"vn": 0,
+"px": 134,
+"pd": 45,
+"pn": 0
+},
+{
+"mes": "2025-10",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 3,
+"vd": 4,
+"vn": 3,
+"px": 84,
+"pd": 118,
+"pn": 77
+},
+{
+"mes": "2025-11",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 6,
+"vd": 2,
+"vn": 0,
+"px": 209,
+"pd": 60,
+"pn": 0
+},
+{
+"mes": "2025-12",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 4,
+"vd": 1,
+"vn": 0,
+"px": 132,
+"pd": 37,
+"pn": 0
+},
+{
+"mes": "2026-01",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 5,
+"vd": 0,
+"vn": 0,
+"px": 174,
+"pd": 0,
+"pn": 0
+},
+{
+"mes": "2026-02",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 4,
+"vd": 0,
+"vn": 0,
+"px": 139,
+"pd": 0,
+"pn": 0
+},
+{
+"mes": "2026-03",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 4,
+"vd": 1,
+"vn": 1,
+"px": 70,
+"pd": 29,
+"pn": 35
+},
+{
+"mes": "2026-04",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 0,
+"vd": 1,
+"vn": 1,
+"px": 0,
+"pd": 25,
+"pn": 32
+},
+{
+"mes": "2026-05",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 2,
+"vd": 3,
+"vn": 1,
+"px": 45,
+"pd": 87,
+"pn": 35
+},
+{
+"mes": "2026-06",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 1,
+"vd": 1,
+"vn": 1,
+"px": 27,
+"pd": 24,
+"pn": 34
+},
+{
+"mes": "2026-07",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 1,
+"vd": 0,
+"vn": 0,
+"px": 38,
+"pd": 0,
+"pn": 0
+},
+{
+"mes": "2026-08",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 1,
+"vd": 1,
+"vn": 0,
+"px": 49,
+"pd": 30,
+"pn": 0
+},
+{
+"mes": "2026-09",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 0,
+"vd": 1,
+"vn": 0,
+"px": 0,
+"pd": 20,
+"pn": 0
+},
+{
+"mes": "2026-10",
+"territorio": "Bagé",
+"parcial": true,
+"vx": 0,
+"vd": 1,
+"vn": 1,
+"px": 0,
+"pd": 12,
+"pn": 40
+},
+{
+"mes": "2026-11",
+"territorio": "Bagé",
+"parcial": false,
+"vx": 0,
+"vd": 1,
+"vn": 0,
+"px": 0,
+"pd": 29,
+"pn": 0
+}
+],
+"doze": [
+{
+"territorio": "Região",
+"vx": 3810,
+"vd": 1101,
+"vn": 998,
+"px": 101100,
+"pd": 35682,
+"pn": 34740
+},
+{
+"territorio": "Apatur",
+"vx": 2948,
+"vd": 925,
+"vn": 950,
+"px": 77516,
+"pd": 30054,
+"pn": 33621
+},
+{
+"territorio": "Bagé",
+"vx": 22,
+"vd": 11,
+"vn": 5,
+"px": 674,
+"pd": 293,
+"pn": 176
+},
+{
+"territorio": "Aceguá",
+"vx": 10,
+"vd": 1,
+"vn": 0,
+"px": 375,
+"pd": 42,
+"pn": 0
+},
+{
+"territorio": "Hulha Negra",
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+{
+"territorio": "Candiota",
+"vx": 0,
+"vd": 2,
+"vn": 8,
+"px": 0,
+"pd": 93,
+"pn": 330
+},
+{
+"territorio": "Dom Pedrito",
+"vx": 1,
+"vd": 5,
+"vn": 2,
+"px": 41,
+"pd": 167,
+"pn": 52
+},
+{
+"territorio": "Lavras do Sul",
+"vx": 0,
+"vd": 0,
+"vn": 1,
+"px": 0,
+"pd": 0,
+"pn": 4
+},
+{
+"territorio": "Caçapava do Sul",
+"vx": 22,
+"vd": 0,
+"vn": 0,
+"px": 563,
+"pd": 0,
+"pn": 0
+},
+{
+"territorio": "Pinheiro Machado",
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+{
+"territorio": "Sant'Ana do Livramento",
+"vx": 2886,
+"vd": 861,
+"vn": 923,
+"px": 76007,
+"pd": 28456,
+"pn": 32724
+},
+{
+"territorio": "Rosário do Sul",
+"vx": 119,
+"vd": 16,
+"vn": 4,
+"px": 2730,
+"pd": 394,
+"pn": 131
+},
+{
+"territorio": "Quaraí",
+"vx": 8,
+"vd": 6,
+"vn": 1,
+"px": 205,
+"pd": 207,
+"pn": 12
+},
+{
+"territorio": "São Gabriel",
+"vx": 14,
+"vd": 2,
+"vn": 3,
+"px": 406,
+"pd": 64,
+"pn": 100
+},
+{
+"territorio": "Alegrete",
+"vx": 88,
+"vd": 1,
+"vn": 6,
+"px": 2382,
+"pd": 38,
+"pn": 181
+},
+{
+"territorio": "Manoel Viana",
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+{
+"territorio": "Barra do Quaraí",
+"vx": 32,
+"vd": 7,
+"vn": 0,
+"px": 1041,
+"pd": 287,
+"pn": 0
+},
+{
+"territorio": "Uruguaiana",
+"vx": 537,
+"vd": 130,
+"vn": 22,
+"px": 15295,
+"pd": 3748,
+"pn": 566
+},
+{
+"territorio": "Itaqui",
+"vx": 23,
+"vd": 3,
+"vn": 2,
+"px": 611,
+"pd": 52,
+"pn": 15
+},
+{
+"territorio": "São Borja",
+"vx": 451,
+"vd": 51,
+"vn": 13,
+"px": 11325,
+"pd": 1494,
+"pn": 207
+},
+{
+"territorio": "Jaguarão",
+"vx": 57,
+"vd": 35,
+"vn": 11,
+"px": 1837,
+"pd": 1500,
+"pn": 401
+},
+{
+"territorio": "Santa Margarida do Sul",
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+{
+"territorio": "Pedras Altas",
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+{
+"territorio": "Piratini",
+"vx": 0,
+"vd": 1,
+"vn": 0,
+"px": 0,
+"pd": 35,
+"pn": 0
+}
+],
+"ano": [
+{
+"territorio": "Região",
+"atual": {
+"vx": 3467,
+"vd": 994,
+"vn": 890,
+"px": 91758,
+"pd": 32131,
+"pn": 31092
+},
+"anterior": {
+"vx": 3248,
+"vd": 1070,
+"vn": 713,
+"px": 86479,
+"pd": 35837,
+"pn": 24588
+}
+},
+{
+"territorio": "Apatur",
+"atual": {
+"vx": 2634,
+"vd": 827,
+"vn": 846,
+"px": 69112,
+"pd": 26774,
+"pn": 30066
+},
+"anterior": {
+"vx": 2468,
+"vd": 872,
+"vn": 683,
+"px": 66184,
+"pd": 28775,
+"pn": 23731
+}
+},
+{
+"territorio": "Bagé",
+"atual": {
+"vx": 18,
+"vd": 10,
+"vn": 5,
+"px": 542,
+"pd": 256,
+"pn": 176
+},
+"anterior": {
+"vx": 25,
+"vd": 17,
+"vn": 25,
+"px": 761,
+"pd": 481,
+"pn": 618
+}
+},
+{
+"territorio": "Aceguá",
+"atual": {
+"vx": 10,
+"vd": 1,
+"vn": 0,
+"px": 375,
+"pd": 42,
+"pn": 0
+},
+"anterior": {
+"vx": 11,
+"vd": 5,
+"vn": 2,
+"px": 335,
+"pd": 150,
+"pn": 96
+}
+},
+{
+"territorio": "Hulha Negra",
+"atual": {
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+"anterior": {
+"vx": 0,
+"vd": 1,
+"vn": 0,
+"px": 0,
+"pd": 13,
+"pn": 0
+}
+},
+{
+"territorio": "Candiota",
+"atual": {
+"vx": 0,
+"vd": 2,
+"vn": 8,
+"px": 0,
+"pd": 93,
+"pn": 330
+},
+"anterior": {
+"vx": 2,
+"vd": 7,
+"vn": 15,
+"px": 79,
+"pd": 230,
+"pn": 490
+}
+},
+{
+"territorio": "Dom Pedrito",
+"atual": {
+"vx": 1,
+"vd": 5,
+"vn": 2,
+"px": 41,
+"pd": 167,
+"pn": 52
+},
+"anterior": {
+"vx": 3,
+"vd": 5,
+"vn": 1,
+"px": 107,
+"pd": 126,
+"pn": 26
+}
+},
+{
+"territorio": "Lavras do Sul",
+"atual": {
+"vx": 0,
+"vd": 0,
+"vn": 1,
+"px": 0,
+"pd": 0,
+"pn": 4
+},
+"anterior": {
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+}
+},
+{
+"territorio": "Caçapava do Sul",
+"atual": {
+"vx": 19,
+"vd": 0,
+"vn": 0,
+"px": 500,
+"pd": 0,
+"pn": 0
+},
+"anterior": {
+"vx": 22,
+"vd": 0,
+"vn": 0,
+"px": 546,
+"pd": 0,
+"pn": 0
+}
+},
+{
+"territorio": "Pinheiro Machado",
+"atual": {
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+"anterior": {
+"vx": 1,
+"vd": 1,
+"vn": 0,
+"px": 28,
+"pd": 13,
+"pn": 0
+}
+},
+{
+"territorio": "Sant'Ana do Livramento",
+"atual": {
+"vx": 2586,
+"vd": 767,
+"vn": 823,
+"px": 67981,
+"pd": 25267,
+"pn": 29281
+},
+"anterior": {
+"vx": 2367,
+"vd": 807,
+"vn": 636,
+"px": 63724,
+"pd": 26991,
+"pn": 22490
+}
+},
+{
+"territorio": "Rosário do Sul",
+"atual": {
+"vx": 108,
+"vd": 11,
+"vn": 2,
+"px": 2491,
+"pd": 278,
+"pn": 63
+},
+"anterior": {
+"vx": 65,
+"vd": 23,
+"vn": 0,
+"px": 1704,
+"pd": 542,
+"pn": 0
+}
+},
+{
+"territorio": "Quaraí",
+"atual": {
+"vx": 6,
+"vd": 6,
+"vn": 1,
+"px": 140,
+"pd": 207,
+"pn": 12
+},
+"anterior": {
+"vx": 14,
+"vd": 6,
+"vn": 2,
+"px": 406,
+"pd": 204,
+"pn": 97
+}
+},
+{
+"territorio": "São Gabriel",
+"atual": {
+"vx": 13,
+"vd": 2,
+"vn": 3,
+"px": 374,
+"pd": 64,
+"pn": 100
+},
+"anterior": {
+"vx": 6,
+"vd": 1,
+"vn": 1,
+"px": 168,
+"pd": 11,
+"pn": 22
+}
+},
+{
+"territorio": "Alegrete",
+"atual": {
+"vx": 78,
+"vd": 1,
+"vn": 5,
+"px": 2091,
+"pd": 38,
+"pn": 174
+},
+"anterior": {
+"vx": 88,
+"vd": 3,
+"vn": 9,
+"px": 2355,
+"pd": 89,
+"pn": 224
+}
+},
+{
+"territorio": "Manoel Viana",
+"atual": {
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+"anterior": {
+"vx": 0,
+"vd": 0,
+"vn": 1,
+"px": 0,
+"pd": 0,
+"pn": 13
+}
+},
+{
+"territorio": "Barra do Quaraí",
+"atual": {
+"vx": 31,
+"vd": 6,
+"vn": 0,
+"px": 1001,
+"pd": 279,
+"pn": 0
+},
+"anterior": {
+"vx": 19,
+"vd": 2,
+"vn": 0,
+"px": 504,
+"pd": 56,
+"pn": 0
+}
+},
+{
+"territorio": "Uruguaiana",
+"atual": {
+"vx": 514,
+"vd": 124,
+"vn": 18,
+"px": 14589,
+"pd": 3564,
+"pn": 473
+},
+"anterior": {
+"vx": 509,
+"vd": 105,
+"vn": 14,
+"px": 13692,
+"pd": 3315,
+"pn": 385
+}
+},
+{
+"territorio": "Itaqui",
+"atual": {
+"vx": 20,
+"vd": 3,
+"vn": 2,
+"px": 535,
+"pd": 52,
+"pn": 15
+},
+"anterior": {
+"vx": 26,
+"vd": 0,
+"vn": 1,
+"px": 636,
+"pd": 0,
+"pn": 26
+}
+},
+{
+"territorio": "São Borja",
+"atual": {
+"vx": 429,
+"vd": 50,
+"vn": 13,
+"px": 10686,
+"pd": 1472,
+"pn": 207
+},
+"anterior": {
+"vx": 425,
+"vd": 58,
+"vn": 10,
+"px": 10648,
+"pd": 1559,
+"pn": 236
+}
+},
+{
+"territorio": "Jaguarão",
+"atual": {
+"vx": 55,
+"vd": 34,
+"vn": 11,
+"px": 1759,
+"pd": 1443,
+"pn": 401
+},
+"anterior": {
+"vx": 50,
+"vd": 61,
+"vn": 3,
+"px": 1511,
+"pd": 2966,
+"pn": 97
+}
+},
+{
+"territorio": "Santa Margarida do Sul",
+"atual": {
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+"anterior": {
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+}
+},
+{
+"territorio": "Pedras Altas",
+"atual": {
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+},
+"anterior": {
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+}
+},
+{
+"territorio": "Piratini",
+"atual": {
+"vx": 0,
+"vd": 1,
+"vn": 0,
+"px": 0,
+"pd": 35,
+"pn": 0
+},
+"anterior": {
+"vx": 0,
+"vd": 0,
+"vn": 0,
+"px": 0,
+"pd": 0,
+"pn": 0
+}
+}
+],
+"origem": {
+"Região": [
+{
+"uf": "SC",
+"p": 56276
+},
+{
+"uf": "RS",
+"p": 10798
+},
+{
+"uf": "SP",
+"p": 1234
+},
+{
+"uf": "PR",
+"p": 1020
+},
+{
+"uf": "MG",
+"p": 417
+},
+{
+"uf": "PA",
+"p": 287
+},
+{
+"uf": "RJ",
+"p": 104
+},
+{
+"uf": "BA",
+"p": 97
+}
+],
+"Apatur": [
+{
+"uf": "SC",
+"p": 55019
+},
+{
+"uf": "RS",
+"p": 7319
+},
+{
+"uf": "PR",
+"p": 564
+},
+{
+"uf": "MG",
+"p": 314
+},
+{
+"uf": "SP",
+"p": 196
+},
+{
+"uf": "BA",
+"p": 97
+},
+{
+"uf": "MT",
+"p": 42
+},
+{
+"uf": "RJ",
+"p": 40
+}
+],
+"Bagé": [
+{
+"uf": "RS",
+"p": 312
+},
+{
+"uf": "SC",
+"p": 157
+}
+]
+}
+}

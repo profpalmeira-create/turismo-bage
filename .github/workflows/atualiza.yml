@@ -23,6 +23,9 @@ jobs:
       - {name: Mapa do Turismo, id: mapatur, continue-on-error: true, run: python coleta/mapatur.py}
       - {name: Fungetur, id: fungetur, continue-on-error: true, run: python coleta/fungetur.py}
       - {name: Fronteira, id: fronteira, continue-on-error: true, run: python coleta/fronteira.py}
+      - {name: Fretamento ANTT, id: antt, continue-on-error: true, run: python coleta/antt.py}
+      - {name: Valor adicionado DEE, id: valor, continue-on-error: true, run: python coleta/valor.py}
+      - {name: Indice IBGE de turismo, id: iatur, continue-on-error: true, run: python coleta/iatur.py}
       - {name: RAIS, id: rais, continue-on-error: true, run: python coleta/rais.py}
       - {name: Novo Caged, id: caged, continue-on-error: true, run: python coleta/caged.py}
       - {name: Receita Federal, id: cnpj, continue-on-error: true, run: python coleta/cnpj.py}
@@ -39,5 +42,5 @@ jobs:
         if: >-
           ${{ contains(toJSON(steps), '"outcome": "failure"') }}
         run: |
-          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Mapa ${{ steps.mapatur.outcome }}, Fungetur ${{ steps.fungetur.outcome }}, Fronteira ${{ steps.fronteira.outcome }}, RAIS ${{ steps.rais.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}"
+          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Mapa ${{ steps.mapatur.outcome }}, Fungetur ${{ steps.fungetur.outcome }}, Fronteira ${{ steps.fronteira.outcome }}, ANTT ${{ steps.antt.outcome }}, Valor ${{ steps.valor.outcome }}, Indice ${{ steps.iatur.outcome }}, RAIS ${{ steps.rais.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}"
           exit 1

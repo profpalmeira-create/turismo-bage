@@ -25,5 +25,15 @@
 "mapatur_data": "23/12/2026",
 "fungetur_de": "2019",
 "fungetur_ate": "2026",
-"fungetur_arquivo": "06/03/2026"
+"fungetur_arquivo": "06/03/2026",
+"iatur_ate": "out/2026",
+"iatur_periodo": "jan a out",
+"iatur_ano": "2026",
+"valor_ano": "2023",
+"antt_de": "dez/2025",
+"antt_ate": "nov/2026",
+"antt_periodo": "jan a nov",
+"antt_ano": "2026",
+"antt_ano_ant": "2025",
+"antt_parcial": "out/2026"
 }

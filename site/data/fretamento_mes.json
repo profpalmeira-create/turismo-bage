@@ -1,0 +1,2669 @@
+{
+"versao": 1,
+"meses": {
+"2025-01": {
+"arquivo": "2025-01-30T09:15:49.316238",
+"licencas": 29781,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 216,
+"px": 6067,
+"vn": 41,
+"pn": 1532,
+"vd": 74,
+"pd": 2639
+},
+"Apatur": {
+"vx": 158,
+"px": 4438,
+"vd": 48,
+"pd": 1525,
+"vn": 39,
+"pn": 1447
+},
+"Sant'Ana do Livramento": {
+"vx": 148,
+"px": 4135,
+"vd": 42,
+"pd": 1355,
+"vn": 38,
+"pn": 1422
+},
+"Uruguaiana": {
+"vn": 2,
+"pn": 85,
+"vx": 35,
+"px": 1077,
+"vd": 9,
+"pd": 363
+},
+"Rosário do Sul": {
+"vd": 4,
+"pd": 98,
+"vx": 3,
+"px": 79
+},
+"Jaguarão": {
+"vd": 14,
+"pd": 674
+},
+"São Borja": {
+"vx": 38,
+"px": 1022,
+"vd": 5,
+"pd": 149
+},
+"Itaqui": {
+"vx": 2,
+"px": 47
+},
+"Alegrete": {
+"vx": 7,
+"px": 213,
+"vd": 1,
+"pd": 36
+},
+"Bagé": {
+"vx": 2,
+"px": 82,
+"vd": 1,
+"pd": 25
+},
+"Pinheiro Machado": {
+"vx": 1,
+"px": 28
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 53
+},
+"Aceguá": {
+"vx": 1,
+"px": 26
+},
+"Quaraí": {
+"vx": 1,
+"px": 50
+},
+"Candiota": {
+"vn": 1,
+"pn": 25
+}
+},
+"o": {
+"Região": {
+"SC": 3115,
+"ES": 43,
+"RS": 944,
+"SP": 44,
+"PR": 25
+},
+"Apatur": {
+"RS": 537,
+"SC": 2410,
+"PR": 25
+},
+"Bagé": {
+"PR": 25
+}
+},
+"descartadas": 0
+},
+"2025-02": {
+"arquivo": "2025-02-28T09:05:06.535262",
+"licencas": 24779,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 248,
+"px": 6783,
+"vd": 82,
+"pd": 2686,
+"vn": 50,
+"pn": 1660
+},
+"Apatur": {
+"vx": 200,
+"px": 5531,
+"vd": 64,
+"pd": 1912,
+"vn": 48,
+"pn": 1625
+},
+"Sant'Ana do Livramento": {
+"vx": 192,
+"px": 5333,
+"vd": 59,
+"pd": 1744,
+"vn": 36,
+"pn": 1339
+},
+"Rosário do Sul": {
+"vx": 7,
+"px": 195,
+"vd": 1,
+"pd": 18
+},
+"Jaguarão": {
+"vx": 2,
+"px": 67,
+"vd": 12,
+"pd": 592
+},
+"São Borja": {
+"vd": 1,
+"pd": 8,
+"vx": 29,
+"px": 746,
+"vn": 1,
+"pn": 29
+},
+"Alegrete": {
+"vx": 5,
+"px": 152,
+"vn": 1,
+"pn": 6
+},
+"Bagé": {
+"vx": 3,
+"px": 86,
+"vn": 6,
+"pn": 123
+},
+"Candiota": {
+"vn": 6,
+"pn": 191,
+"vd": 1,
+"pd": 25
+},
+"Uruguaiana": {
+"vx": 27,
+"px": 722,
+"vd": 7,
+"pd": 236,
+"vn": 2,
+"pn": 15
+},
+"Aceguá": {
+"vx": 1,
+"px": 33,
+"vd": 1,
+"pd": 40
+},
+"Itaqui": {
+"vx": 3,
+"px": 79
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 43
+},
+"Quaraí": {
+"vx": 1,
+"px": 55
+},
+"Barra do Quaraí": {
+"vx": 1,
+"px": 37
+},
+"Dom Pedrito": {
+"vx": 1,
+"px": 35
+}
+},
+"o": {
+"Região": {
+"SC": 3314,
+"RS": 579,
+"PR": 166,
+"SP": 186,
+"MG": 60,
+"RJ": 41
+},
+"Apatur": {
+"SC": 2753,
+"PR": 166,
+"SP": 142,
+"RS": 375,
+"MG": 60,
+"RJ": 41
+},
+"Bagé": {
+"MG": 60,
+"SP": 27,
+"SC": 36
+}
+},
+"descartadas": 0
+},
+"2025-03": {
+"arquivo": "2025-04-01T09:08:32.751003",
+"licencas": 28404,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 240,
+"px": 6098,
+"vd": 83,
+"pd": 2726,
+"vn": 57,
+"pn": 2012
+},
+"Apatur": {
+"vx": 195,
+"px": 5180,
+"vd": 67,
+"pd": 2119,
+"vn": 55,
+"pn": 1952
+},
+"Sant'Ana do Livramento": {
+"vx": 183,
+"px": 4858,
+"vd": 60,
+"pd": 1921,
+"vn": 48,
+"pn": 1726
+},
+"Rosário do Sul": {
+"vx": 7,
+"px": 237,
+"vd": 3,
+"pd": 63
+},
+"Uruguaiana": {
+"vx": 33,
+"px": 747,
+"vd": 7,
+"pd": 158
+},
+"São Borja": {
+"vx": 22,
+"px": 464,
+"vd": 4,
+"pd": 99,
+"vn": 2,
+"pn": 60
+},
+"Candiota": {
+"vn": 5,
+"pn": 163,
+"vd": 2,
+"pd": 78
+},
+"Bagé": {
+"vx": 1,
+"px": 39,
+"vn": 4,
+"pn": 125,
+"vd": 1,
+"pd": 21
+},
+"Jaguarão": {
+"vd": 8,
+"pd": 431,
+"vx": 2,
+"px": 22
+},
+"Alegrete": {
+"vn": 1,
+"pn": 44,
+"vx": 8,
+"px": 186
+},
+"Quaraí": {
+"vx": 2,
+"px": 25,
+"vd": 1,
+"pd": 31
+},
+"Barra do Quaraí": {
+"vx": 1,
+"px": 12
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 50
+},
+"Itaqui": {
+"vx": 2,
+"px": 39
+},
+"Aceguá": {
+"vx": 1,
+"px": 15
+}
+},
+"o": {
+"Região": {
+"SC": 3610,
+"SP": 56,
+"PR": 120,
+"MG": 18,
+"BA": 51,
+"SE": 39,
+"RJ": 44,
+"RS": 800
+},
+"Apatur": {
+"SC": 3134,
+"SP": 30,
+"PR": 60,
+"MG": 18,
+"BA": 51,
+"SE": 39,
+"RJ": 44,
+"RS": 695
+},
+"Bagé": {
+"SC": 125,
+"PR": 21
+}
+},
+"descartadas": 0
+},
+"2025-04": {
+"arquivo": "2025-05-01T09:07:15.228204",
+"licencas": 31997,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 328,
+"px": 8875,
+"vn": 60,
+"pn": 2103,
+"vd": 103,
+"pd": 3354
+},
+"Apatur": {
+"vx": 226,
+"px": 6268,
+"vn": 58,
+"pn": 2078,
+"vd": 71,
+"pd": 2339
+},
+"Sant'Ana do Livramento": {
+"vx": 215,
+"px": 5972,
+"vn": 53,
+"pn": 1951,
+"vd": 65,
+"pd": 2179
+},
+"São Borja": {
+"vx": 50,
+"px": 1220,
+"vd": 12,
+"pd": 334
+},
+"Uruguaiana": {
+"vx": 64,
+"px": 1685,
+"vd": 17,
+"pd": 535,
+"vn": 1,
+"pn": 12
+},
+"São Gabriel": {
+"vn": 1,
+"pn": 22,
+"vx": 1,
+"px": 36
+},
+"Rosário do Sul": {
+"vx": 10,
+"px": 261
+},
+"Bagé": {
+"vd": 3,
+"pd": 79,
+"vn": 2,
+"pn": 40,
+"vx": 1,
+"px": 28
+},
+"Barra do Quaraí": {
+"vx": 5,
+"px": 152,
+"vd": 1,
+"pd": 36
+},
+"Alegrete": {
+"vx": 6,
+"px": 166,
+"vn": 1,
+"pn": 35
+},
+"Jaguarão": {
+"vd": 3,
+"pd": 166,
+"vx": 3,
+"px": 115
+},
+"Quaraí": {
+"vd": 2,
+"pd": 65,
+"vx": 2,
+"px": 64
+},
+"Itaqui": {
+"vx": 1,
+"px": 26
+},
+"Aceguá": {
+"vx": 2,
+"px": 72
+},
+"Pinheiro Machado": {
+"vd": 1,
+"pd": 13
+},
+"Hulha Negra": {
+"vd": 1,
+"pd": 13
+},
+"Manoel Viana": {
+"vn": 1,
+"pn": 13
+},
+"Candiota": {
+"vn": 2,
+"pn": 65,
+"vx": 2,
+"px": 79,
+"vd": 2,
+"pd": 81
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 57
+},
+"Dom Pedrito": {
+"vx": 1,
+"px": 36
+}
+},
+"o": {
+"Região": {
+"SC": 3656,
+"RS": 1504,
+"SP": 130,
+"PR": 102,
+"BA": 44,
+"MG": 21
+},
+"Apatur": {
+"SC": 3341,
+"SP": 130,
+"RS": 813,
+"PR": 68,
+"BA": 44,
+"MG": 21
+},
+"Bagé": {
+"SC": 14,
+"RS": 78,
+"SP": 27
+}
+},
+"descartadas": 0
+},
+"2025-05": {
+"arquivo": "2025-06-01T09:11:02.784692",
+"licencas": 30879,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 251,
+"px": 6456,
+"vd": 108,
+"pd": 3766,
+"vn": 58,
+"pn": 2138
+},
+"Apatur": {
+"vx": 183,
+"px": 4758,
+"vn": 56,
+"pn": 2088,
+"vd": 101,
+"pd": 3457
+},
+"Sant'Ana do Livramento": {
+"vx": 179,
+"px": 4699,
+"vn": 54,
+"pn": 2035,
+"vd": 91,
+"pd": 3195
+},
+"Uruguaiana": {
+"vd": 7,
+"pd": 190,
+"vx": 44,
+"px": 1046,
+"vn": 1,
+"pn": 40
+},
+"Barra do Quaraí": {
+"vx": 1,
+"px": 27
+},
+"Jaguarão": {
+"vx": 6,
+"px": 182,
+"vd": 4,
+"pd": 210
+},
+"Candiota": {
+"vd": 1,
+"pd": 17
+},
+"Bagé": {
+"vn": 3,
+"pn": 93,
+"vd": 1,
+"pd": 40
+},
+"Rosário do Sul": {
+"vd": 4,
+"pd": 95,
+"vx": 4,
+"px": 106
+},
+"São Gabriel": {
+"vd": 1,
+"pd": 11,
+"vx": 1,
+"px": 30
+},
+"Alegrete": {
+"vx": 8,
+"px": 187
+},
+"São Borja": {
+"vx": 31,
+"px": 801,
+"vn": 1,
+"pn": 10
+},
+"Aceguá": {
+"vd": 1,
+"pd": 56
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 49
+},
+"Quaraí": {
+"vx": 1,
+"px": 24
+},
+"Dom Pedrito": {
+"vn": 1,
+"pn": 26
+},
+"Itaqui": {
+"vx": 1,
+"px": 20
+}
+},
+"o": {
+"Região": {
+"RS": 971,
+"SC": 4787,
+"SP": 41,
+"RJ": 40,
+"PR": 55,
+"MS": 10
+},
+"Apatur": {
+"SC": 4577,
+"RS": 903,
+"PR": 55,
+"MS": 10
+},
+"Bagé": {
+"SC": 61,
+"RS": 72
+}
+},
+"descartadas": 0
+},
+"2025-06": {
+"arquivo": "2025-07-22T09:14:45.716509",
+"licencas": 28187,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 292,
+"px": 7915,
+"vd": 103,
+"pd": 3548,
+"vn": 61,
+"pn": 2191
+},
+"São Borja": {
+"vx": 30,
+"px": 816,
+"vd": 2,
+"pd": 59
+},
+"Apatur": {
+"vx": 245,
+"px": 6539,
+"vd": 92,
+"pd": 3136,
+"vn": 61,
+"pn": 2191
+},
+"Sant'Ana do Livramento": {
+"vx": 241,
+"px": 6495,
+"vd": 88,
+"pd": 3015,
+"vn": 57,
+"pn": 2074
+},
+"Uruguaiana": {
+"vx": 34,
+"px": 977,
+"vd": 6,
+"pd": 192
+},
+"Jaguarão": {
+"vd": 6,
+"pd": 246,
+"vx": 3,
+"px": 98
+},
+"Bagé": {
+"vd": 3,
+"pd": 93,
+"vn": 3,
+"pn": 66,
+"vx": 2,
+"px": 73
+},
+"Barra do Quaraí": {
+"vx": 6,
+"px": 168,
+"vd": 1,
+"pd": 20
+},
+"Dom Pedrito": {
+"vd": 2,
+"pd": 53
+},
+"Alegrete": {
+"vx": 8,
+"px": 173,
+"vn": 1,
+"pn": 28
+},
+"Itaqui": {
+"vx": 4,
+"px": 81
+},
+"Rosário do Sul": {
+"vx": 2,
+"px": 46,
+"vd": 1,
+"pd": 24
+},
+"Quaraí": {
+"vx": 2,
+"px": 40
+},
+"Aceguá": {
+"vx": 1,
+"px": 29,
+"vn": 1,
+"pn": 52
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 45
+}
+},
+"o": {
+"Região": {
+"RS": 861,
+"SC": 4783,
+"PR": 95
+},
+"Apatur": {
+"RS": 770,
+"SC": 4526,
+"PR": 31
+},
+"Bagé": {
+"SC": 75,
+"RS": 53,
+"PR": 31
+}
+},
+"descartadas": 0
+},
+"2025-07": {
+"arquivo": "2025-08-01T09:09:10.293573",
+"licencas": 34912,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 348,
+"px": 9598,
+"vd": 105,
+"pd": 3507,
+"vn": 67,
+"pn": 2318
+},
+"Apatur": {
+"vx": 283,
+"px": 7783,
+"vd": 86,
+"pd": 2927,
+"vn": 64,
+"pn": 2207
+},
+"Sant'Ana do Livramento": {
+"vx": 275,
+"px": 7594,
+"vd": 81,
+"pd": 2803,
+"vn": 61,
+"pn": 2125
+},
+"São Borja": {
+"vd": 8,
+"pd": 208,
+"vx": 37,
+"px": 883,
+"vn": 1,
+"pn": 39
+},
+"Uruguaiana": {
+"vx": 37,
+"px": 1183,
+"vd": 9,
+"pd": 305,
+"vn": 1,
+"pn": 40
+},
+"Jaguarão": {
+"vx": 10,
+"px": 298,
+"vd": 2,
+"pd": 72,
+"vn": 1,
+"pn": 32
+},
+"Rosário do Sul": {
+"vx": 3,
+"px": 81,
+"vd": 3,
+"pd": 64
+},
+"Alegrete": {
+"vx": 7,
+"px": 209,
+"vd": 1,
+"pd": 23
+},
+"Bagé": {
+"vn": 3,
+"pn": 82,
+"vx": 1,
+"px": 26
+},
+"São Gabriel": {
+"vx": 1,
+"px": 18
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 55
+},
+"Aceguá": {
+"vx": 1,
+"px": 22
+},
+"Itaqui": {
+"vx": 1,
+"px": 23
+}
+},
+"o": {
+"Região": {
+"SC": 4485,
+"RS": 1060,
+"SP": 36,
+"GO": 29,
+"PA": 102,
+"PR": 44,
+"RJ": 69
+},
+"Apatur": {
+"SC": 4360,
+"RS": 624,
+"SP": 36,
+"GO": 29,
+"PR": 16,
+"RJ": 69
+},
+"Bagé": {
+"SC": 60,
+"RS": 22
+}
+},
+"descartadas": 0
+},
+"2025-08": {
+"arquivo": "2025-09-01T09:08:47.312485",
+"licencas": 33954,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 277,
+"px": 7184,
+"vd": 108,
+"pd": 3678,
+"vn": 56,
+"pn": 1747
+},
+"Apatur": {
+"vx": 213,
+"px": 5526,
+"vd": 99,
+"pd": 3299,
+"vn": 54,
+"pn": 1702
+},
+"Sant'Ana do Livramento": {
+"vx": 205,
+"px": 5334,
+"vn": 52,
+"pn": 1680,
+"vd": 94,
+"pd": 3188
+},
+"Rosário do Sul": {
+"vd": 1,
+"pd": 18,
+"vx": 8,
+"px": 179
+},
+"Jaguarão": {
+"vd": 6,
+"pd": 311,
+"vx": 3,
+"px": 106
+},
+"São Borja": {
+"vx": 43,
+"px": 1050,
+"vd": 4,
+"pd": 81
+},
+"Uruguaiana": {
+"vx": 29,
+"px": 753,
+"vn": 2,
+"pn": 45,
+"vd": 4,
+"pd": 113
+},
+"Bagé": {
+"vn": 1,
+"pn": 12
+},
+"Alegrete": {
+"vx": 9,
+"px": 200
+},
+"Caçapava do Sul": {
+"vx": 1,
+"px": 18
+},
+"Barra do Quaraí": {
+"vx": 2,
+"px": 39
+},
+"São Gabriel": {
+"vx": 1,
+"px": 23
+},
+"Dom Pedrito": {
+"vd": 1,
+"pd": 10
+},
+"Aceguá": {
+"vx": 1,
+"px": 40
+},
+"Itaqui": {
+"vx": 3,
+"px": 65
+},
+"Quaraí": {
+"vx": 1,
+"px": 33
+}
+},
+"o": {
+"Região": {
+"RS": 740,
+"SC": 4664,
+"PR": 21
+},
+"Apatur": {
+"RS": 654,
+"PR": 8,
+"SC": 4339
+},
+"Bagé": {
+"RS": 12
+}
+},
+"descartadas": 0
+},
+"2025-09": {
+"arquivo": "2025-09-30T09:06:51.412461",
+"licencas": 36780,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 331,
+"px": 8574,
+"vd": 94,
+"pd": 3035,
+"vn": 68,
+"pn": 2250
+},
+"Apatur": {
+"vx": 223,
+"px": 5707,
+"vd": 78,
+"pd": 2494,
+"vn": 64,
+"pn": 2112
+},
+"Sant'Ana do Livramento": {
+"vx": 212,
+"px": 5425,
+"vd": 72,
+"pd": 2342,
+"vn": 60,
+"pn": 2002
+},
+"Bagé": {
+"vx": 6,
+"px": 134,
+"vd": 2,
+"pd": 45
+},
+"Uruguaiana": {
+"vd": 13,
+"pd": 393,
+"vx": 73,
+"px": 1996,
+"vn": 2,
+"pn": 85
+},
+"São Borja": {
+"vx": 55,
+"px": 1408,
+"vd": 6,
+"pd": 178,
+"vn": 1,
+"pn": 27
+},
+"Aceguá": {
+"vd": 1,
+"pd": 15,
+"vx": 2,
+"px": 80,
+"vn": 1,
+"pn": 44
+},
+"Jaguarão": {
+"vx": 6,
+"px": 155,
+"vd": 2,
+"pd": 114
+},
+"Rosário do Sul": {
+"vx": 6,
+"px": 154,
+"vd": 1,
+"pd": 18
+},
+"Alegrete": {
+"vn": 2,
+"pn": 41,
+"vx": 9,
+"px": 266
+},
+"São Gabriel": {
+"vx": 1,
+"px": 31
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 51
+},
+"Quaraí": {
+"vd": 1,
+"pd": 28,
+"vx": 1,
+"px": 29
+},
+"Dom Pedrito": {
+"vd": 1,
+"pd": 37
+},
+"Itaqui": {
+"vx": 2,
+"px": 45,
+"vn": 1,
+"pn": 26
+},
+"Candiota": {
+"vd": 1,
+"pd": 29
+}
+},
+"o": {
+"Região": {
+"SC": 4137,
+"RS": 978,
+"PR": 141,
+"MG": 29
+},
+"Apatur": {
+"SC": 3814,
+"RS": 648,
+"PR": 115,
+"MG": 29
+},
+"Bagé": {
+"RS": 45
+}
+},
+"descartadas": 0
+},
+"2025-10": {
+"arquivo": "2025-11-01T09:07:59.543778",
+"licencas": 40591,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 365,
+"px": 9415,
+"vd": 103,
+"pd": 3303,
+"vn": 92,
+"pn": 3075
+},
+"Apatur": {
+"vx": 269,
+"px": 7034,
+"vn": 89,
+"pn": 3007,
+"vd": 77,
+"pd": 2523
+},
+"Sant'Ana do Livramento": {
+"vx": 257,
+"px": 6738,
+"vn": 84,
+"pn": 2846,
+"vd": 73,
+"pd": 2401
+},
+"Jaguarão": {
+"vx": 8,
+"px": 241,
+"vd": 1,
+"pd": 57
+},
+"São Borja": {
+"vx": 45,
+"px": 1062,
+"vd": 7,
+"pd": 164,
+"vn": 1,
+"pn": 15
+},
+"Uruguaiana": {
+"vx": 73,
+"px": 1867,
+"vd": 18,
+"pd": 575,
+"vn": 1,
+"pn": 23
+},
+"Rosário do Sul": {
+"vx": 6,
+"px": 141,
+"vd": 4,
+"pd": 121
+},
+"Candiota": {
+"vn": 1,
+"pn": 46
+},
+"Alegrete": {
+"vx": 9,
+"px": 266,
+"vn": 1,
+"pn": 38
+},
+"Itaqui": {
+"vx": 3,
+"px": 92
+},
+"Bagé": {
+"vd": 4,
+"pd": 118,
+"vx": 3,
+"px": 84,
+"vn": 3,
+"pn": 77
+},
+"Barra do Quaraí": {
+"vx": 1,
+"px": 12
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 48
+},
+"Aceguá": {
+"vd": 1,
+"pd": 28,
+"vx": 1,
+"px": 18
+},
+"Dom Pedrito": {
+"vd": 1,
+"pd": 26
+},
+"Quaraí": {
+"vx": 2,
+"px": 63,
+"vd": 1,
+"pd": 49
+}
+},
+"o": {
+"Região": {
+"RS": 1541,
+"SC": 4580,
+"MG": 46,
+"PR": 96,
+"SP": 17,
+"RJ": 98
+},
+"Apatur": {
+"SC": 4509,
+"RS": 895,
+"MG": 46,
+"SP": 17,
+"PR": 63
+},
+"Bagé": {
+"RS": 170,
+"PR": 25
+}
+},
+"descartadas": 0
+},
+"2025-11": {
+"arquivo": "2025-12-01T09:10:06.609870",
+"licencas": 41972,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 352,
+"px": 9514,
+"vd": 107,
+"pd": 3595,
+"vn": 103,
+"pn": 3562
+},
+"Apatur": {
+"vx": 273,
+"px": 7420,
+"vd": 89,
+"pd": 3044,
+"vn": 95,
+"pn": 3322
+},
+"Sant'Ana do Livramento": {
+"vx": 260,
+"px": 7141,
+"vd": 82,
+"pd": 2848,
+"vn": 93,
+"pn": 3290
+},
+"Alegrete": {
+"vx": 12,
+"px": 337,
+"vn": 2,
+"pn": 32,
+"vd": 1,
+"pd": 30
+},
+"Uruguaiana": {
+"vx": 60,
+"px": 1639,
+"vd": 8,
+"pd": 255,
+"vn": 2,
+"pn": 40
+},
+"São Borja": {
+"vd": 9,
+"pd": 279,
+"vx": 45,
+"px": 1176,
+"vn": 3,
+"pn": 56
+},
+"Bagé": {
+"vx": 6,
+"px": 209,
+"vd": 2,
+"pd": 60
+},
+"Jaguarão": {
+"vd": 3,
+"pd": 93,
+"vn": 2,
+"pn": 65,
+"vx": 7,
+"px": 227
+},
+"Rosário do Sul": {
+"vd": 1,
+"pd": 23,
+"vx": 9,
+"px": 225
+},
+"Itaqui": {
+"vx": 4,
+"px": 119
+},
+"Quaraí": {
+"vn": 2,
+"pn": 97,
+"vd": 1,
+"pd": 31,
+"vx": 1,
+"px": 23
+},
+"Caçapava do Sul": {
+"vx": 3,
+"px": 77
+},
+"Aceguá": {
+"vd": 1,
+"pd": 11
+},
+"Barra do Quaraí": {
+"vx": 2,
+"px": 57
+},
+"São Gabriel": {
+"vx": 1,
+"px": 30
+},
+"Dom Pedrito": {
+"vx": 1,
+"px": 36
+}
+},
+"o": {
+"Região": {
+"SC": 5243,
+"RS": 1720,
+"PR": 79,
+"GO": 34,
+"SP": 41,
+"MG": 40
+},
+"Apatur": {
+"SC": 5032,
+"RS": 1294,
+"MG": 40
+},
+"Bagé": {
+"RS": 21,
+"SC": 39
+}
+},
+"descartadas": 0
+},
+"2025-12": {
+"arquivo": "2026-01-01T09:16:06.669318",
+"licencas": 38138,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 343,
+"px": 9342,
+"vd": 107,
+"pd": 3551,
+"vn": 108,
+"pn": 3648
+},
+"Apatur": {
+"vx": 314,
+"px": 8404,
+"vd": 98,
+"pd": 3280,
+"vn": 104,
+"pn": 3555
+},
+"Sant'Ana do Livramento": {
+"vx": 300,
+"px": 8026,
+"vd": 94,
+"pd": 3189,
+"vn": 100,
+"pn": 3443
+},
+"Alegrete": {
+"vx": 10,
+"px": 291,
+"vn": 1,
+"pn": 7
+},
+"Bagé": {
+"vx": 4,
+"px": 132,
+"vd": 1,
+"pd": 37
+},
+"Caçapava do Sul": {
+"vx": 3,
+"px": 63
+},
+"São Borja": {
+"vx": 22,
+"px": 639,
+"vd": 1,
+"pd": 22
+},
+"Uruguaiana": {
+"vx": 23,
+"px": 706,
+"vd": 6,
+"pd": 184,
+"vn": 4,
+"pn": 93
+},
+"Rosário do Sul": {
+"vd": 5,
+"pd": 116,
+"vx": 11,
+"px": 239,
+"vn": 2,
+"pn": 68
+},
+"Itaqui": {
+"vx": 3,
+"px": 76
+},
+"Quaraí": {
+"vx": 2,
+"px": 65
+},
+"Jaguarão": {
+"vx": 2,
+"px": 78,
+"vd": 1,
+"pd": 57
+},
+"São Gabriel": {
+"vx": 1,
+"px": 32
+},
+"Barra do Quaraí": {
+"vd": 1,
+"pd": 8,
+"vx": 1,
+"px": 40
+}
+},
+"o": {
+"Região": {
+"SC": 6185,
+"RS": 947,
+"MS": 8,
+"PR": 59
+},
+"Apatur": {
+"SC": 6044,
+"RS": 791
+},
+"Bagé": {
+"RS": 37
+}
+},
+"descartadas": 0
+},
+"2026-01": {
+"arquivo": "2026-01-31T09:48:24.304202",
+"licencas": 32288,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 284,
+"px": 7539,
+"vn": 67,
+"pn": 2294,
+"vd": 86,
+"pd": 2900
+},
+"Apatur": {
+"vx": 225,
+"px": 5903,
+"vn": 66,
+"pn": 2255,
+"vd": 74,
+"pd": 2442
+},
+"Rosário do Sul": {
+"vx": 4,
+"px": 78,
+"vd": 1,
+"pd": 22
+},
+"Sant'Ana do Livramento": {
+"vx": 218,
+"px": 5723,
+"vn": 65,
+"pn": 2213,
+"vd": 72,
+"pd": 2391
+},
+"São Borja": {
+"vd": 4,
+"pd": 93,
+"vx": 36,
+"px": 837
+},
+"Uruguaiana": {
+"vx": 34,
+"px": 1152,
+"vd": 5,
+"pd": 181,
+"vn": 1,
+"pn": 39
+},
+"Bagé": {
+"vx": 5,
+"px": 174
+},
+"Alegrete": {
+"vx": 4,
+"px": 119,
+"vn": 1,
+"pn": 42
+},
+"Jaguarão": {
+"vd": 4,
+"pd": 208
+},
+"Caçapava do Sul": {
+"vx": 1,
+"px": 23
+}
+},
+"o": {
+"Região": {
+"SC": 4345,
+"RS": 452,
+"SE": 80,
+"PR": 161,
+"SP": 156
+},
+"Apatur": {
+"SC": 4288,
+"RS": 257,
+"PR": 80,
+"SE": 25,
+"SP": 47
+}
+},
+"descartadas": 0
+},
+"2026-02": {
+"arquivo": "2026-03-01T09:10:23.215337",
+"licencas": 25432,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 234,
+"px": 6034,
+"vn": 49,
+"pn": 1657,
+"vd": 81,
+"pd": 2615
+},
+"Apatur": {
+"vx": 197,
+"px": 5222,
+"vn": 46,
+"pn": 1580,
+"vd": 71,
+"pd": 2301
+},
+"Sant'Ana do Livramento": {
+"vx": 190,
+"px": 4945,
+"vn": 45,
+"pn": 1540,
+"vd": 67,
+"pd": 2237
+},
+"São Borja": {
+"vx": 23,
+"px": 489,
+"vd": 3,
+"pd": 82
+},
+"Bagé": {
+"vx": 4,
+"px": 139
+},
+"Uruguaiana": {
+"vx": 19,
+"px": 487,
+"vn": 2,
+"pn": 35,
+"vd": 5,
+"pd": 147
+},
+"Rosário do Sul": {
+"vx": 5,
+"px": 88,
+"vd": 1,
+"pd": 20
+},
+"Jaguarão": {
+"vd": 2,
+"pd": 85,
+"vx": 4,
+"px": 88,
+"vn": 1,
+"pn": 42
+},
+"Alegrete": {
+"vx": 6,
+"px": 169,
+"vn": 1,
+"pn": 40
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 69
+},
+"Barra do Quaraí": {
+"vx": 1,
+"px": 21
+},
+"Aceguá": {
+"vx": 1,
+"px": 38
+},
+"Itaqui": {
+"vx": 1,
+"px": 29
+}
+},
+"o": {
+"Região": {
+"SC": 3539,
+"RS": 585,
+"PR": 108,
+"RJ": 40
+},
+"Apatur": {
+"SC": 3447,
+"RS": 314,
+"PR": 80,
+"RJ": 40
+}
+},
+"descartadas": 0
+},
+"2026-03": {
+"arquivo": "2026-04-01T09:55:15.369135",
+"licencas": 29751,
+"parcial": false,
+"c": {
+"Uruguaiana": {
+"vx": 48,
+"px": 993,
+"vd": 5,
+"pd": 126
+},
+"Região": {
+"vx": 266,
+"px": 6465,
+"vd": 69,
+"pd": 2283,
+"vn": 54,
+"pn": 1898
+},
+"Apatur": {
+"vx": 203,
+"px": 5020,
+"vd": 61,
+"pd": 2038,
+"vn": 53,
+"pn": 1869
+},
+"Sant'Ana do Livramento": {
+"vx": 194,
+"px": 4873,
+"vd": 58,
+"pd": 1923,
+"vn": 52,
+"pn": 1837
+},
+"Bagé": {
+"vn": 1,
+"pn": 35,
+"vx": 4,
+"px": 70,
+"vd": 1,
+"pd": 29
+},
+"Piratini": {
+"vd": 1,
+"pd": 35
+},
+"São Borja": {
+"vx": 27,
+"px": 588,
+"vd": 4,
+"pd": 136,
+"vn": 1,
+"pn": 29
+},
+"Barra do Quaraí": {
+"vx": 2,
+"px": 36
+},
+"Rosário do Sul": {
+"vx": 4,
+"px": 109,
+"vd": 2,
+"pd": 60
+},
+"Alegrete": {
+"vx": 7,
+"px": 188
+},
+"São Gabriel": {
+"vn": 1,
+"pn": 32,
+"vd": 1,
+"pd": 39
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 46
+},
+"Itaqui": {
+"vx": 2,
+"px": 49
+},
+"Candiota": {
+"vd": 1,
+"pd": 51
+},
+"Aceguá": {
+"vx": 1,
+"px": 10
+},
+"Jaguarão": {
+"vx": 4,
+"px": 195,
+"vd": 1,
+"pd": 52
+}
+},
+"o": {
+"Região": {
+"SC": 3435,
+"RS": 578,
+"PR": 117,
+"BA": 51
+},
+"Apatur": {
+"SC": 3366,
+"RS": 373,
+"PR": 117,
+"BA": 51
+},
+"Bagé": {
+"RS": 64
+}
+},
+"descartadas": 0
+},
+"2026-04": {
+"arquivo": "2026-04-30T09:06:03.880222",
+"licencas": 32763,
+"parcial": false,
+"c": {
+"Região": {
+"vd": 76,
+"pd": 2378,
+"vx": 323,
+"px": 8692,
+"vn": 70,
+"pn": 2466
+},
+"Apatur": {
+"vd": 59,
+"pd": 1995,
+"vx": 215,
+"px": 5687,
+"vn": 69,
+"pn": 2442
+},
+"Rosário do Sul": {
+"vd": 1,
+"pd": 22,
+"vx": 6,
+"px": 137
+},
+"Sant'Ana do Livramento": {
+"vx": 205,
+"px": 5430,
+"vn": 62,
+"pn": 2145,
+"vd": 56,
+"pd": 1921
+},
+"Uruguaiana": {
+"vx": 74,
+"px": 2153,
+"vd": 13,
+"pd": 295,
+"vn": 2,
+"pn": 51
+},
+"São Borja": {
+"vx": 53,
+"px": 1320,
+"vd": 3,
+"pd": 42
+},
+"Aceguá": {
+"vx": 1,
+"px": 26,
+"vd": 1,
+"pd": 42
+},
+"Quaraí": {
+"vd": 1,
+"pd": 46,
+"vx": 1,
+"px": 18
+},
+"Dom Pedrito": {
+"vx": 1,
+"px": 41,
+"vn": 1,
+"pn": 46
+},
+"Caçapava do Sul": {
+"vx": 3,
+"px": 61
+},
+"Candiota": {
+"vn": 5,
+"pn": 219
+},
+"Bagé": {
+"vn": 1,
+"pn": 32,
+"vd": 1,
+"pd": 25
+},
+"Itaqui": {
+"vx": 3,
+"px": 81,
+"vd": 1,
+"pd": 13
+},
+"Alegrete": {
+"vx": 7,
+"px": 166
+},
+"Barra do Quaraí": {
+"vx": 5,
+"px": 151
+},
+"Jaguarão": {
+"vx": 1,
+"px": 28
+}
+},
+"o": {
+"Região": {
+"RS": 746,
+"SC": 3882,
+"SP": 45,
+"MG": 129,
+"PR": 42
+},
+"Apatur": {
+"RS": 409,
+"SC": 3812,
+"SP": 45,
+"MG": 129,
+"PR": 42
+},
+"Bagé": {
+"RS": 57
+}
+},
+"descartadas": 18
+},
+"2026-05": {
+"arquivo": "2026-06-01T09:06:10.602609",
+"licencas": 31565,
+"parcial": false,
+"c": {
+"Região": {
+"vn": 94,
+"pn": 3364,
+"vx": 331,
+"px": 8889,
+"vd": 87,
+"pd": 2928
+},
+"Apatur": {
+"vn": 90,
+"pn": 3282,
+"vx": 268,
+"px": 7285,
+"vd": 83,
+"pd": 2835
+},
+"Candiota": {
+"vn": 1,
+"pn": 36
+},
+"Sant'Ana do Livramento": {
+"vx": 262,
+"px": 7095,
+"vd": 77,
+"pd": 2685,
+"vn": 85,
+"pn": 3121
+},
+"São Borja": {
+"vx": 29,
+"px": 701,
+"vd": 5,
+"pd": 109,
+"vn": 1,
+"pn": 6
+},
+"Uruguaiana": {
+"vx": 42,
+"px": 1083,
+"vd": 3,
+"pd": 84,
+"vn": 1,
+"pn": 4
+},
+"Alegrete": {
+"vx": 8,
+"px": 243,
+"vn": 2,
+"pn": 68
+},
+"Bagé": {
+"vx": 2,
+"px": 45,
+"vn": 1,
+"pn": 35,
+"vd": 3,
+"pd": 87
+},
+"Jaguarão": {
+"vx": 7,
+"px": 231,
+"vn": 2,
+"pn": 72
+},
+"Rosário do Sul": {
+"vx": 9,
+"px": 219,
+"vd": 1,
+"pd": 24
+},
+"São Gabriel": {
+"vx": 2,
+"px": 74,
+"vn": 2,
+"pn": 68
+},
+"Itaqui": {
+"vx": 3,
+"px": 91
+},
+"Dom Pedrito": {
+"vd": 1,
+"pd": 22
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 67
+}
+},
+"o": {
+"Região": {
+"SC": 5069,
+"RS": 1008,
+"PR": 101,
+"BA": 46,
+"MG": 68
+},
+"Apatur": {
+"SC": 4992,
+"RS": 958,
+"BA": 46,
+"PR": 53,
+"MG": 68
+},
+"Bagé": {
+"SC": 75,
+"RS": 47
+}
+},
+"descartadas": 2
+},
+"2026-06": {
+"arquivo": "2026-07-01T09:06:44.942672",
+"licencas": 29359,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 330,
+"px": 9049,
+"vd": 96,
+"pd": 3284,
+"vn": 87,
+"pn": 3155
+},
+"Apatur": {
+"vx": 276,
+"px": 7391,
+"vd": 95,
+"pd": 3238,
+"vn": 87,
+"pn": 3155
+},
+"Sant'Ana do Livramento": {
+"vx": 277,
+"px": 7484,
+"vd": 90,
+"pd": 3101,
+"vn": 86,
+"pn": 3121
+},
+"Bagé": {
+"vx": 1,
+"px": 27,
+"vd": 1,
+"pd": 24,
+"vn": 1,
+"pn": 34
+},
+"Uruguaiana": {
+"vd": 3,
+"pd": 95,
+"vx": 30,
+"px": 968
+},
+"São Borja": {
+"vx": 28,
+"px": 662,
+"vd": 1,
+"pd": 38
+},
+"Quaraí": {
+"vx": 1,
+"px": 29
+},
+"Jaguarão": {
+"vx": 8,
+"px": 341,
+"vd": 2,
+"pd": 50
+},
+"Barra do Quaraí": {
+"vx": 2,
+"px": 69
+},
+"Rosário do Sul": {
+"vx": 9,
+"px": 241,
+"vd": 1,
+"pd": 34
+},
+"Alegrete": {
+"vx": 5,
+"px": 129
+},
+"Itaqui": {
+"vx": 1,
+"px": 25
+},
+"Caçapava do Sul": {
+"vx": 1,
+"px": 31
+}
+},
+"o": {
+"Região": {
+"SC": 5485,
+"RS": 925,
+"PR": 29
+},
+"Apatur": {
+"SC": 5447,
+"RS": 946
+},
+"Bagé": {
+"RS": 58
+}
+},
+"descartadas": 10
+},
+"2026-07": {
+"arquivo": "2026-08-01T09:07:51.423184",
+"licencas": 35769,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 371,
+"px": 10391,
+"vd": 104,
+"pd": 3500,
+"vn": 88,
+"pn": 3275
+},
+"Apatur": {
+"vx": 272,
+"px": 7363,
+"vn": 81,
+"pn": 3090,
+"vd": 88,
+"pd": 2873
+},
+"Sant'Ana do Livramento": {
+"vx": 266,
+"px": 7233,
+"vn": 80,
+"pn": 3086,
+"vd": 83,
+"pd": 2765
+},
+"São Borja": {
+"vx": 59,
+"px": 1543,
+"vd": 6,
+"pd": 241,
+"vn": 2,
+"pn": 18
+},
+"Uruguaiana": {
+"vx": 52,
+"px": 1683,
+"vd": 12,
+"pd": 420,
+"vn": 1,
+"pn": 35
+},
+"Rosário do Sul": {
+"vx": 9,
+"px": 178,
+"vd": 3,
+"pd": 61
+},
+"Itaqui": {
+"vx": 1,
+"px": 19
+},
+"Alegrete": {
+"vx": 7,
+"px": 172
+},
+"Lavras do Sul": {
+"vn": 1,
+"pn": 4
+},
+"Jaguarão": {
+"vx": 4,
+"px": 144,
+"vn": 5,
+"pn": 167,
+"vd": 1,
+"pd": 35
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 57
+},
+"Bagé": {
+"vx": 1,
+"px": 38
+},
+"São Gabriel": {
+"vx": 1,
+"px": 23
+}
+},
+"o": {
+"Região": {
+"RS": 1102,
+"SC": 5513,
+"PA": 148,
+"PR": 4,
+"SP": 8
+},
+"Apatur": {
+"SC": 5480,
+"RS": 479,
+"PR": 4
+}
+},
+"descartadas": 0
+},
+"2026-08": {
+"arquivo": "2026-09-01T09:15:49.244475",
+"licencas": 32563,
+"parcial": false,
+"c": {
+"Região": {
+"vd": 70,
+"pd": 2144,
+"vx": 288,
+"px": 7198,
+"vn": 68,
+"pn": 2348
+},
+"Apatur": {
+"vd": 58,
+"pd": 1727,
+"vx": 220,
+"px": 5350,
+"vn": 65,
+"pn": 2294
+},
+"Sant'Ana do Livramento": {
+"vd": 52,
+"pd": 1558,
+"vx": 216,
+"px": 5284,
+"vn": 65,
+"pn": 2294
+},
+"Alegrete": {
+"vx": 9,
+"px": 214,
+"vd": 1,
+"pd": 38
+},
+"Uruguaiana": {
+"vx": 45,
+"px": 1362,
+"vd": 15,
+"pd": 555,
+"vn": 2,
+"pn": 46
+},
+"São Borja": {
+"vx": 36,
+"px": 882,
+"vd": 5,
+"pd": 125
+},
+"Itaqui": {
+"vx": 2,
+"px": 49,
+"vn": 1,
+"pn": 8
+},
+"Rosário do Sul": {
+"vx": 10,
+"px": 209,
+"vd": 1,
+"pd": 35
+},
+"Jaguarão": {
+"vx": 4,
+"px": 95
+},
+"Barra do Quaraí": {
+"vx": 1,
+"px": 26
+},
+"Bagé": {
+"vd": 1,
+"pd": 30,
+"vx": 1,
+"px": 49
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 44
+},
+"São Gabriel": {
+"vx": 2,
+"px": 71
+},
+"Aceguá": {
+"vx": 1,
+"px": 51
+},
+"Dom Pedrito": {
+"vd": 1,
+"pd": 49
+},
+"Quaraí": {
+"vx": 1,
+"px": 28
+}
+},
+"o": {
+"Região": {
+"RS": 660,
+"SC": 3523,
+"SP": 135,
+"PA": 139,
+"PR": 32,
+"MG": 3
+},
+"Apatur": {
+"RS": 540,
+"SC": 3481
+},
+"Bagé": {
+"SC": 30
+}
+},
+"descartadas": 0
+},
+"2026-09": {
+"arquivo": "2026-10-01T09:09:01.465783",
+"licencas": 38765,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 346,
+"px": 9029,
+"vd": 89,
+"pd": 2721,
+"vn": 80,
+"pn": 2777
+},
+"Apatur": {
+"vx": 239,
+"px": 6159,
+"vd": 60,
+"pd": 1838,
+"vn": 74,
+"pn": 2635
+},
+"Sant'Ana do Livramento": {
+"vx": 236,
+"px": 6090,
+"vd": 54,
+"pd": 1678,
+"vn": 73,
+"pn": 2611
+},
+"Uruguaiana": {
+"vx": 75,
+"px": 2069,
+"vd": 26,
+"pd": 749,
+"vn": 5,
+"pn": 171
+},
+"São Borja": {
+"vx": 49,
+"px": 1310,
+"vd": 7,
+"pd": 223,
+"vn": 1,
+"pn": 7
+},
+"Barra do Quaraí": {
+"vx": 4,
+"px": 116
+},
+"Rosário do Sul": {
+"vx": 12,
+"px": 278
+},
+"Quaraí": {
+"vd": 1,
+"pd": 54
+},
+"Alegrete": {
+"vx": 7,
+"px": 198,
+"vn": 1,
+"pn": 24
+},
+"Jaguarão": {
+"vd": 3,
+"pd": 98,
+"vx": 1,
+"px": 12
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 46
+},
+"Dom Pedrito": {
+"vd": 1,
+"pd": 33
+},
+"Bagé": {
+"vd": 1,
+"pd": 20
+},
+"Itaqui": {
+"vd": 1,
+"pd": 31,
+"vn": 1,
+"pn": 7
+},
+"Aceguá": {
+"vx": 1,
+"px": 23
+}
+},
+"o": {
+"Região": {
+"SC": 4012,
+"RS": 1341,
+"GO": 31,
+"PR": 114
+},
+"Apatur": {
+"SC": 3909,
+"RS": 497,
+"GO": 31,
+"PR": 36
+},
+"Bagé": {
+"RS": 20
+}
+},
+"descartadas": 0
+},
+"2026-10": {
+"arquivo": "2026-10-26T09:09:17.335457",
+"licencas": 34046,
+"parcial": true,
+"c": {
+"Região": {
+"vx": 320,
+"px": 8312,
+"vd": 80,
+"pd": 2301,
+"vn": 107,
+"pn": 3406
+},
+"Apatur": {
+"vx": 220,
+"px": 5651,
+"vn": 97,
+"pn": 3236,
+"vd": 60,
+"pd": 1781
+},
+"Sant'Ana do Livramento": {
+"vx": 222,
+"px": 5723,
+"vn": 95,
+"pn": 3166,
+"vd": 54,
+"pd": 1660
+},
+"Rosário do Sul": {
+"vx": 14,
+"px": 323,
+"vn": 1,
+"pn": 28
+},
+"São Borja": {
+"vd": 8,
+"pd": 215,
+"vx": 50,
+"px": 1393,
+"vn": 7,
+"pn": 110
+},
+"Jaguarão": {
+"vx": 11,
+"px": 244,
+"vd": 2,
+"pd": 83,
+"vn": 1,
+"pn": 37
+},
+"Uruguaiana": {
+"vx": 51,
+"px": 1287,
+"vd": 17,
+"pd": 368
+},
+"Alegrete": {
+"vx": 6,
+"px": 151
+},
+"Bagé": {
+"vd": 1,
+"pd": 12,
+"vn": 1,
+"pn": 40
+},
+"Barra do Quaraí": {
+"vx": 3,
+"px": 104
+},
+"Caçapava do Sul": {
+"vx": 2,
+"px": 56
+},
+"Itaqui": {
+"vx": 2,
+"px": 33
+},
+"Quaraí": {
+"vx": 1,
+"px": 11
+},
+"Dom Pedrito": {
+"vd": 1,
+"pd": 42
+}
+},
+"o": {
+"Região": {
+"RS": 880,
+"SC": 4575,
+"SP": 31,
+"PR": 80,
+"DF": 28,
+"MG": 83,
+"RJ": 30
+},
+"Apatur": {
+"SC": 4368,
+"RS": 590,
+"DF": 28,
+"PR": 31
+},
+"Bagé": {
+"SC": 52
+}
+},
+"descartadas": 0
+},
+"2026-11": {
+"arquivo": "2026-12-01T09:14:04.849595",
+"licencas": 39373,
+"parcial": false,
+"c": {
+"Região": {
+"vx": 374,
+"px": 10160,
+"vd": 156,
+"pd": 5077,
+"vn": 126,
+"pn": 4452
+},
+"Apatur": {
+"vx": 299,
+"px": 8081,
+"vd": 118,
+"pd": 3706,
+"vn": 118,
+"pn": 4228
+},
+"Sant'Ana do Livramento": {
+"vx": 300,
+"px": 8101,
+"vd": 104,
+"pd": 3348,
+"vn": 115,
+"pn": 4147
+},
+"Rosário do Sul": {
+"vx": 26,
+"px": 631,
+"vn": 1,
+"pn": 35
+},
+"Uruguaiana": {
+"vx": 44,
+"px": 1352,
+"vn": 4,
+"pn": 92,
+"vd": 20,
+"pd": 544
+},
+"Alegrete": {
+"vx": 12,
+"px": 342
+},
+"São Gabriel": {
+"vx": 8,
+"px": 206,
+"vd": 1,
+"pd": 25
+},
+"São Borja": {
+"vx": 39,
+"px": 961,
+"vn": 1,
+"pn": 37,
+"vd": 4,
+"pd": 168
+},
+"Quaraí": {
+"vd": 4,
+"pd": 107,
+"vx": 2,
+"px": 54,
+"vn": 1,
+"pn": 12
+},
+"Candiota": {
+"vn": 2,
+"pn": 75,
+"vd": 1,
+"pd": 42
+},
+"Jaguarão": {
+"vx": 11,
+"px": 381,
+"vd": 19,
+"pd": 832,
+"vn": 2,
+"pn": 83
+},
+"Barra do Quaraí": {
+"vd": 6,
+"pd": 279,
+"vx": 13,
+"px": 478
+},
+"Itaqui": {
+"vx": 5,
+"px": 159,
+"vd": 1,
+"pd": 8
+},
+"Dom Pedrito": {
+"vn": 1,
+"pn": 6,
+"vd": 1,
+"pd": 21
+},
+"Aceguá": {
+"vx": 5,
+"px": 227
+},
+"Bagé": {
+"vd": 1,
+"pd": 29
+}
+},
+"o": {
+"Apatur": {
+"RS": 1165,
+"SC": 6385,
+"MG": 117,
+"PR": 121,
+"MT": 42,
+"SP": 104
+},
+"Região": {
+"SC": 6713,
+"PR": 173,
+"RS": 1574,
+"MG": 134,
+"MT": 42,
+"SP": 859,
+"RJ": 34
+},
+"Bagé": {
+"RS": 29
+}
+},
+"descartadas": 0
+}
+}
+}

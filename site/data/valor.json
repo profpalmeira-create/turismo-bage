@@ -1,0 +1,322 @@
+{
+"anos": [
+{
+"ano": "2010",
+"rs": 5567.4,
+"reg": 238.3,
+"ap": 150.7,
+"bage": 33.4,
+"peso_rs": 2.71,
+"peso_reg": 2.31,
+"peso_ap": 2.32
+},
+{
+"ano": "2011",
+"rs": 6010.6,
+"reg": 255.9,
+"ap": 162.4,
+"bage": 38.3,
+"peso_rs": 2.66,
+"peso_reg": 2.45,
+"peso_ap": 2.51
+},
+{
+"ano": "2012",
+"rs": 7442.6,
+"reg": 318.2,
+"ap": 204.0,
+"bage": 47.2,
+"peso_rs": 3.03,
+"peso_reg": 2.76,
+"peso_ap": 2.9
+},
+{
+"ano": "2013",
+"rs": 7643.3,
+"reg": 342.8,
+"ap": 219.2,
+"bage": 49.2,
+"peso_rs": 2.67,
+"peso_reg": 2.39,
+"peso_ap": 2.5
+},
+{
+"ano": "2014",
+"rs": 8961.3,
+"reg": 384.6,
+"ap": 247.0,
+"bage": 53.7,
+"peso_rs": 2.89,
+"peso_reg": 2.46,
+"peso_ap": 2.57
+},
+{
+"ano": "2015",
+"rs": 10296.7,
+"reg": 432.3,
+"ap": 280.1,
+"bage": 61.3,
+"peso_rs": 3.09,
+"peso_reg": 2.43,
+"peso_ap": 2.51
+},
+{
+"ano": "2016",
+"rs": 10555.1,
+"reg": 465.6,
+"ap": 296.6,
+"bage": 66.1,
+"peso_rs": 2.96,
+"peso_reg": 2.45,
+"peso_ap": 2.42
+},
+{
+"ano": "2017",
+"rs": 11271.2,
+"reg": 482.1,
+"ap": 314.4,
+"bage": 69.1,
+"peso_rs": 3.07,
+"peso_reg": 2.38,
+"peso_ap": 2.43
+},
+{
+"ano": "2018",
+"rs": 12310.2,
+"reg": 537.0,
+"ap": 350.1,
+"bage": 76.3,
+"peso_rs": 3.1,
+"peso_reg": 2.56,
+"peso_ap": 2.58
+},
+{
+"ano": "2019",
+"rs": 14334.2,
+"reg": 611.4,
+"ap": 397.8,
+"bage": 87.3,
+"peso_rs": 3.41,
+"peso_reg": 2.85,
+"peso_ap": 2.89
+},
+{
+"ano": "2020",
+"rs": 9165.6,
+"reg": 435.8,
+"ap": 280.6,
+"bage": 60.0,
+"peso_rs": 2.24,
+"peso_reg": 1.91,
+"peso_ap": 1.9
+},
+{
+"ano": "2021",
+"rs": 10627.5,
+"reg": 478.1,
+"ap": 305.6,
+"bage": 61.3,
+"peso_rs": 2.12,
+"peso_reg": 1.5,
+"peso_ap": 1.47
+},
+{
+"ano": "2022",
+"rs": 15163.8,
+"reg": 670.3,
+"ap": 427.6,
+"bage": 90.7,
+"peso_rs": 2.93,
+"peso_reg": 2.35,
+"peso_ap": 2.26
+},
+{
+"ano": "2023",
+"rs": 16583.8,
+"reg": 708.9,
+"ap": 448.2,
+"bage": 96.6,
+"peso_rs": 2.91,
+"peso_reg": 2.27,
+"peso_ap": 2.2
+}
+],
+"cidades": [
+{
+"municipio": "Bagé",
+"va": 96614965,
+"peso": 2.39,
+"servicos": 3.03,
+"per_capita": 793,
+"va_ant": 90742843
+},
+{
+"municipio": "Aceguá",
+"va": 6191807,
+"peso": 1.74,
+"servicos": 3.51,
+"per_capita": 1462,
+"va_ant": 6264770
+},
+{
+"municipio": "Hulha Negra",
+"va": 667959,
+"peso": 0.32,
+"servicos": 0.74,
+"per_capita": 110,
+"va_ant": 1515670
+},
+{
+"municipio": "Candiota",
+"va": 8487034,
+"peso": 0.51,
+"servicos": 3.62,
+"per_capita": 780,
+"va_ant": 8435903
+},
+{
+"municipio": "Dom Pedrito",
+"va": 32114219,
+"peso": 1.49,
+"servicos": 3.27,
+"per_capita": 839,
+"va_ant": 29749243
+},
+{
+"municipio": "Lavras do Sul",
+"va": 5715937,
+"peso": 1.6,
+"servicos": 3.65,
+"per_capita": 779,
+"va_ant": 5375499
+},
+{
+"municipio": "Caçapava do Sul",
+"va": 27629090,
+"peso": 2.52,
+"servicos": 4.04,
+"per_capita": 822,
+"va_ant": 26853719
+},
+{
+"municipio": "Pinheiro Machado",
+"va": 7805735,
+"peso": 2.31,
+"servicos": 3.81,
+"per_capita": 678,
+"va_ant": 8051178
+},
+{
+"municipio": "Sant'Ana do Livramento",
+"va": 109468033,
+"peso": 3.74,
+"servicos": 5.64,
+"per_capita": 1256,
+"va_ant": 100868464
+},
+{
+"municipio": "Rosário do Sul",
+"va": 29507841,
+"peso": 2.1,
+"servicos": 3.63,
+"per_capita": 777,
+"va_ant": 27198627
+},
+{
+"municipio": "Quaraí",
+"va": 20124222,
+"peso": 2.99,
+"servicos": 4.22,
+"per_capita": 840,
+"va_ant": 17712284
+},
+{
+"municipio": "São Gabriel",
+"va": 53530158,
+"peso": 2.15,
+"servicos": 3.77,
+"per_capita": 888,
+"va_ant": 52377182
+},
+{
+"municipio": "Alegrete",
+"va": 68132339,
+"peso": 2.35,
+"servicos": 3.92,
+"per_capita": 911,
+"va_ant": 67755571
+},
+{
+"municipio": "Manoel Viana",
+"va": 4044739,
+"peso": 1.39,
+"servicos": 3.14,
+"per_capita": 583,
+"va_ant": 4162960
+},
+{
+"municipio": "Barra do Quaraí",
+"va": 5157768,
+"peso": 1.62,
+"servicos": 4.79,
+"per_capita": 1201,
+"va_ant": 3762354
+},
+{
+"municipio": "Uruguaiana",
+"va": 110075481,
+"peso": 3.03,
+"servicos": 4.34,
+"per_capita": 905,
+"va_ant": 103696797
+},
+{
+"municipio": "Itaqui",
+"va": 23161235,
+"peso": 1.22,
+"servicos": 2.69,
+"per_capita": 625,
+"va_ant": 22747229
+},
+{
+"municipio": "São Borja",
+"va": 56664955,
+"peso": 2.43,
+"servicos": 3.88,
+"per_capita": 921,
+"va_ant": 55908609
+},
+{
+"municipio": "Jaguarão",
+"va": 29904979,
+"peso": 3.09,
+"servicos": 4.84,
+"per_capita": 1087,
+"va_ant": 24546603
+},
+{
+"municipio": "Santa Margarida do Sul",
+"va": 1537439,
+"peso": 0.57,
+"servicos": 2.09,
+"per_capita": 585,
+"va_ant": 1489106
+},
+{
+"municipio": "Pedras Altas",
+"va": 757502,
+"peso": 0.45,
+"servicos": 1.49,
+"per_capita": 365,
+"va_ant": 898739
+},
+{
+"municipio": "Piratini",
+"va": 11644822,
+"peso": 1.63,
+"servicos": 3.59,
+"per_capita": 648,
+"va_ant": 10219539
+}
+]
+}
