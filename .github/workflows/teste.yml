@@ -1,37 +1,30 @@
-name: Coleta de teste, sem publicar
+name: Emprego, sem publicar
 on:
   push: {branches: [municipios-22]}
 permissions: {contents: write}
-concurrency: {group: teste, cancel-in-progress: false}
+concurrency: {group: teste, cancel-in-progress: true}
 jobs:
-  coleta:
+  emprego:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 120
+    strategy: {fail-fast: false, max-parallel: 1, matrix: {tentativa: [1, 2, 3, 4, 5, 6]}}
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt && sudo apt-get update -q && sudo apt-get install -yq p7zip-full unzip
-      - uses: actions/cache@v6   # registros mensais do Caged ja filtrados; se o cache sumir, sao baixados de novo
-        with: {path: raw/caged, key: "caged22-${{ github.run_id }}", restore-keys: "caged22-"}
-      # cada fonte falha sozinha: se uma cair, o site mantem o ultimo dado dela
-      - {name: IBGE, id: ibge, continue-on-error: true, run: python coleta/ibge.py}
-      - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py}
-      - {name: Mapa do Turismo, id: mapatur, continue-on-error: true, run: python coleta/mapatur.py}
-      - {name: Fungetur, id: fungetur, continue-on-error: true, run: python coleta/fungetur.py}
-      - {name: Fronteira, id: fronteira, continue-on-error: true, run: python coleta/fronteira.py}
-      - {name: RAIS, id: rais, continue-on-error: true, run: python coleta/rais.py}
-      - {name: Novo Caged, id: caged, continue-on-error: true, run: python coleta/caged.py}
-      - {name: Receita Federal, id: cnpj, continue-on-error: true, run: python coleta/cnpj.py}
-      - name: Guardar dados novos
+        with: {ref: municipios-22}
+      - id: s
+        name: Testar o FTP
         run: |
+          if [ -f site/data/.ok22 ]; then echo "feito"; exit 0; fi
+          if timeout 45 curl -sS -m 40 ftp://ftp.mtps.gov.br/pdet/microdados/ >/dev/null; then echo "ok=1" >> $GITHUB_OUTPUT; else echo "sem resposta"; fi
+      - if: steps.s.outputs.ok == '1'
+        uses: actions/setup-python@v7
+        with: {python-version: "3.12"}
+      - if: steps.s.outputs.ok == '1'
+        name: RAIS e Caged
+        run: |
+          pip install -q -r requirements.txt && sudo apt-get update -q && sudo apt-get install -yq p7zip-full
+          python coleta/rais.py && python coleta/caged.py
+          touch site/data/.ok22
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data
-          git diff --cached --quiet || { git commit -m "Atualiza dados"; git pull --rebase origin municipios-22; git push; }
-      - name: Avisar se alguma fonte falhou
-        if: >-
-          ${{ contains(toJSON(steps), '"outcome": "failure"') }}
-        run: |
-          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Mapa ${{ steps.mapatur.outcome }}, Fungetur ${{ steps.fungetur.outcome }}, Fronteira ${{ steps.fronteira.outcome }}, RAIS ${{ steps.rais.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}"
-          exit 1
+          git add -A site/data && git commit -m "RAIS e Caged com 22 municípios" && git pull --rebase origin municipios-22 && git push

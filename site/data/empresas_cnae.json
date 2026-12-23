@@ -4,8 +4,8 @@
 "atividade": "Transporte rodoviário coletivo de passageiros, com itinerário fixo, intermunicipal, exceto em região metropolitana",
 "segmento": "Transporte de passageiros",
 "bage": 3,
-"cidades": 10,
-"regiao": 16
+"cidades": 11,
+"regiao": 17
 },
 {
 "cnae": "4922102",
@@ -28,32 +28,32 @@
 "atividade": "Serviço de táxi",
 "segmento": "Transporte de passageiros",
 "bage": 83,
-"cidades": 16,
-"regiao": 522
+"cidades": 18,
+"regiao": 531
 },
 {
 "cnae": "4923002",
 "atividade": "Serviço de transporte de passageiros - locação de automóveis com motorista",
 "segmento": "Transporte de passageiros",
 "bage": 135,
-"cidades": 17,
-"regiao": 1173
+"cidades": 19,
+"regiao": 1180
 },
 {
 "cnae": "4929901",
 "atividade": "Transporte rodoviário coletivo de passageiros, sob regime de fretamento, municipal",
 "segmento": "Transporte de passageiros",
 "bage": 16,
-"cidades": 10,
-"regiao": 86
+"cidades": 13,
+"regiao": 91
 },
 {
 "cnae": "4929902",
 "atividade": "Transporte rodoviário coletivo de passageiros, sob regime de fretamento, intermunicipal, interestadual e internacional",
 "segmento": "Transporte de passageiros",
 "bage": 21,
-"cidades": 16,
-"regiao": 123
+"cidades": 18,
+"regiao": 126
 },
 {
 "cnae": "4929903",
@@ -124,8 +124,8 @@
 "atividade": "Hotéis",
 "segmento": "Hospedagem",
 "bage": 20,
-"cidades": 18,
-"regiao": 198
+"cidades": 19,
+"regiao": 201
 },
 {
 "cnae": "5510802",
@@ -148,64 +148,64 @@
 "atividade": "Campings",
 "segmento": "Hospedagem",
 "bage": 6,
-"cidades": 7,
-"regiao": 22
+"cidades": 8,
+"regiao": 23
 },
 {
 "cnae": "5590603",
 "atividade": "Pensões (alojamento)",
 "segmento": "Hospedagem",
 "bage": 3,
-"cidades": 12,
-"regiao": 26
+"cidades": 13,
+"regiao": 29
 },
 {
 "cnae": "5590699",
 "atividade": "Outros alojamentos não especificados anteriormente",
 "segmento": "Hospedagem",
 "bage": 8,
-"cidades": 17,
-"regiao": 114
+"cidades": 19,
+"regiao": 119
 },
 {
 "cnae": "5611201",
 "atividade": "Restaurantes e similares",
 "segmento": "Restaurantes",
 "bage": 144,
-"cidades": 19,
-"regiao": 803
+"cidades": 22,
+"regiao": 827
 },
 {
 "cnae": "5611203",
 "atividade": "Lanchonetes, casas de chá, de sucos e similares",
 "segmento": "Lanchonetes e ambulantes",
 "bage": 337,
-"cidades": 19,
-"regiao": 1816
+"cidades": 22,
+"regiao": 1852
 },
 {
 "cnae": "5611204",
 "atividade": "Bares e outros estabelecimentos especializados em servir bebidas, sem entretenimento",
 "segmento": "Bares e bebidas",
 "bage": 57,
-"cidades": 19,
-"regiao": 321
+"cidades": 22,
+"regiao": 335
 },
 {
 "cnae": "5611205",
 "atividade": "Bares e outros estabelecimentos especializados em servir bebidas, com entretenimento",
 "segmento": "Bares e bebidas",
 "bage": 43,
-"cidades": 18,
-"regiao": 255
+"cidades": 21,
+"regiao": 262
 },
 {
 "cnae": "5612100",
 "atividade": "Serviços ambulantes de alimentação",
 "segmento": "Lanchonetes e ambulantes",
 "bage": 159,
-"cidades": 19,
-"regiao": 1238
+"cidades": 22,
+"regiao": 1247
 },
 {
 "cnae": "7711000",
@@ -220,16 +220,16 @@
 "atividade": "Aluguel de equipamentos recreativos e esportivos",
 "segmento": "Esporte e lazer",
 "bage": 15,
-"cidades": 14,
-"regiao": 106
+"cidades": 15,
+"regiao": 107
 },
 {
 "cnae": "7911200",
 "atividade": "Agências de viagens",
 "segmento": "Agências e operadoras",
 "bage": 35,
-"cidades": 17,
-"regiao": 210
+"cidades": 18,
+"regiao": 212
 },
 {
 "cnae": "7912100",
@@ -252,8 +252,8 @@
 "atividade": "Serviços de organização de feiras, congressos, exposições e festas",
 "segmento": "Eventos e feiras",
 "bage": 97,
-"cidades": 19,
-"regiao": 567
+"cidades": 20,
+"regiao": 577
 },
 {
 "cnae": "9001901",
@@ -268,8 +268,8 @@
 "atividade": "Produção musical",
 "segmento": "Cultura e atrações",
 "bage": 49,
-"cidades": 17,
-"regiao": 246
+"cidades": 18,
+"regiao": 252
 },
 {
 "cnae": "9001903",
@@ -292,24 +292,24 @@
 "atividade": "Produção de espetáculos de rodeios, vaquejadas e similares",
 "segmento": "Cultura e atrações",
 "bage": 1,
-"cidades": 5,
-"regiao": 6
+"cidades": 6,
+"regiao": 7
 },
 {
 "cnae": "9001999",
 "atividade": "Artes cênicas, espetáculos e atividades complementares não especificadas anteriormente",
 "segmento": "Cultura e atrações",
 "bage": 0,
-"cidades": 9,
-"regiao": 30
+"cidades": 10,
+"regiao": 32
 },
 {
 "cnae": "9102301",
 "atividade": "Atividades de museus e de exploração de lugares e prédios históricos e atrações similares",
 "segmento": "Cultura e atrações",
 "bage": 0,
-"cidades": 3,
-"regiao": 4
+"cidades": 4,
+"regiao": 5
 },
 {
 "cnae": "9103100",
@@ -356,8 +356,8 @@
 "atividade": "Outras atividades esportivas não especificadas anteriormente",
 "segmento": "Esporte e lazer",
 "bage": 5,
-"cidades": 14,
-"regiao": 45
+"cidades": 15,
+"regiao": 46
 },
 {
 "cnae": "9321200",
@@ -372,8 +372,8 @@
 "atividade": "Discotecas, danceterias, salões de dança e similares",
 "segmento": "Esporte e lazer",
 "bage": 8,
-"cidades": 8,
-"regiao": 29
+"cidades": 9,
+"regiao": 30
 },
 {
 "cnae": "9329802",
@@ -404,7 +404,7 @@
 "atividade": "Outras atividades de recreação e lazer não especificadas anteriormente",
 "segmento": "Esporte e lazer",
 "bage": 13,
-"cidades": 15,
-"regiao": 88
+"cidades": 17,
+"regiao": 90
 }
 ]

@@ -397,5 +397,68 @@
 "ab": 62,
 "bx_ant": 32,
 "bx": 56
+},
+{
+"municipio": "Santa Margarida do Sul",
+"ativas": 24,
+"mei": 16,
+"segmentos": {
+"Agências e operadoras": 0,
+"Bares e bebidas": 3,
+"Cultura e atrações": 1,
+"Esporte e lazer": 2,
+"Eventos e feiras": 0,
+"Hospedagem": 4,
+"Lanchonetes e ambulantes": 8,
+"Locação de veículos": 0,
+"Restaurantes": 4,
+"Transporte de passageiros": 2
+},
+"ab_ant": 3,
+"ab": 3,
+"bx_ant": 3,
+"bx": 1
+},
+{
+"municipio": "Pedras Altas",
+"ativas": 30,
+"mei": 23,
+"segmentos": {
+"Agências e operadoras": 0,
+"Bares e bebidas": 3,
+"Cultura e atrações": 1,
+"Esporte e lazer": 0,
+"Eventos e feiras": 0,
+"Hospedagem": 3,
+"Lanchonetes e ambulantes": 11,
+"Locação de veículos": 0,
+"Restaurantes": 3,
+"Transporte de passageiros": 9
+},
+"ab_ant": 6,
+"ab": 5,
+"bx_ant": 5,
+"bx": 5
+},
+{
+"municipio": "Piratini",
+"ativas": 100,
+"mei": 69,
+"segmentos": {
+"Agências e operadoras": 2,
+"Bares e bebidas": 15,
+"Cultura e atrações": 8,
+"Esporte e lazer": 3,
+"Eventos e feiras": 10,
+"Hospedagem": 5,
+"Lanchonetes e ambulantes": 26,
+"Locação de veículos": 0,
+"Restaurantes": 17,
+"Transporte de passageiros": 14
+},
+"ab_ant": 16,
+"ab": 17,
+"bx_ant": 16,
+"bx": 9
 }
 ]
