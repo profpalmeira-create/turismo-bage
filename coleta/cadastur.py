@@ -1,5 +1,5 @@
 """Cadastur (Ministerio do Turismo, dados.turismo.gov.br): cadastros do municipio por categoria e trimestre."""
-import collections,csv,io,json,re,subprocess,unicodedata
+import collections,csv,io,json,re,subprocess,time,unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from comum import grava,meta
 from regiao import M
@@ -48,11 +48,19 @@ for ds,cat in CAT.items():
         if m and int(m.group(1))>=ANO0 and "rimestre" in r["name"].lower() and r["format"].upper() in("XLS","XLSX","CSV"): tar.append((ds,cat,r["name"],r["url"]))
 print(len(tar),"arquivos")
 def s(a):
-    try: return um(a)
-    except Exception as e: return dict(periodo=a[2],categoria=a[1],erro=repr(e)[:100])
+    for t in range(5):   # o servidor do MTur as vezes devolve arquivo vazio ou cortado
+        try:
+            d=um(a)
+            if "erro" not in d: return d
+            erro=d["erro"]
+        except Exception as e: erro=repr(e)[:100]
+        time.sleep(4*(t+1))
+    return dict(periodo=a[2],categoria=a[1],erro=erro)
 with ThreadPoolExecutor(6) as ex: R=list(ex.map(s,tar))
 C=[r for r in R if "n" in r]
 print("erros:",[r for r in R if "erro" in r])
+falhas=[r for r in R if "erro" in r]
+if falhas: raise SystemExit(f"{len(falhas)} arquivo(s) nao lidos: nada foi publicado, o site mantem o trimestre anterior")
 ult=max(r["periodo"] for r in C); u=[r for r in C if r["periodo"]==ult]
 if len(u)<8 or sum(r["n"] for r in u)<40: raise SystemExit(f"{ult} incompleto: nada foi publicado")
 ant=f"{int(ult[:4])-1}{ult[4:]}"
