@@ -91,7 +91,7 @@
 },
 {
 "cnae": "5611201",
-"estoque": 338,
+"estoque": 318,
 "admissoes": 113,
 "desligamentos": 112,
 "saldo": 1,
@@ -101,7 +101,7 @@
 },
 {
 "cnae": "5611203",
-"estoque": 170,
+"estoque": 156,
 "admissoes": 56,
 "desligamentos": 73,
 "saldo": -17,
@@ -111,7 +111,7 @@
 },
 {
 "cnae": "5611204",
-"estoque": 8,
+"estoque": 7,
 "admissoes": 1,
 "desligamentos": 3,
 "saldo": -2,
@@ -141,7 +141,7 @@
 },
 {
 "cnae": "7711000",
-"estoque": 5,
+"estoque": 3,
 "admissoes": 1,
 "desligamentos": 0,
 "saldo": 1,
@@ -181,7 +181,7 @@
 },
 {
 "cnae": "8230001",
-"estoque": 11,
+"estoque": 6,
 "admissoes": 5,
 "desligamentos": 3,
 "saldo": 2,
@@ -191,7 +191,7 @@
 },
 {
 "cnae": "9329801",
-"estoque": 4,
+"estoque": 2,
 "admissoes": 0,
 "desligamentos": 0,
 "saldo": 0,

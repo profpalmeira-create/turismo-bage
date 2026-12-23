@@ -1,23 +1,23 @@
 [
 {
 "dim": "Sexo",
-"classe": "Mulheres",
-"pct": 59
+"classe": "Homens",
+"pct": 42
 },
 {
 "dim": "Sexo",
-"classe": "Homens",
-"pct": 41
+"classe": "Mulheres",
+"pct": 58
+},
+{
+"dim": "Idade",
+"classe": "50 anos ou mais",
+"pct": 20
 },
 {
 "dim": "Idade",
 "classe": "30 a 39",
 "pct": 30
-},
-{
-"dim": "Idade",
-"classe": "50 anos ou mais",
-"pct": 21
 },
 {
 "dim": "Idade",
@@ -36,11 +36,6 @@
 },
 {
 "dim": "Escolaridade",
-"classe": "Médio completo",
-"pct": 69
-},
-{
-"dim": "Escolaridade",
 "classe": "Fundamental ou menos",
 "pct": 14
 },
@@ -48,6 +43,11 @@
 "dim": "Escolaridade",
 "classe": "Superior completo ou mais",
 "pct": 8
+},
+{
+"dim": "Escolaridade",
+"classe": "Médio completo",
+"pct": 70
 },
 {
 "dim": "Escolaridade",

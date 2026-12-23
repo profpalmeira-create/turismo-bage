@@ -1,7 +1,7 @@
 [
 {
 "municipio": "Bagé",
-"dez": 895,
+"dez": 851,
 "admissoes": 328,
 "desligamentos": 339,
 "saldo": -11,
@@ -11,7 +11,7 @@
 },
 {
 "municipio": "Aceguá",
-"dez": 29,
+"dez": 26,
 "admissoes": 6,
 "desligamentos": 5,
 "saldo": 1,
@@ -31,7 +31,7 @@
 },
 {
 "municipio": "Candiota",
-"dez": 125,
+"dez": 119,
 "admissoes": 59,
 "desligamentos": 52,
 "saldo": 7,
@@ -41,7 +41,7 @@
 },
 {
 "municipio": "Dom Pedrito",
-"dez": 233,
+"dez": 229,
 "admissoes": 107,
 "desligamentos": 101,
 "saldo": 6,
@@ -51,7 +51,7 @@
 },
 {
 "municipio": "Lavras do Sul",
-"dez": 36,
+"dez": 35,
 "admissoes": 2,
 "desligamentos": 10,
 "saldo": -8,
@@ -71,7 +71,7 @@
 },
 {
 "municipio": "Pinheiro Machado",
-"dez": 28,
+"dez": 27,
 "admissoes": 25,
 "desligamentos": 15,
 "saldo": 10,
@@ -81,7 +81,7 @@
 },
 {
 "municipio": "Sant'Ana do Livramento",
-"dez": 1052,
+"dez": 1032,
 "admissoes": 496,
 "desligamentos": 531,
 "saldo": -35,
@@ -91,7 +91,7 @@
 },
 {
 "municipio": "Rosário do Sul",
-"dez": 245,
+"dez": 232,
 "admissoes": 74,
 "desligamentos": 76,
 "saldo": -2,
@@ -101,7 +101,7 @@
 },
 {
 "municipio": "Quaraí",
-"dez": 159,
+"dez": 156,
 "admissoes": 80,
 "desligamentos": 82,
 "saldo": -2,
@@ -111,7 +111,7 @@
 },
 {
 "municipio": "São Gabriel",
-"dez": 403,
+"dez": 375,
 "admissoes": 139,
 "desligamentos": 134,
 "saldo": 5,
@@ -121,7 +121,7 @@
 },
 {
 "municipio": "Alegrete",
-"dez": 531,
+"dez": 521,
 "admissoes": 247,
 "desligamentos": 259,
 "saldo": -12,
@@ -131,7 +131,7 @@
 },
 {
 "municipio": "Manoel Viana",
-"dez": 17,
+"dez": 16,
 "admissoes": 10,
 "desligamentos": 5,
 "saldo": 5,
@@ -151,7 +151,7 @@
 },
 {
 "municipio": "Uruguaiana",
-"dez": 935,
+"dez": 866,
 "admissoes": 352,
 "desligamentos": 389,
 "saldo": -37,
@@ -161,7 +161,7 @@
 },
 {
 "municipio": "Itaqui",
-"dez": 201,
+"dez": 200,
 "admissoes": 83,
 "desligamentos": 91,
 "saldo": -8,
@@ -171,7 +171,7 @@
 },
 {
 "municipio": "São Borja",
-"dez": 463,
+"dez": 457,
 "admissoes": 260,
 "desligamentos": 274,
 "saldo": -14,
@@ -181,7 +181,7 @@
 },
 {
 "municipio": "Jaguarão",
-"dez": 261,
+"dez": 255,
 "admissoes": 121,
 "desligamentos": 90,
 "saldo": 31,
