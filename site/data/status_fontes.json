@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "verificado_em": "2026-12-25T22:56:12.770956+00:00",
-  "execucao": "51860366872",
+  "verificado_em": "2026-12-25T23:00:52.336618+00:00",
+  "execucao": "51860872231",
   "nota": "Sucesso da rotina não confirma publicação nova na origem. Os limites são janelas operacionais para revisão, não calendários oficiais. Falhas podem coexistir com alterações parciais.",
   "fontes": [
     {
       "id": "ibge",
       "nome": "IBGE",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "pop",
@@ -21,7 +21,7 @@
             "0.populacao",
             "0.ano_pop"
           ],
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         },
         {
@@ -35,7 +35,7 @@
             "0.pib_milhoes",
             "0.ano_pib"
           ],
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         },
         {
@@ -54,7 +54,7 @@
       "id": "cadastur",
       "nome": "Ministério do Turismo • Cadastur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "cadastur",
@@ -82,7 +82,7 @@
       "id": "mapatur",
       "nome": "Ministério do Turismo • Mapa",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "mapatur",
@@ -101,7 +101,7 @@
       "id": "fungetur",
       "nome": "Ministério do Turismo • Fungetur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "fungetur",
@@ -119,7 +119,7 @@
       "id": "fronteira",
       "nome": "MTur / Banco Central / ANAC",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "chegadas",
@@ -175,7 +175,7 @@
       "id": "valor",
       "nome": "DEE-RS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "valor",
@@ -193,7 +193,7 @@
       "id": "iatur",
       "nome": "IBGE • PMS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "iatur",
@@ -211,7 +211,7 @@
       "id": "rais",
       "nome": "MTE • RAIS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "rais",
@@ -229,7 +229,7 @@
       "id": "caged",
       "nome": "MTE • Novo Caged",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "caged",
@@ -247,7 +247,7 @@
       "id": "cnpj",
       "nome": "Receita Federal",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
+      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
       "indicadores": [
         {
           "id": "cnpj",
