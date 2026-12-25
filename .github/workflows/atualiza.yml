@@ -29,6 +29,13 @@ jobs:
       - {name: RAIS, id: rais, continue-on-error: true, run: python coleta/rais.py}
       - {name: Novo Caged, id: caged, continue-on-error: true, run: python coleta/caged.py}
       - {name: Receita Federal, id: cnpj, continue-on-error: true, run: python coleta/cnpj.py}
+      - name: Registrar monitoramento das fontes
+        if: "!cancelled()"
+        continue-on-error: true
+        env:
+          RESULTADOS: >-
+            {"ibge":"${{ steps.ibge.outcome }}","cadastur":"${{ steps.cadastur.outcome }}","mapatur":"${{ steps.mapatur.outcome }}","fungetur":"${{ steps.fungetur.outcome }}","fronteira":"${{ steps.fronteira.outcome }}","antt":"${{ steps.antt.outcome }}","valor":"${{ steps.valor.outcome }}","iatur":"${{ steps.iatur.outcome }}","rais":"${{ steps.rais.outcome }}","caged":"${{ steps.caged.outcome }}","cnpj":"${{ steps.cnpj.outcome }}"}
+        run: python coleta/monitor_fontes.py
       - name: Guardar dados novos
         run: |
           git config user.name "github-actions[bot]"

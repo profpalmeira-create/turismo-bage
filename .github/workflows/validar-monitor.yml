@@ -1,0 +1,45 @@
+name: Validar monitoramento sem publicar
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'coleta/monitor_fontes.*'
+      - 'tests/test_monitor_fontes.py'
+      - '.github/workflows/validar-monitor.yml'
+      - '.github/workflows/atualiza.yml'
+permissions:
+  contents: read
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+      - name: Simular status e validar referencias dos dados reais do repositorio
+        env:
+          RESULTADOS: '{"ibge":"success","cadastur":"success","mapatur":"success","fungetur":"success","fronteira":"success","antt":"failure","valor":"success","iatur":"success","rais":"success","caged":"success","cnpj":"success"}'
+        run: |
+          mkdir -p "$RUNNER_TEMP/monitor/coleta" "$RUNNER_TEMP/monitor/site/data"
+          cp coleta/monitor_fontes.{py,json} "$RUNNER_TEMP/monitor/coleta/"
+          cp site/data/*.json "$RUNNER_TEMP/monitor/site/data/"
+          python "$RUNNER_TEMP/monitor/coleta/monitor_fontes.py"
+          python - "$RUNNER_TEMP/monitor/site/data/status_fontes.json" <<'PY'
+          import json,sys
+          with open(sys.argv[1],encoding="utf-8") as f:
+              d=json.load(f)
+          assert len(d["fontes"])==11
+          indicadores=[i for fonte in d["fontes"] for i in fonte["indicadores"]]
+          assert len(indicadores)==16
+          assert all(i["referencia"] and i["hash"] for i in indicadores)
+          assert all(i["sinal_referencia"] not in ("sem_dados","referencia_nao_interpretada") for i in indicadores)
+          print("16 indicadores com referência e conteúdo válidos; resultados de coleta simulados.")
+          PY
+      - name: Verificar que os dados do repositorio ficaram intactos
+        if: always()
+        run: git diff --exit-code -- site/data
