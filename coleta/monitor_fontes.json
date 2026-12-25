@@ -1,0 +1,209 @@
+[
+  {
+    "id": "ibge",
+    "nome": "IBGE",
+    "indicadores": [
+      {
+        "id": "pop",
+        "nome": "População",
+        "arquivo": "municipio",
+        "campo": "0.ano_pop",
+        "tipo": "value",
+        "limite_meses": 24
+      },
+      {
+        "id": "pib",
+        "nome": "PIB municipal",
+        "arquivo": "municipio",
+        "campo": "0.ano_pib",
+        "tipo": "value",
+        "limite_meses": 36
+      },
+      {
+        "id": "agro",
+        "nome": "Produção agropecuária",
+        "arquivo": "vocacao_serie",
+        "campo": "",
+        "tipo": "max_list",
+        "limite_meses": 30,
+        "chave": "ano"
+      }
+    ]
+  },
+  {
+    "id": "cadastur",
+    "nome": "Ministério do Turismo • Cadastur",
+    "indicadores": [
+      {
+        "id": "cadastur",
+        "nome": "Cadastur",
+        "arquivo": "cadastur",
+        "campo": "cadastur_agora",
+        "tipo": "value",
+        "limite_meses": 9,
+        "referencia_arquivo": "meta"
+      },
+      {
+        "id": "leitos",
+        "nome": "Leitos de hospedagem",
+        "arquivo": "leitos",
+        "campo": "",
+        "tipo": "max_list",
+        "limite_meses": 9,
+        "chave": "periodo"
+      }
+    ]
+  },
+  {
+    "id": "mapatur",
+    "nome": "Ministério do Turismo • Mapa",
+    "indicadores": [
+      {
+        "id": "mapatur",
+        "nome": "Mapa do Turismo (data da consulta)",
+        "arquivo": "mapatur",
+        "campo": "mapatur_data",
+        "tipo": "value",
+        "limite_meses": null,
+        "referencia_arquivo": "meta"
+      }
+    ]
+  },
+  {
+    "id": "fungetur",
+    "nome": "Ministério do Turismo • Fungetur",
+    "indicadores": [
+      {
+        "id": "fungetur",
+        "nome": "Financiamentos Fungetur (data do arquivo)",
+        "arquivo": "fungetur",
+        "campo": "fungetur_arquivo",
+        "tipo": "value",
+        "limite_meses": null,
+        "referencia_arquivo": "meta"
+      }
+    ]
+  },
+  {
+    "id": "fronteira",
+    "nome": "MTur / Banco Central / ANAC",
+    "indicadores": [
+      {
+        "id": "chegadas",
+        "nome": "Chegadas internacionais",
+        "arquivo": "chegadas",
+        "campo": "",
+        "tipo": "max_list",
+        "limite_meses": 6,
+        "chave": "mes"
+      },
+      {
+        "id": "dolar",
+        "nome": "Câmbio",
+        "arquivo": "dolar",
+        "campo": "",
+        "tipo": "max_list",
+        "limite_meses": 4,
+        "chave": "mes"
+      },
+      {
+        "id": "anac",
+        "nome": "Movimentação aeroportuária",
+        "arquivo": "aeroportos",
+        "campo": "anac_ate",
+        "tipo": "value",
+        "limite_meses": 6,
+        "referencia_arquivo": "meta"
+      }
+    ]
+  },
+  {
+    "id": "antt",
+    "nome": "ANTT",
+    "indicadores": [
+      {
+        "id": "antt",
+        "nome": "Fretamento",
+        "arquivo": "fretamento",
+        "campo": "serie",
+        "tipo": "max_list",
+        "limite_meses": 4,
+        "chave": "mes"
+      }
+    ]
+  },
+  {
+    "id": "valor",
+    "nome": "DEE-RS",
+    "indicadores": [
+      {
+        "id": "valor",
+        "nome": "Valor adicionado do turismo",
+        "arquivo": "valor",
+        "campo": "anos",
+        "tipo": "max_list",
+        "limite_meses": 36,
+        "chave": "ano"
+      }
+    ]
+  },
+  {
+    "id": "iatur",
+    "nome": "IBGE • PMS",
+    "indicadores": [
+      {
+        "id": "iatur",
+        "nome": "Atividade turística",
+        "arquivo": "iatur",
+        "campo": "serie",
+        "tipo": "max_list",
+        "limite_meses": 4,
+        "chave": "mes"
+      }
+    ]
+  },
+  {
+    "id": "rais",
+    "nome": "MTE • RAIS",
+    "indicadores": [
+      {
+        "id": "rais",
+        "nome": "Estoque de empregos",
+        "arquivo": "rais",
+        "campo": "ano",
+        "tipo": "value",
+        "limite_meses": 30
+      }
+    ]
+  },
+  {
+    "id": "caged",
+    "nome": "MTE • Novo Caged",
+    "indicadores": [
+      {
+        "id": "caged",
+        "nome": "Fluxo de empregos",
+        "arquivo": "emprego_mes",
+        "campo": "",
+        "tipo": "max_list",
+        "limite_meses": 4,
+        "chave": "mes"
+      }
+    ]
+  },
+  {
+    "id": "cnpj",
+    "nome": "Receita Federal",
+    "indicadores": [
+      {
+        "id": "cnpj",
+        "nome": "Empresas turísticas",
+        "arquivo": "empresas_resumo",
+        "campo": "cnpj_base",
+        "tipo": "value",
+        "limite_meses": 4,
+        "referencia_arquivo": "meta"
+      }
+    ]
+  }
+]
