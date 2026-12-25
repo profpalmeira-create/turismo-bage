@@ -2,7 +2,7 @@
 Cada licenca traz os trechos com hora de chegada e de saida. Parada: menos de 1 h (passagem), de 1 a 8 h (visita) e 8 h ou mais (pernoite,
 a mesma faixa usada pelo Observatorio de Turismo do RS). Viagens que saem do proprio territorio nao contam como chegada a ele.
 So totais por municipio e mes sao gravados: empresa, contratante e placa nunca saem do arquivo original."""
-import collections,csv,datetime,json,os,re,subprocess,sys
+import collections,csv,datetime,json,os,re,subprocess,sys,time
 from comum import MESES,RAW,grava,le,meta,sem
 from regiao import APATUR,IBGE
 INICIO=2025; VERSAO=1; API="https://dados.antt.gov.br/api/3/action/package_show?id=sisaut-nacional-internacional"
@@ -40,11 +40,28 @@ def processa(f):
             if k!="x" and (nome in grupos or nome=="Bagé"): O[nome][uf or "Exterior"]+=p
     ult=max(int(d) for d in dias); med=sum(dias.values())/ult; fim=[dias[f"{d:02d}"] for d in range(26,31)]
     return dict(licencas=len(g),parcial=sum(fim)/5<.45*med,c={k:dict(x) for k,x in C.items()},o={k:dict(x) for k,x in O.items()},descartadas=fora)
+def lista_recursos():
+    """Repete falhas de transporte, HTTP e respostas invalidas sem alterar dados locais."""
+    for tentativa in range(4):
+        try:
+            resposta=subprocess.run(
+                ["curl","-sS","--fail","--connect-timeout","15","-m","90",API],
+                capture_output=True,check=True)
+            pacote=json.loads(resposta.stdout)
+            recursos=pacote["result"]["resources"]
+            if pacote.get("success") is not True or not isinstance(recursos,list) or not recursos:
+                raise ValueError("resposta CKAN sem recursos validos")
+            if not any(isinstance(r,dict) and isinstance(r.get("url"),str)
+                       and r["url"].endswith(".csv") for r in recursos):
+                raise ValueError("catalogo CKAN sem CSV")
+            return recursos
+        except (subprocess.CalledProcessError,ValueError,KeyError,TypeError,AttributeError) as erro:
+            print(f"ANTT: tentativa {tentativa+1}/4 falhou: {erro}",file=sys.stderr,flush=True)
+            if tentativa<3: time.sleep(5*2**tentativa)
+    raise SystemExit("portal da ANTT sem resposta valida; o site mantem os ultimos dados")
 def main():
     if len(sys.argv)<2:
-        b=subprocess.run(["curl","-sS","--retry","3","-m","90",API],capture_output=True).stdout
-        if b[:1]!=b"{": raise SystemExit("portal da ANTT sem resposta; o site mantem os ultimos dados")
-        j=json.loads(b)["result"]["resources"]
+        j=lista_recursos()
     else: j=json.load(open(os.path.join(sys.argv[1],"lista.json")))      # pasta com arquivos ja baixados
     hoje=datetime.date.today(); g=le("fretamento_mes") or {}
     if g.get("versao")!=VERSAO: g=dict(versao=VERSAO,meses={})
