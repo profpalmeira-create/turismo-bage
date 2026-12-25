@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "verificado_em": "2026-12-25T22:33:46.575075+00:00",
-  "execucao": "51857838245",
+  "verificado_em": "2026-12-25T22:56:12.770956+00:00",
+  "execucao": "51860366872",
   "nota": "Sucesso da rotina não confirma publicação nova na origem. Os limites são janelas operacionais para revisão, não calendários oficiais. Falhas podem coexistir com alterações parciais.",
   "fontes": [
     {
       "id": "ibge",
       "nome": "IBGE",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "pop",
@@ -16,7 +16,11 @@
           "arquivo": "municipio.json",
           "limite_meses": 24,
           "referencia": "2026",
-          "hash": "f20ea49b0e1f3cba5c34f2cb469ae10c3da6c81732a512ec204db21f39110204",
+          "hash": "605c915087912ff75b15de0ff9e745b351091f37877a85f8fe38683f47393a93",
+          "campos_comparados": [
+            "0.populacao",
+            "0.ano_pop"
+          ],
           "alteracao": "primeira_verificacao",
           "sinal_referencia": "dentro_da_janela"
         },
@@ -26,7 +30,11 @@
           "arquivo": "municipio.json",
           "limite_meses": 36,
           "referencia": "2023",
-          "hash": "f20ea49b0e1f3cba5c34f2cb469ae10c3da6c81732a512ec204db21f39110204",
+          "hash": "cc648d42415ae719451c03aac6c7379134889e51c453026331bc8c38184f3bab",
+          "campos_comparados": [
+            "0.pib_milhoes",
+            "0.ano_pib"
+          ],
           "alteracao": "primeira_verificacao",
           "sinal_referencia": "dentro_da_janela"
         },
@@ -37,7 +45,7 @@
           "limite_meses": 30,
           "referencia": "2025",
           "hash": "fb0e0ae7f11db07de73e39c7a255fab211dbd2d59b20b1bce1441259bbca227a",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -46,7 +54,7 @@
       "id": "cadastur",
       "nome": "Ministério do Turismo • Cadastur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "cadastur",
@@ -55,7 +63,7 @@
           "limite_meses": 9,
           "referencia": "3º tri/2026",
           "hash": "f1b9630cda8b7fa8b655389814dedf1a98a481037bf74413693c5f857abdaaee",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         },
         {
@@ -65,7 +73,7 @@
           "limite_meses": 9,
           "referencia": "2026-T3",
           "hash": "f63a7831d13d51468fc3d0e2bf025ab7b6ca8958445ae1c9b3b107acd12aa6d6",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -74,17 +82,18 @@
       "id": "mapatur",
       "nome": "Ministério do Turismo • Mapa",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "mapatur",
-          "nome": "Mapa do Turismo (data da consulta)",
+          "nome": "Mapa do Turismo",
           "arquivo": "mapatur.json",
           "limite_meses": null,
-          "referencia": "25/12/2026",
+          "referencia": null,
           "hash": "0da0c1ab28025dde7a70a21b1f3970bd924152c2ff6ebcaeaade30e519349bc9",
-          "alteracao": "primeira_verificacao",
-          "sinal_referencia": "sem_limite_definido"
+          "alteracao": "sem_alteracao",
+          "consultado_em": "25/12/2026",
+          "sinal_referencia": "fonte_sem_data_de_referencia"
         }
       ]
     },
@@ -92,17 +101,17 @@
       "id": "fungetur",
       "nome": "Ministério do Turismo • Fungetur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "fungetur",
           "nome": "Financiamentos Fungetur (data do arquivo)",
           "arquivo": "fungetur.json",
-          "limite_meses": null,
+          "limite_meses": 6,
           "referencia": "06/03/2026",
           "hash": "0cc076f602ed7a3c5c3391bebc3f48ad500d24d399903e05f4ea7cf0e8c35dc5",
-          "alteracao": "primeira_verificacao",
-          "sinal_referencia": "sem_limite_definido"
+          "alteracao": "sem_alteracao",
+          "sinal_referencia": "revisar_defasagem"
         }
       ]
     },
@@ -110,7 +119,7 @@
       "id": "fronteira",
       "nome": "MTur / Banco Central / ANAC",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "chegadas",
@@ -119,7 +128,7 @@
           "limite_meses": 6,
           "referencia": "2026-11",
           "hash": "930ae9bbcabc001239ca1c61190ab27b2553008051d761a8a2d44e5db45a1291",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         },
         {
@@ -129,7 +138,7 @@
           "limite_meses": 4,
           "referencia": "2026-11",
           "hash": "5e0908a75c2108defabab757a3b991c13654331d1a4e51331e21c95e1ff437b6",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         },
         {
@@ -139,7 +148,7 @@
           "limite_meses": 6,
           "referencia": "nov/2026",
           "hash": "6b60d6cdbd15b163df12b5ccfc6db61abbb7eefc2aa6f1fe5d7d816d30ec61a7",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -157,7 +166,7 @@
           "limite_meses": 4,
           "referencia": "2026-11",
           "hash": "371097c362f039c0f79eb8947048b35dc2d36d1f14b8e8ffee345fff330be3f4",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -166,7 +175,7 @@
       "id": "valor",
       "nome": "DEE-RS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "valor",
@@ -175,7 +184,7 @@
           "limite_meses": 36,
           "referencia": "2023",
           "hash": "a03ef9dfcd4cbe9b1267a969151ba66d146c21250cadf19e22424e5be9d3bdc3",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -184,7 +193,7 @@
       "id": "iatur",
       "nome": "IBGE • PMS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "iatur",
@@ -193,7 +202,7 @@
           "limite_meses": 4,
           "referencia": "2026-10",
           "hash": "8474f7b7b230909fa511defed9433d3daafa32093b2a1d0dead4183f12085374",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -202,7 +211,7 @@
       "id": "rais",
       "nome": "MTE • RAIS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "rais",
@@ -211,7 +220,7 @@
           "limite_meses": 30,
           "referencia": "2025",
           "hash": "9b2facb11b873c4588ad5308ddbfa2918e7f286a97a23fb02f7a49b9a3ff8024",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -220,7 +229,7 @@
       "id": "caged",
       "nome": "MTE • Novo Caged",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "caged",
@@ -229,7 +238,7 @@
           "limite_meses": 4,
           "referencia": "2026-10",
           "hash": "a95d98848317502814929cfc6d782bb2100712f0e4330133dd370ee00d9e224f",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -238,7 +247,7 @@
       "id": "cnpj",
       "nome": "Receita Federal",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T22:33:46.575075+00:00",
+      "ultima_execucao_ok": "2026-12-25T22:56:12.770956+00:00",
       "indicadores": [
         {
           "id": "cnpj",
@@ -247,7 +256,7 @@
           "limite_meses": 4,
           "referencia": "2026-12",
           "hash": "f59851bdf9435cb302c98e7df4d2334d1ccc165ea4f4e6e968e93e00e711d681",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
