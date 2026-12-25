@@ -53,6 +53,31 @@ class MonitorTest(unittest.TestCase):
         self.assertEqual(i["referencia"],"3º tri/2026")
         self.assertEqual(m.fim_periodo("2026-T3"),dt.date(2026,9,30))
         self.assertEqual(m.fim_periodo("3º tri/2026"),dt.date(2026,9,30))
+    def test_consulta_nao_vira_referencia(self):
+        self.cfg[0]["indicadores"][0]["data_de_consulta"]=True
+        self.write({"ate":"25/12/2026"})
+        i=self.rel("success")["fontes"][0]["indicadores"][0]
+        self.assertIsNone(i["referencia"])
+        self.assertEqual(i["consultado_em"],"25/12/2026")
+        self.assertEqual(i["sinal_referencia"],"fonte_sem_data_de_referencia")
+    def test_arquivo_compartilhado(self):
+        base=dict(self.cfg[0]["indicadores"][0],campo="ano_x")
+        self.cfg[0]["indicadores"]=[dict(base,campos_comparados=["x","ano_x"]),
+                                    dict(base,id="y",campo="ano_y",campos_comparados=["y","ano_y"])]
+        self.write({"x":1,"ano_x":"2026","y":1,"ano_y":"2023"})
+        r=self.rel("success")
+        self.write({"x":2,"ano_x":"2026","y":1,"ano_y":"2023"})
+        x,y=self.rel("success",r)["fontes"][0]["indicadores"]
+        self.assertEqual((x["alteracao"],y["alteracao"]),("alterado","sem_alteracao"))
+    def test_mudanca_de_criterio_nao_e_alteracao(self):
+        r=self.rel("success")
+        self.cfg[0]["indicadores"][0]["campos_comparados"]=["ate"]
+        self.assertEqual(self.rel("success",r)["fontes"][0]["indicadores"][0]["alteracao"],"primeira_verificacao")
+    def test_configuracao_real(self):
+        cfg=json.loads((Path(m.__file__).parent/"monitor_fontes.json").read_text(encoding="utf-8"))
+        ind={i["id"]:i for f in cfg for i in f["indicadores"]}
+        self.assertTrue(ind["mapatur"]["data_de_consulta"])
+        self.assertEqual(m.sinal("06/03/2026",ind["fungetur"]["limite_meses"],self.data.date()),"revisar_defasagem")
     def test_resultado_incompleto(self):
         with self.assertRaises(ValueError):
             m.relatorio(self.cfg,{},self.p,{},self.data,"123")

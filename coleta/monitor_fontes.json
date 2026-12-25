@@ -9,7 +9,11 @@
         "arquivo": "municipio",
         "campo": "0.ano_pop",
         "tipo": "value",
-        "limite_meses": 24
+        "limite_meses": 24,
+        "campos_comparados": [
+          "0.populacao",
+          "0.ano_pop"
+        ]
       },
       {
         "id": "pib",
@@ -17,7 +21,11 @@
         "arquivo": "municipio",
         "campo": "0.ano_pib",
         "tipo": "value",
-        "limite_meses": 36
+        "limite_meses": 36,
+        "campos_comparados": [
+          "0.pib_milhoes",
+          "0.ano_pib"
+        ]
       },
       {
         "id": "agro",
@@ -60,12 +68,13 @@
     "indicadores": [
       {
         "id": "mapatur",
-        "nome": "Mapa do Turismo (data da consulta)",
+        "nome": "Mapa do Turismo",
         "arquivo": "mapatur",
         "campo": "mapatur_data",
         "tipo": "value",
         "limite_meses": null,
-        "referencia_arquivo": "meta"
+        "referencia_arquivo": "meta",
+        "data_de_consulta": true
       }
     ]
   },
@@ -79,7 +88,7 @@
         "arquivo": "fungetur",
         "campo": "fungetur_arquivo",
         "tipo": "value",
-        "limite_meses": null,
+        "limite_meses": 6,
         "referencia_arquivo": "meta"
       }
     ]

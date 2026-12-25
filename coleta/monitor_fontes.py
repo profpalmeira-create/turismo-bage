@@ -74,16 +74,24 @@ def indicador(cfg, pasta, anterior, hoje):
     try:
         obj=ler(pasta/r["arquivo"])
         if not isinstance(obj,(dict,list)) or not obj: raise ValueError("arquivo vazio")
-        # Para arquivos de metadados compartilhados, compara somente a chave deste indicador.
-        parte=caminho(obj,cfg["campo"]) if cfg.get("somente_campo") else obj
+        # Quando varios indicadores dividem o arquivo, compara somente os campos deste indicador.
+        campos=cfg.get("campos_comparados")
+        parte=[caminho(obj,c) for c in campos] if campos else obj
+        if campos: r["campos_comparados"]=campos
         conteudo=json.dumps(parte,ensure_ascii=False,sort_keys=True,separators=(",",":"))
         r["hash"]=hashlib.sha256(conteudo.encode()).hexdigest()
-        r["alteracao"]=("primeira_verificacao" if not anterior.get("hash") else
+        r["alteracao"]=("primeira_verificacao" if not anterior.get("hash") or anterior.get("campos_comparados")!=campos else
                          "alterado" if r["hash"]!=anterior["hash"] else "sem_alteracao")
         try:
             refobj=ler(pasta/(cfg["referencia_arquivo"]+".json")) if cfg.get("referencia_arquivo") else obj
-            r["referencia"]=referencia(refobj,cfg)
-            r["sinal_referencia"]=sinal(r["referencia"],cfg["limite_meses"],hoje)
+            valor=referencia(refobj,cfg)
+            if cfg.get("data_de_consulta"):
+                # A fonte nao informa a data dos dados: a data da consulta nunca vira referencia.
+                r["consultado_em"]=valor
+                r["sinal_referencia"]="fonte_sem_data_de_referencia"
+            else:
+                r["referencia"]=valor
+                r["sinal_referencia"]=sinal(valor,cfg["limite_meses"],hoje)
         except (ValueError,KeyError,TypeError,IndexError):
             r["sinal_referencia"]="referencia_nao_interpretada"
     except (OSError,ValueError,KeyError,TypeError,IndexError):

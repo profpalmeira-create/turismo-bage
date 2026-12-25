@@ -36,7 +36,7 @@ jobs:
           assert len(d["fontes"])==11
           indicadores=[i for fonte in d["fontes"] for i in fonte["indicadores"]]
           assert len(indicadores)==16
-          assert all(i["referencia"] and i["hash"] for i in indicadores)
+          assert all((i["referencia"] or i.get("consultado_em")) and i["hash"] for i in indicadores)
           assert all(i["sinal_referencia"] not in ("sem_dados","referencia_nao_interpretada") for i in indicadores)
           print("16 indicadores com referência e conteúdo válidos; resultados de coleta simulados.")
           PY
