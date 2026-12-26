@@ -23,7 +23,7 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: Simular status e validar referencias dos dados reais do repositorio
         env:
-          RESULTADOS: '{"ibge":"success","cadastur":"success","mapatur":"success","fungetur":"success","fronteira":"success","antt":"failure","valor":"success","iatur":"success","rais":"success","caged":"success","cnpj":"success"}'
+          RESULTADOS: '{"ibge":"success","cadastur":"success","mapatur":"success","fungetur":"success","fronteira":"success","antt":"failure","valor":"success","iatur":"success","rais":"success","caged":"success","cnpj":"success","sisdevin":"success"}'
         run: |
           mkdir -p "$RUNNER_TEMP/monitor/coleta" "$RUNNER_TEMP/monitor/site/data"
           cp coleta/monitor_fontes.{py,json} "$RUNNER_TEMP/monitor/coleta/"
