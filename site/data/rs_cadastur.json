@@ -1,0 +1,1745 @@
+{
+"4300109": {
+"hospedagem": 1,
+"leitos": 30,
+"restaurantes": 1,
+"guias": 1
+},
+"4300208": {
+"guias": 1
+},
+"4300406": {
+"hospedagem": 7,
+"leitos": 593,
+"restaurantes": 2,
+"guias": 5
+},
+"4300505": {
+"guias": 3
+},
+"4300570": {
+"restaurantes": 2,
+"guias": 2
+},
+"4300604": {
+"hospedagem": 1,
+"leitos": 118,
+"guias": 14
+},
+"4300646": {
+"hospedagem": 13,
+"leitos": 644,
+"restaurantes": 4,
+"guias": 25
+},
+"4300661": {
+"hospedagem": 1,
+"leitos": 5,
+"guias": 1
+},
+"4300703": {
+"hospedagem": 1,
+"leitos": 32,
+"restaurantes": 1,
+"guias": 1
+},
+"4300802": {
+"hospedagem": 3,
+"leitos": 270,
+"restaurantes": 5,
+"guias": 6
+},
+"4300851": {
+"hospedagem": 3,
+"leitos": 212,
+"restaurantes": 2,
+"guias": 1
+},
+"4300877": {
+"guias": 2
+},
+"4300901": {
+"restaurantes": 4,
+"guias": 1
+},
+"4301008": {
+"hospedagem": 4,
+"leitos": 133,
+"restaurantes": 11,
+"guias": 14
+},
+"4301057": {
+"hospedagem": 5,
+"leitos": 804,
+"restaurantes": 7,
+"guias": 4
+},
+"4301073": {
+"restaurantes": 3,
+"guias": 1
+},
+"4301206": {
+"hospedagem": 1,
+"leitos": 21,
+"restaurantes": 2
+},
+"4301404": {
+"hospedagem": 3,
+"leitos": 25,
+"restaurantes": 7
+},
+"4301552": {
+"restaurantes": 1,
+"guias": 1
+},
+"4301602": {
+"hospedagem": 17,
+"leitos": 1201,
+"restaurantes": 8,
+"guias": 33
+},
+"4301636": {
+"hospedagem": 3,
+"leitos": 77,
+"restaurantes": 1,
+"guias": 6
+},
+"4301651": {
+"hospedagem": 1,
+"leitos": 14,
+"restaurantes": 1,
+"guias": 5
+},
+"4301800": {
+"hospedagem": 2,
+"leitos": 39,
+"restaurantes": 1
+},
+"4301859": {
+"hospedagem": 1,
+"leitos": 22
+},
+"4301875": {
+"restaurantes": 1
+},
+"4301909": {
+"hospedagem": 2,
+"leitos": 118,
+"restaurantes": 2,
+"guias": 3
+},
+"4302006": {
+"restaurantes": 1
+},
+"4302105": {
+"hospedagem": 37,
+"leitos": 4113,
+"restaurantes": 42,
+"guias": 67
+},
+"4302204": {
+"hospedagem": 2,
+"leitos": 124
+},
+"4302238": {
+"restaurantes": 2
+},
+"4302303": {
+"hospedagem": 3,
+"leitos": 123,
+"guias": 6
+},
+"4302352": {
+"restaurantes": 2,
+"guias": 5
+},
+"4302402": {
+"hospedagem": 1,
+"leitos": 60,
+"guias": 4
+},
+"4302451": {
+"hospedagem": 1,
+"leitos": 5
+},
+"4302501": {
+"hospedagem": 1,
+"leitos": 25,
+"restaurantes": 1,
+"guias": 1
+},
+"4302659": {
+"hospedagem": 2,
+"leitos": 10,
+"restaurantes": 3,
+"guias": 2
+},
+"4302709": {
+"guias": 1
+},
+"4302808": {
+"hospedagem": 3,
+"leitos": 126,
+"restaurantes": 1,
+"guias": 3
+},
+"4302907": {
+"restaurantes": 1
+},
+"4303004": {
+"hospedagem": 4,
+"leitos": 231,
+"restaurantes": 18,
+"guias": 4
+},
+"4303103": {
+"hospedagem": 1,
+"leitos": 140,
+"restaurantes": 2,
+"guias": 21
+},
+"4303301": {
+"hospedagem": 1,
+"leitos": 19
+},
+"4303400": {
+"guias": 1
+},
+"4303509": {
+"hospedagem": 2,
+"leitos": 111,
+"guias": 3
+},
+"4303608": {
+"hospedagem": 25,
+"leitos": 667,
+"restaurantes": 2,
+"guias": 11
+},
+"4303673": {
+"hospedagem": 1,
+"leitos": 15
+},
+"4303707": {
+"hospedagem": 1,
+"leitos": 30,
+"restaurantes": 3
+},
+"4303905": {
+"hospedagem": 1,
+"leitos": 80,
+"restaurantes": 2,
+"guias": 12
+},
+"4304002": {
+"restaurantes": 2
+},
+"4304200": {
+"hospedagem": 1,
+"leitos": 90,
+"restaurantes": 4,
+"guias": 5
+},
+"4304309": {
+"restaurantes": 1
+},
+"4304358": {
+"restaurantes": 1,
+"guias": 1
+},
+"4304408": {
+"hospedagem": 40,
+"leitos": 4876,
+"restaurantes": 19,
+"guias": 189
+},
+"4304507": {
+"hospedagem": 1,
+"leitos": 60,
+"restaurantes": 2,
+"guias": 4
+},
+"4304606": {
+"hospedagem": 6,
+"leitos": 1124,
+"restaurantes": 22,
+"guias": 97
+},
+"4304614": {
+"restaurantes": 1
+},
+"4304622": {
+"restaurantes": 1
+},
+"4304630": {
+"hospedagem": 14,
+"leitos": 1468,
+"restaurantes": 6,
+"guias": 6
+},
+"4304663": {
+"guias": 1
+},
+"4304671": {
+"restaurantes": 2,
+"guias": 1
+},
+"4304689": {
+"guias": 3
+},
+"4304705": {
+"hospedagem": 5,
+"leitos": 483,
+"restaurantes": 3,
+"guias": 5
+},
+"4304713": {
+"hospedagem": 5,
+"leitos": 27,
+"restaurantes": 2,
+"guias": 3
+},
+"4304804": {
+"hospedagem": 5,
+"leitos": 374,
+"restaurantes": 3,
+"guias": 11
+},
+"4304853": {
+"guias": 1
+},
+"4304903": {
+"hospedagem": 3,
+"leitos": 66,
+"restaurantes": 5
+},
+"4304952": {
+"restaurantes": 4
+},
+"4305108": {
+"hospedagem": 26,
+"leitos": 3392,
+"restaurantes": 52,
+"guias": 148
+},
+"4305116": {
+"guias": 1
+},
+"4305207": {
+"hospedagem": 1,
+"leitos": 65,
+"restaurantes": 4,
+"guias": 3
+},
+"4305306": {
+"restaurantes": 3
+},
+"4305355": {
+"hospedagem": 2,
+"leitos": 50,
+"restaurantes": 2
+},
+"4305405": {
+"restaurantes": 2
+},
+"4305439": {
+"hospedagem": 2,
+"leitos": 475
+},
+"4305454": {
+"hospedagem": 2,
+"leitos": 156,
+"restaurantes": 4,
+"guias": 6
+},
+"4305587": {
+"hospedagem": 1,
+"leitos": 6,
+"restaurantes": 1,
+"guias": 1
+},
+"4305603": {
+"hospedagem": 1,
+"leitos": 30
+},
+"4305801": {
+"hospedagem": 3,
+"leitos": 90,
+"restaurantes": 6
+},
+"4305835": {
+"hospedagem": 1,
+"leitos": 12,
+"restaurantes": 1
+},
+"4305871": {
+"restaurantes": 1
+},
+"4305900": {
+"hospedagem": 1,
+"leitos": 30
+},
+"4305934": {
+"restaurantes": 1
+},
+"4305959": {
+"hospedagem": 2,
+"leitos": 8,
+"guias": 2
+},
+"4306007": {
+"restaurantes": 2,
+"guias": 3
+},
+"4306056": {
+"hospedagem": 1,
+"leitos": 35,
+"restaurantes": 2,
+"guias": 5
+},
+"4306106": {
+"hospedagem": 2,
+"leitos": 216,
+"restaurantes": 2,
+"guias": 3
+},
+"4306130": {
+"restaurantes": 2
+},
+"4306205": {
+"guias": 2
+},
+"4306304": {
+"hospedagem": 2,
+"leitos": 56
+},
+"4306320": {
+"restaurantes": 4,
+"guias": 2
+},
+"4306353": {
+"restaurantes": 1
+},
+"4306403": {
+"hospedagem": 1,
+"leitos": 88,
+"restaurantes": 7,
+"guias": 17
+},
+"4306429": {
+"restaurantes": 2
+},
+"4306452": {
+"hospedagem": 2,
+"leitos": 52,
+"restaurantes": 1,
+"guias": 2
+},
+"4306502": {
+"guias": 2
+},
+"4306551": {
+"restaurantes": 3
+},
+"4306601": {
+"hospedagem": 2,
+"leitos": 70,
+"guias": 1
+},
+"4306700": {
+"guias": 1
+},
+"4306734": {
+"guias": 1
+},
+"4306759": {
+"restaurantes": 4
+},
+"4306767": {
+"guias": 3
+},
+"4306809": {
+"hospedagem": 10,
+"leitos": 326,
+"restaurantes": 17,
+"guias": 5
+},
+"4306908": {
+"hospedagem": 2,
+"leitos": 139,
+"restaurantes": 2,
+"guias": 2
+},
+"4306932": {
+"hospedagem": 1,
+"leitos": 60,
+"restaurantes": 2
+},
+"4306957": {
+"restaurantes": 1
+},
+"4306973": {
+"guias": 1
+},
+"4307005": {
+"hospedagem": 13,
+"leitos": 1125,
+"restaurantes": 12,
+"guias": 26
+},
+"4307203": {
+"guias": 3
+},
+"4307302": {
+"guias": 1
+},
+"4307401": {
+"guias": 1
+},
+"4307450": {
+"hospedagem": 1,
+"leitos": 6,
+"restaurantes": 5
+},
+"4307500": {
+"hospedagem": 2,
+"leitos": 100,
+"restaurantes": 5
+},
+"4307559": {
+"guias": 3
+},
+"4307609": {
+"restaurantes": 4,
+"guias": 7
+},
+"4307708": {
+"hospedagem": 5,
+"leitos": 320,
+"guias": 11
+},
+"4307807": {
+"hospedagem": 1,
+"leitos": 112,
+"restaurantes": 6,
+"guias": 12
+},
+"4307864": {
+"hospedagem": 1,
+"leitos": 9,
+"restaurantes": 2
+},
+"4307906": {
+"hospedagem": 9,
+"leitos": 1430,
+"restaurantes": 5,
+"guias": 13
+},
+"4308003": {
+"guias": 10
+},
+"4308078": {
+"guias": 1
+},
+"4308102": {
+"restaurantes": 2,
+"guias": 4
+},
+"4308201": {
+"hospedagem": 4,
+"leitos": 465,
+"restaurantes": 11,
+"guias": 7
+},
+"4308250": {
+"guias": 1
+},
+"4308300": {
+"hospedagem": 3,
+"leitos": 586
+},
+"4308433": {
+"restaurantes": 2
+},
+"4308458": {
+"hospedagem": 1,
+"leitos": 15
+},
+"4308508": {
+"hospedagem": 5,
+"leitos": 286,
+"restaurantes": 4,
+"guias": 5
+},
+"4308607": {
+"hospedagem": 10,
+"leitos": 1905,
+"restaurantes": 7,
+"guias": 12
+},
+"4308656": {
+"restaurantes": 1
+},
+"4308706": {
+"hospedagem": 1,
+"leitos": 4,
+"guias": 1
+},
+"4308805": {
+"guias": 1
+},
+"4308904": {
+"hospedagem": 2,
+"leitos": 120,
+"guias": 5
+},
+"4309001": {
+"hospedagem": 3,
+"leitos": 116,
+"restaurantes": 3,
+"guias": 1
+},
+"4309050": {
+"hospedagem": 1,
+"leitos": 4,
+"guias": 4
+},
+"4309100": {
+"hospedagem": 164,
+"leitos": 24924,
+"restaurantes": 67,
+"guias": 206
+},
+"4309209": {
+"hospedagem": 4,
+"leitos": 593,
+"restaurantes": 4,
+"guias": 29
+},
+"4309308": {
+"hospedagem": 6,
+"leitos": 492,
+"restaurantes": 6,
+"guias": 12
+},
+"4309407": {
+"hospedagem": 4,
+"leitos": 398,
+"restaurantes": 7,
+"guias": 2
+},
+"4309506": {
+"hospedagem": 1,
+"leitos": 41,
+"restaurantes": 1
+},
+"4309555": {
+"restaurantes": 1,
+"guias": 2
+},
+"4309571": {
+"hospedagem": 1,
+"leitos": 1
+},
+"4309605": {
+"hospedagem": 3,
+"leitos": 165,
+"restaurantes": 3
+},
+"4309654": {
+"hospedagem": 2,
+"leitos": 35
+},
+"4309704": {
+"restaurantes": 3
+},
+"4309803": {
+"hospedagem": 1,
+"leitos": 31,
+"restaurantes": 4,
+"guias": 1
+},
+"4309902": {
+"hospedagem": 1,
+"leitos": 32,
+"restaurantes": 1
+},
+"4309951": {
+"restaurantes": 2
+},
+"4310009": {
+"hospedagem": 2,
+"leitos": 146,
+"restaurantes": 2,
+"guias": 2
+},
+"4310108": {
+"hospedagem": 7,
+"leitos": 403,
+"restaurantes": 5,
+"guias": 31
+},
+"4310207": {
+"hospedagem": 7,
+"leitos": 767,
+"restaurantes": 2,
+"guias": 8
+},
+"4310306": {
+"hospedagem": 2,
+"leitos": 60,
+"restaurantes": 4
+},
+"4310330": {
+"hospedagem": 6,
+"leitos": 1223,
+"restaurantes": 2,
+"guias": 13
+},
+"4310363": {
+"restaurantes": 7,
+"guias": 3
+},
+"4310405": {
+"hospedagem": 1,
+"leitos": 20
+},
+"4310439": {
+"hospedagem": 1,
+"leitos": 7,
+"restaurantes": 1
+},
+"4310504": {
+"hospedagem": 3,
+"leitos": 362,
+"restaurantes": 4,
+"guias": 1
+},
+"4310538": {
+"hospedagem": 3,
+"leitos": 28
+},
+"4310579": {
+"restaurantes": 2
+},
+"4310603": {
+"hospedagem": 1,
+"leitos": 44
+},
+"4310751": {
+"guias": 2
+},
+"4310801": {
+"hospedagem": 2,
+"leitos": 47,
+"restaurantes": 12,
+"guias": 12
+},
+"4310850": {
+"restaurantes": 1
+},
+"4310900": {
+"restaurantes": 1,
+"guias": 1
+},
+"4311007": {
+"hospedagem": 8,
+"leitos": 402
+},
+"4311122": {
+"hospedagem": 4,
+"leitos": 106,
+"restaurantes": 4,
+"guias": 4
+},
+"4311205": {
+"hospedagem": 3,
+"leitos": 73,
+"restaurantes": 1
+},
+"4311239": {
+"restaurantes": 1
+},
+"4311254": {
+"hospedagem": 1,
+"leitos": 30
+},
+"4311270": {
+"restaurantes": 1,
+"guias": 1
+},
+"4311304": {
+"hospedagem": 1,
+"leitos": 91,
+"restaurantes": 2,
+"guias": 1
+},
+"4311403": {
+"hospedagem": 7,
+"leitos": 924,
+"restaurantes": 15,
+"guias": 44
+},
+"4311502": {
+"hospedagem": 2,
+"leitos": 40,
+"restaurantes": 1,
+"guias": 2
+},
+"4311627": {
+"restaurantes": 2,
+"guias": 1
+},
+"4311643": {
+"hospedagem": 3,
+"leitos": 39,
+"restaurantes": 1
+},
+"4311700": {
+"hospedagem": 3,
+"leitos": 564,
+"restaurantes": 3,
+"guias": 1
+},
+"4311734": {
+"hospedagem": 2,
+"leitos": 28
+},
+"4311775": {
+"hospedagem": 3,
+"leitos": 63,
+"restaurantes": 2,
+"guias": 2
+},
+"4311791": {
+"hospedagem": 1,
+"leitos": 16,
+"restaurantes": 1,
+"guias": 2
+},
+"4311809": {
+"hospedagem": 3,
+"leitos": 123,
+"restaurantes": 4,
+"guias": 2
+},
+"4311908": {
+"hospedagem": 8,
+"leitos": 434,
+"restaurantes": 4,
+"guias": 2
+},
+"4311981": {
+"hospedagem": 1,
+"leitos": 60
+},
+"4312054": {
+"hospedagem": 1,
+"leitos": 8,
+"guias": 1
+},
+"4312104": {
+"hospedagem": 1,
+"leitos": 10,
+"restaurantes": 2,
+"guias": 1
+},
+"4312138": {
+"restaurantes": 1
+},
+"4312153": {
+"hospedagem": 1,
+"leitos": 10,
+"restaurantes": 2,
+"guias": 1
+},
+"4312203": {
+"hospedagem": 1,
+"leitos": 17,
+"restaurantes": 4
+},
+"4312377": {
+"restaurantes": 2
+},
+"4312385": {
+"hospedagem": 2,
+"leitos": 15,
+"restaurantes": 6,
+"guias": 1
+},
+"4312401": {
+"hospedagem": 3,
+"leitos": 225,
+"restaurantes": 2,
+"guias": 32
+},
+"4312427": {
+"restaurantes": 1
+},
+"4312443": {
+"hospedagem": 5,
+"leitos": 48
+},
+"4312450": {
+"hospedagem": 3,
+"leitos": 31,
+"guias": 2
+},
+"4312476": {
+"hospedagem": 2,
+"leitos": 33,
+"restaurantes": 14
+},
+"4312500": {
+"hospedagem": 1,
+"leitos": 19
+},
+"4312609": {
+"hospedagem": 3,
+"leitos": 58,
+"restaurantes": 3,
+"guias": 1
+},
+"4312617": {
+"guias": 1
+},
+"4312658": {
+"hospedagem": 1,
+"leitos": 190,
+"restaurantes": 2,
+"guias": 2
+},
+"4312708": {
+"hospedagem": 2,
+"leitos": 31,
+"restaurantes": 3,
+"guias": 1
+},
+"4312757": {
+"restaurantes": 2
+},
+"4312807": {
+"hospedagem": 2,
+"leitos": 141,
+"restaurantes": 2
+},
+"4312906": {
+"restaurantes": 4,
+"guias": 2
+},
+"4312955": {
+"restaurantes": 1
+},
+"4313003": {
+"restaurantes": 1
+},
+"4313011": {
+"restaurantes": 1
+},
+"4313037": {
+"hospedagem": 1,
+"leitos": 26,
+"restaurantes": 1
+},
+"4313060": {
+"guias": 2
+},
+"4313086": {
+"hospedagem": 3,
+"leitos": 84,
+"restaurantes": 1
+},
+"4313102": {
+"restaurantes": 1,
+"guias": 2
+},
+"4313201": {
+"hospedagem": 18,
+"leitos": 878,
+"restaurantes": 20,
+"guias": 17
+},
+"4313300": {
+"hospedagem": 6,
+"leitos": 601,
+"restaurantes": 7,
+"guias": 6
+},
+"4313359": {
+"hospedagem": 2,
+"leitos": 26
+},
+"4313375": {
+"hospedagem": 1,
+"leitos": 46,
+"restaurantes": 1,
+"guias": 2
+},
+"4313391": {
+"hospedagem": 1,
+"leitos": 9,
+"restaurantes": 2,
+"guias": 1
+},
+"4313409": {
+"hospedagem": 10,
+"leitos": 1346,
+"restaurantes": 43,
+"guias": 47
+},
+"4313466": {
+"restaurantes": 1,
+"guias": 1
+},
+"4313508": {
+"hospedagem": 4,
+"leitos": 346,
+"restaurantes": 4,
+"guias": 24
+},
+"4313607": {
+"hospedagem": 1,
+"leitos": 5,
+"restaurantes": 2
+},
+"4313656": {
+"hospedagem": 1,
+"leitos": 30,
+"guias": 3
+},
+"4313706": {
+"hospedagem": 1,
+"leitos": 39,
+"restaurantes": 3
+},
+"4313904": {
+"guias": 2
+},
+"4313953": {
+"hospedagem": 5,
+"leitos": 196,
+"restaurantes": 1
+},
+"4314001": {
+"restaurantes": 2,
+"guias": 2
+},
+"4314027": {
+"hospedagem": 2,
+"leitos": 57,
+"restaurantes": 1,
+"guias": 2
+},
+"4314035": {
+"restaurantes": 3,
+"guias": 1
+},
+"4314050": {
+"restaurantes": 1,
+"guias": 6
+},
+"4314068": {
+"hospedagem": 1,
+"leitos": 6
+},
+"4314076": {
+"guias": 1
+},
+"4314100": {
+"hospedagem": 17,
+"leitos": 1884,
+"restaurantes": 9,
+"guias": 20
+},
+"4314159": {
+"hospedagem": 1,
+"leitos": 29,
+"guias": 2
+},
+"4314209": {
+"hospedagem": 1,
+"leitos": 56
+},
+"4314407": {
+"hospedagem": 21,
+"leitos": 2280,
+"restaurantes": 10,
+"guias": 103
+},
+"4314423": {
+"hospedagem": 3,
+"leitos": 30,
+"restaurantes": 3
+},
+"4314456": {
+"hospedagem": 1,
+"leitos": 10
+},
+"4314464": {
+"guias": 1
+},
+"4314498": {
+"hospedagem": 1,
+"leitos": 35
+},
+"4314506": {
+"hospedagem": 1,
+"leitos": 14,
+"restaurantes": 1
+},
+"4314548": {
+"hospedagem": 3,
+"leitos": 49,
+"restaurantes": 3
+},
+"4314555": {
+"restaurantes": 1
+},
+"4314605": {
+"guias": 2
+},
+"4314704": {
+"hospedagem": 5,
+"leitos": 72,
+"restaurantes": 4,
+"guias": 2
+},
+"4314753": {
+"guias": 5
+},
+"4314779": {
+"hospedagem": 1,
+"leitos": 90
+},
+"4314803": {
+"hospedagem": 1,
+"leitos": 150,
+"restaurantes": 3,
+"guias": 6
+},
+"4314902": {
+"hospedagem": 86,
+"leitos": 18076,
+"restaurantes": 228,
+"guias": 552
+},
+"4315057": {
+"hospedagem": 1,
+"leitos": 6
+},
+"4315073": {
+"restaurantes": 2
+},
+"4315107": {
+"hospedagem": 4,
+"leitos": 96,
+"guias": 2
+},
+"4315131": {
+"restaurantes": 1
+},
+"4315149": {
+"hospedagem": 1,
+"leitos": 27,
+"restaurantes": 2,
+"guias": 5
+},
+"4315156": {
+"restaurantes": 1,
+"guias": 1
+},
+"4315172": {
+"hospedagem": 2,
+"leitos": 89,
+"restaurantes": 1
+},
+"4315206": {
+"hospedagem": 1,
+"leitos": 14,
+"guias": 1
+},
+"4315305": {
+"restaurantes": 1,
+"guias": 2
+},
+"4315354": {
+"restaurantes": 1
+},
+"4315453": {
+"restaurantes": 1
+},
+"4315503": {
+"hospedagem": 5,
+"leitos": 1144,
+"restaurantes": 10
+},
+"4315602": {
+"hospedagem": 14,
+"leitos": 1767,
+"guias": 38
+},
+"4315701": {
+"hospedagem": 2,
+"leitos": 144,
+"guias": 4
+},
+"4315750": {
+"hospedagem": 3,
+"leitos": 71,
+"restaurantes": 1,
+"guias": 3
+},
+"4315800": {
+"hospedagem": 1,
+"leitos": 25,
+"restaurantes": 1,
+"guias": 1
+},
+"4315909": {
+"hospedagem": 2,
+"leitos": 61,
+"restaurantes": 2
+},
+"4315958": {
+"restaurantes": 1
+},
+"4316006": {
+"hospedagem": 2,
+"leitos": 26,
+"restaurantes": 1,
+"guias": 11
+},
+"4316105": {
+"restaurantes": 2
+},
+"4316204": {
+"hospedagem": 2,
+"leitos": 28,
+"restaurantes": 1
+},
+"4316303": {
+"hospedagem": 1,
+"leitos": 13,
+"restaurantes": 4
+},
+"4316402": {
+"hospedagem": 2,
+"leitos": 177
+},
+"4316436": {
+"guias": 1
+},
+"4316451": {
+"hospedagem": 2,
+"leitos": 40,
+"restaurantes": 1
+},
+"4316501": {
+"hospedagem": 1,
+"leitos": 88,
+"restaurantes": 1,
+"guias": 5
+},
+"4316600": {
+"restaurantes": 2,
+"guias": 2
+},
+"4316709": {
+"hospedagem": 2,
+"leitos": 61,
+"restaurantes": 5
+},
+"4316733": {
+"restaurantes": 1
+},
+"4316758": {
+"guias": 8
+},
+"4316808": {
+"hospedagem": 13,
+"leitos": 1368,
+"restaurantes": 6,
+"guias": 25
+},
+"4316907": {
+"hospedagem": 13,
+"leitos": 2110,
+"restaurantes": 23,
+"guias": 40
+},
+"4316956": {
+"hospedagem": 1,
+"leitos": 17,
+"restaurantes": 1,
+"guias": 2
+},
+"4316972": {
+"hospedagem": 2,
+"leitos": 22,
+"restaurantes": 3
+},
+"4317103": {
+"hospedagem": 9,
+"leitos": 1962,
+"restaurantes": 2,
+"guias": 10
+},
+"4317202": {
+"hospedagem": 6,
+"leitos": 457,
+"restaurantes": 7,
+"guias": 3
+},
+"4317251": {
+"hospedagem": 2,
+"leitos": 14,
+"restaurantes": 3
+},
+"4317301": {
+"hospedagem": 6,
+"leitos": 431,
+"guias": 7
+},
+"4317400": {
+"hospedagem": 3,
+"leitos": 219,
+"restaurantes": 2,
+"guias": 7
+},
+"4317509": {
+"hospedagem": 5,
+"leitos": 517,
+"restaurantes": 11,
+"guias": 20
+},
+"4317608": {
+"hospedagem": 3,
+"leitos": 268,
+"restaurantes": 9,
+"guias": 19
+},
+"4317806": {
+"hospedagem": 1,
+"leitos": 110,
+"guias": 1
+},
+"4317905": {
+"hospedagem": 3,
+"leitos": 160,
+"guias": 1
+},
+"4318002": {
+"hospedagem": 2,
+"leitos": 180,
+"guias": 7
+},
+"4318051": {
+"restaurantes": 1
+},
+"4318200": {
+"hospedagem": 15,
+"leitos": 794,
+"restaurantes": 8,
+"guias": 18
+},
+"4318309": {
+"hospedagem": 4,
+"leitos": 845,
+"restaurantes": 3,
+"guias": 2
+},
+"4318408": {
+"hospedagem": 1,
+"leitos": 20,
+"restaurantes": 1,
+"guias": 4
+},
+"4318424": {
+"restaurantes": 1
+},
+"4318432": {
+"hospedagem": 3,
+"leitos": 111,
+"restaurantes": 5,
+"guias": 4
+},
+"4318440": {
+"hospedagem": 1,
+"leitos": 45,
+"restaurantes": 3
+},
+"4318457": {
+"restaurantes": 1
+},
+"4318465": {
+"hospedagem": 1,
+"leitos": 60
+},
+"4318481": {
+"restaurantes": 3
+},
+"4318507": {
+"hospedagem": 3,
+"leitos": 38,
+"restaurantes": 1,
+"guias": 4
+},
+"4318606": {
+"restaurantes": 7,
+"guias": 1
+},
+"4318614": {
+"restaurantes": 3
+},
+"4318622": {
+"hospedagem": 17,
+"leitos": 402,
+"restaurantes": 6,
+"guias": 4
+},
+"4318705": {
+"hospedagem": 7,
+"leitos": 1048,
+"restaurantes": 8,
+"guias": 37
+},
+"4318804": {
+"hospedagem": 5,
+"leitos": 280,
+"restaurantes": 2,
+"guias": 10
+},
+"4318903": {
+"hospedagem": 5,
+"leitos": 283,
+"restaurantes": 6,
+"guias": 1
+},
+"4319000": {
+"restaurantes": 1,
+"guias": 1
+},
+"4319109": {
+"restaurantes": 2
+},
+"4319158": {
+"hospedagem": 4,
+"leitos": 335,
+"restaurantes": 2,
+"guias": 16
+},
+"4319208": {
+"hospedagem": 1,
+"leitos": 10,
+"restaurantes": 2,
+"guias": 3
+},
+"4319307": {
+"guias": 1
+},
+"4319372": {
+"hospedagem": 1,
+"leitos": 20,
+"restaurantes": 2
+},
+"4319406": {
+"guias": 1
+},
+"4319505": {
+"hospedagem": 1,
+"leitos": 6,
+"guias": 6
+},
+"4319604": {
+"guias": 6
+},
+"4319711": {
+"hospedagem": 2,
+"leitos": 17,
+"restaurantes": 1
+},
+"4319737": {
+"restaurantes": 1
+},
+"4319901": {
+"hospedagem": 3,
+"leitos": 228,
+"restaurantes": 9,
+"guias": 20
+},
+"4320008": {
+"hospedagem": 1,
+"leitos": 82,
+"guias": 22
+},
+"4320107": {
+"restaurantes": 3,
+"guias": 2
+},
+"4320206": {
+"hospedagem": 3,
+"leitos": 267,
+"restaurantes": 1,
+"guias": 2
+},
+"4320230": {
+"restaurantes": 1
+},
+"4320263": {
+"restaurantes": 1
+},
+"4320354": {
+"hospedagem": 1,
+"leitos": 4,
+"guias": 2
+},
+"4320404": {
+"hospedagem": 2,
+"leitos": 148,
+"restaurantes": 3
+},
+"4320453": {
+"restaurantes": 1
+},
+"4320503": {
+"guias": 3
+},
+"4320552": {
+"hospedagem": 1,
+"leitos": 18,
+"restaurantes": 1
+},
+"4320602": {
+"restaurantes": 1
+},
+"4320651": {
+"hospedagem": 1,
+"leitos": 15,
+"guias": 1
+},
+"4320677": {
+"hospedagem": 1,
+"leitos": 8
+},
+"4320701": {
+"restaurantes": 1,
+"guias": 1
+},
+"4320800": {
+"hospedagem": 6,
+"leitos": 294,
+"restaurantes": 6,
+"guias": 1
+},
+"4320909": {
+"hospedagem": 3,
+"leitos": 136,
+"restaurantes": 1,
+"guias": 2
+},
+"4321006": {
+"restaurantes": 3,
+"guias": 2
+},
+"4321105": {
+"hospedagem": 4,
+"leitos": 190,
+"restaurantes": 3,
+"guias": 4
+},
+"4321204": {
+"hospedagem": 1,
+"leitos": 2,
+"restaurantes": 2,
+"guias": 13
+},
+"4321303": {
+"hospedagem": 1,
+"leitos": 23,
+"restaurantes": 1,
+"guias": 3
+},
+"4321352": {
+"hospedagem": 1,
+"leitos": 46
+},
+"4321402": {
+"hospedagem": 2,
+"leitos": 97,
+"restaurantes": 1
+},
+"4321436": {
+"restaurantes": 3,
+"guias": 1
+},
+"4321451": {
+"hospedagem": 2,
+"leitos": 138,
+"restaurantes": 2,
+"guias": 16
+},
+"4321477": {
+"restaurantes": 1
+},
+"4321501": {
+"hospedagem": 24,
+"leitos": 2950,
+"restaurantes": 14,
+"guias": 15
+},
+"4321600": {
+"hospedagem": 12,
+"leitos": 1348,
+"restaurantes": 3,
+"guias": 14
+},
+"4321667": {
+"restaurantes": 1,
+"guias": 1
+},
+"4321709": {
+"hospedagem": 6,
+"leitos": 186,
+"restaurantes": 9,
+"guias": 42
+},
+"4321808": {
+"hospedagem": 2,
+"leitos": 102,
+"restaurantes": 2,
+"guias": 5
+},
+"4321832": {
+"restaurantes": 1
+},
+"4321857": {
+"hospedagem": 1,
+"leitos": 6,
+"restaurantes": 3
+},
+"4321907": {
+"hospedagem": 2,
+"leitos": 116,
+"restaurantes": 4,
+"guias": 6
+},
+"4321956": {
+"hospedagem": 1,
+"leitos": 74,
+"restaurantes": 2
+},
+"4322004": {
+"hospedagem": 2,
+"leitos": 36,
+"restaurantes": 2,
+"guias": 1
+},
+"4322103": {
+"guias": 1
+},
+"4322152": {
+"hospedagem": 1,
+"leitos": 15,
+"restaurantes": 1
+},
+"4322202": {
+"hospedagem": 3,
+"leitos": 160,
+"restaurantes": 1
+},
+"4322251": {
+"guias": 1
+},
+"4322350": {
+"hospedagem": 1,
+"leitos": 16
+},
+"4322400": {
+"hospedagem": 10,
+"leitos": 935,
+"restaurantes": 2,
+"guias": 3
+},
+"4322509": {
+"hospedagem": 7,
+"leitos": 578,
+"restaurantes": 7,
+"guias": 5
+},
+"4322525": {
+"hospedagem": 2,
+"leitos": 15,
+"restaurantes": 1
+},
+"4322608": {
+"hospedagem": 3,
+"leitos": 283,
+"restaurantes": 4,
+"guias": 9
+},
+"4322707": {
+"hospedagem": 2,
+"leitos": 128,
+"restaurantes": 3
+},
+"4322806": {
+"hospedagem": 3,
+"leitos": 232,
+"restaurantes": 21,
+"guias": 6
+},
+"4322855": {
+"hospedagem": 6,
+"leitos": 99,
+"restaurantes": 6
+},
+"4322905": {
+"guias": 1
+},
+"4323002": {
+"hospedagem": 2,
+"leitos": 484,
+"restaurantes": 8,
+"guias": 44
+},
+"4323101": {
+"hospedagem": 2,
+"leitos": 130,
+"restaurantes": 2
+},
+"4323200": {
+"hospedagem": 1,
+"leitos": 20
+},
+"4323309": {
+"hospedagem": 3,
+"leitos": 383,
+"restaurantes": 7
+},
+"4323408": {
+"hospedagem": 2,
+"leitos": 18,
+"restaurantes": 3
+},
+"4323507": {
+"guias": 1
+},
+"4323606": {
+"restaurantes": 4
+},
+"4323705": {
+"restaurantes": 1
+},
+"4323754": {
+"guias": 1
+},
+"4323770": {
+"guias": 1
+},
+"4323804": {
+"hospedagem": 3,
+"leitos": 203,
+"restaurantes": 10,
+"guias": 2
+}
+}

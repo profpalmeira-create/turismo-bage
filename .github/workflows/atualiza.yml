@@ -18,14 +18,15 @@ jobs:
       - uses: actions/cache@v6   # registros mensais do Caged ja filtrados; se o cache sumir, sao baixados de novo
         with: {path: raw/caged, key: "caged22-${{ github.run_id }}", restore-keys: "caged22-"}
       # cada fonte falha sozinha: se uma cair, o site mantem o ultimo dado dela
-      - {name: IBGE, id: ibge, continue-on-error: true, run: python coleta/ibge.py}
-      - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py}
+      - {name: IBGE, id: ibge, continue-on-error: true, run: python coleta/ibge.py && python coleta/egot.py}
+      - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py && python coleta/cadastur_rs.py}
       - {name: Mapa do Turismo, id: mapatur, continue-on-error: true, run: python coleta/mapatur.py}
       - {name: Fungetur, id: fungetur, continue-on-error: true, run: python coleta/fungetur.py}
       - {name: Fronteira, id: fronteira, continue-on-error: true, run: python coleta/fronteira.py}
       - {name: Fretamento ANTT, id: antt, continue-on-error: true, run: python coleta/antt.py}
       - {name: Valor adicionado DEE, id: valor, continue-on-error: true, run: python coleta/valor.py}
       - {name: Indice IBGE de turismo, id: iatur, continue-on-error: true, run: python coleta/iatur.py}
+      - {name: Sisdevin, id: sisdevin, continue-on-error: true, run: python coleta/sisdevin.py}
       - {name: RAIS, id: rais, continue-on-error: true, run: python coleta/rais.py}
       - {name: Novo Caged, id: caged, continue-on-error: true, run: python coleta/caged.py}
       - {name: Receita Federal, id: cnpj, continue-on-error: true, run: python coleta/cnpj.py}
@@ -34,7 +35,7 @@ jobs:
         continue-on-error: true
         env:
           RESULTADOS: >-
-            {"ibge":"${{ steps.ibge.outcome }}","cadastur":"${{ steps.cadastur.outcome }}","mapatur":"${{ steps.mapatur.outcome }}","fungetur":"${{ steps.fungetur.outcome }}","fronteira":"${{ steps.fronteira.outcome }}","antt":"${{ steps.antt.outcome }}","valor":"${{ steps.valor.outcome }}","iatur":"${{ steps.iatur.outcome }}","rais":"${{ steps.rais.outcome }}","caged":"${{ steps.caged.outcome }}","cnpj":"${{ steps.cnpj.outcome }}"}
+            {"ibge":"${{ steps.ibge.outcome }}","cadastur":"${{ steps.cadastur.outcome }}","mapatur":"${{ steps.mapatur.outcome }}","fungetur":"${{ steps.fungetur.outcome }}","fronteira":"${{ steps.fronteira.outcome }}","antt":"${{ steps.antt.outcome }}","valor":"${{ steps.valor.outcome }}","iatur":"${{ steps.iatur.outcome }}","rais":"${{ steps.rais.outcome }}","caged":"${{ steps.caged.outcome }}","cnpj":"${{ steps.cnpj.outcome }}","sisdevin":"${{ steps.sisdevin.outcome }}"}
         run: python coleta/monitor_fontes.py
       - name: Guardar dados novos
         run: |

@@ -35,6 +35,14 @@
         "tipo": "max_list",
         "limite_meses": 30,
         "chave": "ano"
+      },
+      {
+        "id": "egot",
+        "nome": "Olivais e vinhedos por município",
+        "arquivo": "egot",
+        "campo": "ate",
+        "tipo": "value",
+        "limite_meses": 30
       }
     ]
   },
@@ -212,6 +220,20 @@
         "tipo": "value",
         "limite_meses": 4,
         "referencia_arquivo": "meta"
+      }
+    ]
+  },
+  {
+    "id": "sisdevin",
+    "nome": "Secretaria da Agricultura RS • Sisdevin",
+    "indicadores": [
+      {
+        "id": "vendas",
+        "nome": "Vendas de vinhos",
+        "arquivo": "vinho_vendas",
+        "campo": "ate",
+        "tipo": "value",
+        "limite_meses": 4
       }
     ]
   }
