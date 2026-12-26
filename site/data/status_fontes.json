@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "verificado_em": "2026-12-25T23:00:52.336618+00:00",
-  "execucao": "51860872231",
+  "verificado_em": "2026-12-26T00:56:44.686404+00:00",
+  "execucao": "51873548913",
   "nota": "Sucesso da rotina não confirma publicação nova na origem. Os limites são janelas operacionais para revisão, não calendários oficiais. Falhas podem coexistir com alterações parciais.",
   "fontes": [
     {
       "id": "ibge",
       "nome": "IBGE",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "pop",
@@ -47,6 +47,16 @@
           "hash": "fb0e0ae7f11db07de73e39c7a255fab211dbd2d59b20b1bce1441259bbca227a",
           "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
+        },
+        {
+          "id": "egot",
+          "nome": "Olivais e vinhedos por município",
+          "arquivo": "egot.json",
+          "limite_meses": 30,
+          "referencia": "2025",
+          "hash": "bbe5ff278ad98a2806dc705fc521e31cdb7cf459fc10916123d04a838cb2f851",
+          "alteracao": "primeira_verificacao",
+          "sinal_referencia": "dentro_da_janela"
         }
       ]
     },
@@ -54,7 +64,7 @@
       "id": "cadastur",
       "nome": "Ministério do Turismo • Cadastur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "cadastur",
@@ -82,7 +92,7 @@
       "id": "mapatur",
       "nome": "Ministério do Turismo • Mapa",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "mapatur",
@@ -92,7 +102,7 @@
           "referencia": null,
           "hash": "0da0c1ab28025dde7a70a21b1f3970bd924152c2ff6ebcaeaade30e519349bc9",
           "alteracao": "sem_alteracao",
-          "consultado_em": "25/12/2026",
+          "consultado_em": "26/12/2026",
           "sinal_referencia": "fonte_sem_data_de_referencia"
         }
       ]
@@ -101,7 +111,7 @@
       "id": "fungetur",
       "nome": "Ministério do Turismo • Fungetur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "fungetur",
@@ -119,7 +129,7 @@
       "id": "fronteira",
       "nome": "MTur / Banco Central / ANAC",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "chegadas",
@@ -175,7 +185,7 @@
       "id": "valor",
       "nome": "DEE-RS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "valor",
@@ -193,7 +203,7 @@
       "id": "iatur",
       "nome": "IBGE • PMS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "iatur",
@@ -211,7 +221,7 @@
       "id": "rais",
       "nome": "MTE • RAIS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "rais",
@@ -229,7 +239,7 @@
       "id": "caged",
       "nome": "MTE • Novo Caged",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "caged",
@@ -247,7 +257,7 @@
       "id": "cnpj",
       "nome": "Receita Federal",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-25T23:00:52.336618+00:00",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
       "indicadores": [
         {
           "id": "cnpj",
@@ -257,6 +267,24 @@
           "referencia": "2026-12",
           "hash": "f59851bdf9435cb302c98e7df4d2334d1ccc165ea4f4e6e968e93e00e711d681",
           "alteracao": "sem_alteracao",
+          "sinal_referencia": "dentro_da_janela"
+        }
+      ]
+    },
+    {
+      "id": "sisdevin",
+      "nome": "Secretaria da Agricultura RS • Sisdevin",
+      "resultado_coleta": "success",
+      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "indicadores": [
+        {
+          "id": "vendas",
+          "nome": "Vendas de vinhos",
+          "arquivo": "vinho_vendas.json",
+          "limite_meses": 4,
+          "referencia": "2026-10",
+          "hash": "a391b3c3dcc5019a5f257bc66cfef4dfd0b8c73575c8ea57d06bbd26750b2d8b",
+          "alteracao": "primeira_verificacao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
