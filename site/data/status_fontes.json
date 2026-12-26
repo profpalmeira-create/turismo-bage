@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "verificado_em": "2026-12-26T00:56:44.686404+00:00",
-  "execucao": "51873548913",
+  "verificado_em": "2026-12-26T01:05:17.587942+00:00",
+  "execucao": "51874138614",
   "nota": "Sucesso da rotina não confirma publicação nova na origem. Os limites são janelas operacionais para revisão, não calendários oficiais. Falhas podem coexistir com alterações parciais.",
   "fontes": [
     {
       "id": "ibge",
       "nome": "IBGE",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "pop",
@@ -55,7 +55,7 @@
           "limite_meses": 30,
           "referencia": "2025",
           "hash": "bbe5ff278ad98a2806dc705fc521e31cdb7cf459fc10916123d04a838cb2f851",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -64,7 +64,7 @@
       "id": "cadastur",
       "nome": "Ministério do Turismo • Cadastur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "cadastur",
@@ -92,7 +92,7 @@
       "id": "mapatur",
       "nome": "Ministério do Turismo • Mapa",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "mapatur",
@@ -111,7 +111,7 @@
       "id": "fungetur",
       "nome": "Ministério do Turismo • Fungetur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "fungetur",
@@ -129,7 +129,7 @@
       "id": "fronteira",
       "nome": "MTur / Banco Central / ANAC",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "chegadas",
@@ -185,7 +185,7 @@
       "id": "valor",
       "nome": "DEE-RS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "valor",
@@ -203,7 +203,7 @@
       "id": "iatur",
       "nome": "IBGE • PMS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "iatur",
@@ -221,7 +221,7 @@
       "id": "rais",
       "nome": "MTE • RAIS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "rais",
@@ -239,7 +239,7 @@
       "id": "caged",
       "nome": "MTE • Novo Caged",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "caged",
@@ -257,7 +257,7 @@
       "id": "cnpj",
       "nome": "Receita Federal",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "cnpj",
@@ -275,7 +275,7 @@
       "id": "sisdevin",
       "nome": "Secretaria da Agricultura RS • Sisdevin",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-26T00:56:44.686404+00:00",
+      "ultima_execucao_ok": "2026-12-26T01:05:17.587942+00:00",
       "indicadores": [
         {
           "id": "vendas",
@@ -284,7 +284,7 @@
           "limite_meses": 4,
           "referencia": "2026-10",
           "hash": "a391b3c3dcc5019a5f257bc66cfef4dfd0b8c73575c8ea57d06bbd26750b2d8b",
-          "alteracao": "primeira_verificacao",
+          "alteracao": "sem_alteracao",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
