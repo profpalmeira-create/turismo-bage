@@ -18,7 +18,7 @@ jobs:
       - uses: actions/cache@v6   # registros mensais do Caged ja filtrados; se o cache sumir, sao baixados de novo
         with: {path: raw/caged, key: "caged22-${{ github.run_id }}", restore-keys: "caged22-"}
       # cada fonte falha sozinha: se uma cair, o site mantem o ultimo dado dela
-      - {name: IBGE, id: ibge, continue-on-error: true, run: python coleta/ibge.py}
+      - {name: IBGE, id: ibge, continue-on-error: true, run: python coleta/ibge.py && python coleta/egot.py}
       - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py}
       - {name: Mapa do Turismo, id: mapatur, continue-on-error: true, run: python coleta/mapatur.py}
       - {name: Fungetur, id: fungetur, continue-on-error: true, run: python coleta/fungetur.py}

@@ -35,6 +35,14 @@
         "tipo": "max_list",
         "limite_meses": 30,
         "chave": "ano"
+      },
+      {
+        "id": "egot",
+        "nome": "Olivais e vinhedos por município",
+        "arquivo": "egot",
+        "campo": "ate",
+        "tipo": "value",
+        "limite_meses": 30
       }
     ]
   },
