@@ -33,3 +33,7 @@ O site publica apenas totais. Os arquivos brutos ficam em `raw/`, que não vai p
 Elaborado por Eduardo Mauch Palmeira, Economista, Corecon-RS nº 6518, Enogastroolivoturismo.
 
 Estudo dirigido elaborado pelo economista Eduardo Mauch Palmeira, baseado em dados públicos, solicitado pela Instância de Governança Regional Pampa Gaúcho de Turismo (APATUR).
+
+## Direitos e uso
+
+© 2026 Eduardo Mauch Palmeira. Todos os direitos reservados. O repositório é público para consulta, não é código aberto. É permitido citar, com indicação da autoria, do endereço do painel e da fonte oficial; reprodução, adaptação ou uso em produto ou serviço dependem de autorização prévia e por escrito. Condições completas em [LICENSE](LICENSE).
