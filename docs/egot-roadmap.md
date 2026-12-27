@@ -49,3 +49,10 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 - Exportação JSON integral do catálogo com versão de esquema e chaves de indicador derivadas dos nomes. Não representa uma API de dados brutos; títulos não devem ser renomeados sem considerar compatibilidade.
 - Datas sem comprovação ficam nulas, não são preenchidas com a data de execução. Não há garantia de divulgação em calendário fixo quando a fonte não declara.
 - Não modifica os coletores, o Wix ou a correção experimental da ANTT. Próximas tarefas: validar datas oficiais de publicação, documentar licenças por base, ampliar séries e indicadores; avaliar backup e portabilidade tecnológica antes de criar serviços comerciais.
+
+### Revisão independente do Claude Code — PR #4
+- B1: os 12 indicadores esparsos (Cadastro Olivícola, PAM de uva/azeitona, Sisdevin e Cadastur) informam municípios com valor registrado; percentual de cobertura e contagem de municípios sem valor interpretável ficam nulos. Ausência ambígua não vira zero. Preservar símbolos originais da PAM antiga exigirá revisão futura do coletor.
+- B2: 14 indicadores que antes usavam o relógio do monitor agora deixam a data de coleta nula; execução bem-sucedida tem campo independente, inclusive nos gráficos e CSV. PPM/PAM novos e perfil usam somente timestamps registrados pelos próprios coletores.
+- B3: falha de carregamento é explicitamente identificada por base e métricas numéricas de disponibilidade ficam nulas, nunca 0%. Monitor ausente, execução ignorada e cancelada são estados separados.
+- IDs explícitos, esquema JSON 2 com autoria, data de geração e condições de uso; busca por termos, notas específicas e identificação dos fluxos acumulados no ano. CI também roda em PR para main; testes de regressão do recorte e de indisponibilidade. Sem mudança nos coletores ou produção.
+- Pendentes: datas oficiais verificadas com evidência, links específicos do Cadastur, revisão dos coletores históricos, documentação de licenças, proteção de branch (requer decisão do titular), revisão restante de UX e arquitetura.
