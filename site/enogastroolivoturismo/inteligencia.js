@@ -41,39 +41,49 @@
       item('Gastronomia e serviços','Leitos informados','leitos',fonteCad,m?.cadastur_rs,linkCad,cod=>cad(cod,'leitos'),'cad','cad_leitos'),
       item('Gastronomia e serviços','Guias de turismo cadastrados','registros',fonteCad,m?.cadastur_rs,linkCad,cod=>cad(cod,'guias'),'cad','cad_guias')
     ];
+    // Contrato de indicadores independente da disponibilidade dos arquivos.
+    // Os metadados fixos preservam a identidade das fichas quando uma fonte falha.
     const ppm=d.egot_alimentos;
-    if(ppm?.indicadores && Array.isArray(ppm.anos)){
-      const ano=ppm.anos.includes(anoPpm)?anoPpm:ppm.ate, j=ppm.anos.indexOf(ano);
-      for(const [k, info] of Object.entries(ppm.indicadores)){
-        items.push(item('Produção alimentar (PPM)',info.nome,info.unidade,ppm.fonte.nome,ano,ppm.fonte.url,cod=>{
-          const v=campo(ppm,'series',cod,k,j);
-          const situacao=v==='X'?'Dado inibido pelo IBGE':v==='..'?'Não se aplica':v==='...'?'Dado não disponível':'Sem registro na base';
-          return resultado(ppm,v,situacao);
-        },'ppm','ppm_'+k));
+    if('egot_alimentos' in d){
+      const ano=ppm?.anos?.includes(anoPpm)?anoPpm:ppm?.ate;
+      const j=Array.isArray(ppm?.anos)?ppm.anos.indexOf(ano):-1;
+      for(const [prefixo,produto,unidade] of [['leite','Leite','Mil litros'],['mel','Mel de abelha','Quilogramas'],['ovos','Ovos de galinha','Mil dúzias']]){
+        for(const [sufixo,medida,u] of [['q','quantidade produzida',unidade],['v','valor da produção','Mil Reais']]){
+          const k=prefixo+sufixo, disponivel=j>=0&&ppm?.series&&ppm?.indicadores?.[k]?ppm:null;
+          items.push(item('Produção alimentar (PPM)',produto+' — '+medida,u,ppm?.fonte?.nome||cat.ppm.nome,disponivel?ano:null,ppm?.fonte?.url||cat.ppm.url,cod=>{
+            const v=campo(disponivel,'series',cod,k,j);
+            const situacao=v==='X'?'Dado inibido pelo IBGE':v==='..'?'Não se aplica':v==='...'?'Dado não disponível':'Sem registro na base';
+            return resultado(disponivel,v,situacao);
+          },'ppm','ppm_'+k));
+        }
       }
     }
     const p=d.egot_pam;
-    if(p?.indicadores && Array.isArray(p.anos)){
-      const ano=p.anos.includes(anoPam)?anoPam:p.ate,j=p.anos.indexOf(ano);
-      for(const [k,info] of Object.entries(p.indicadores)){
-        const key='pam'+info.tabela, fonte=cat[key];
-        items.push(item('Culturas agrícolas (PAM)',info.nome,info.unidade,fonte.nome,ano,fonte.url,cod=>{
-          const v=campo(p,'series',cod,k,j);
-          return resultado(p,v,v==='X'?'Dado inibido pelo IBGE':v==='..'?'Não se aplica':v==='...'?'Dado não disponível':'Célula não retornada pelo SIDRA');
-        },key,'pam_'+k));
+    if('egot_pam' in d){
+      const ano=p?.anos?.includes(anoPam)?anoPam:p?.ate;
+      const j=Array.isArray(p?.anos)?p.anos.indexOf(ano):-1;
+      for(const [prefixo,produto,tabela] of [['2697','Cebola',1612],['2708','Mandioca',1612],['2715','Tomate',1612],['2733','Laranja',1613],['2735','Maçã',1613],['2742','Pêssego',1613]]){
+        const key='pam'+tabela,fonte=cat[key];
+        for(const [sufixo,medida,u] of [['q','quantidade produzida','Toneladas'],['v','valor da produção','Mil Reais']]){
+          const k=prefixo+sufixo,disponivel=j>=0&&p?.series&&p?.indicadores?.[k]?p:null;
+          items.push(item('Culturas agrícolas (PAM)',produto+' — '+medida,u,fonte.nome,disponivel?ano:null,fonte.url,cod=>{
+            const v=campo(disponivel,'series',cod,k,j);
+            return resultado(disponivel,v,v==='X'?'Dado inibido pelo IBGE':v==='..'?'Não se aplica':v==='...'?'Dado não disponível':'Célula não retornada pelo SIDRA');
+          },key,'pam_'+k));
+        }
       }
     }
     const perfil=d.egot_perfil;
-    if(perfil?.indicadores)for(const [k,info] of Object.entries(perfil.indicadores)){
-      const x=cat[k];
-      items.push(item('Perfil econômico e demográfico',info.nome,info.unidade,x.nome,info.referencia,x.url,cod=>resultado(perfil,campo(perfil,'series',cod,k)),k,'perfil_'+k));
+    if('egot_perfil' in d)for(const [k,nome,unidade] of [['pop','População residente estimada','Pessoas'],['pib','PIB a preços correntes','Mil Reais']]){
+      const x=cat[k],info=perfil?.indicadores?.[k],disponivel=info&&perfil?.series?perfil:null;
+      items.push(item('Perfil econômico e demográfico',nome,unidade,x.nome,disponivel?info.referencia:null,x.url,cod=>resultado(disponivel,campo(disponivel,'series',cod,k)),k,'perfil_'+k));
     }
     const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
-    const reg=(src,cod,key)=>{const nome=norm(d.rs_municipios?.[cod]);const row=Array.isArray(src)&&nome?src.find(r=>norm(r.municipio)===nome):null;return resultado(src,row?.[key],'Fora do recorte de 22 municípios ou sem registro')};
-    if(Array.isArray(d.regiao_empresas)) for(const [k,t] of [['ativas','Estabelecimentos ativos em ACTs'],['mei','MEI em ACTs']]){
+    const reg=(src,cod,key)=>{const nome=norm(d.rs_municipios?.[cod]);const row=Array.isArray(src)&&nome?src.find(r=>norm(r.municipio)===nome):null;return resultado(Array.isArray(src)?src:null,row?.[key],'Fora do recorte de 22 municípios ou sem registro')};
+    if('regiao_empresas' in d) for(const [k,t] of [['ativas','Estabelecimentos ativos em ACTs'],['mei','MEI em ACTs']]){
       const x=cat.cnpj;items.push(item('Empresas e empregos turísticos (recorte regional)',t,'registros',x.nome,x.ref,x.url,cod=>reg(d.regiao_empresas,cod,k),'cnpj','cnpj_'+k));
     }
-    if(Array.isArray(d.regiao_emprego)){
+    if('regiao_emprego' in d){
       for(const [k,t] of [['admissoes','Admissões em ACTs (acumulado no ano)'],['desligamentos','Desligamentos em ACTs (acumulado no ano)'],['saldo','Saldo de empregos em ACTs (acumulado no ano)']]){
         const x=cat.caged;items.push(item('Empresas e empregos turísticos (recorte regional)',t,'vínculos',x.nome,x.ref,x.url,cod=>reg(d.regiao_emprego,cod,k),'caged','caged_'+k));
       }
@@ -118,7 +128,7 @@
     const nomes=['rs_municipios','egot','azeite_setor','uva_municipio','rs_cadastur','meta','status_fontes','egot_alimentos','egot_pam','egot_perfil','regiao_empresas','regiao_emprego'];
     const dados=Object.fromEntries(await Promise.all(nomes.map(async n=>[n,await carregar(n)])));
     statusFontes(dados.status_fontes);
-    if(!dados.rs_municipios) {id('egot-comparacao-aviso').textContent='Não foi possível carregar os municípios. Tente atualizar a página.';return;}
+    if(!dados.rs_municipios || !Object.keys(dados.rs_municipios).length) {id('egot-comparacao-aviso').textContent='Não foi possível carregar os municípios. Tente atualizar a página.';const aviso=id('cat-status');if(aviso)aviso.textContent='Catálogo indisponível: lista de municípios não carregou. Tente atualizar a página.';return;}
     const municipios=dados.rs_municipios, codigos=Object.keys(municipios).sort((a,b)=>municipios[a].localeCompare(municipios[b],'pt-BR'));
     const inputs=['egot-mun-a','egot-mun-b','egot-mun-c'].map(id);
     const defaults=['4301602','4304358','4317103'];
@@ -169,7 +179,7 @@
       }
       id('egot-corpo').replaceChildren(...rows);
       const duplicou=inputs.filter(s=>s.value).length!==cs.length;
-      id('egot-comparacao-aviso').textContent=cs.length+' município(s) selecionado(s) · '+it.length+' indicadores. '+(duplicou?'Seleções repetidas foram consolidadas. ':'')+'— indica ausência de valor disponível, não produção zero. Períodos e definições podem variar entre fontes.';
+      id('egot-comparacao-aviso').textContent=cs.length+' município(s) selecionado(s) · '+it.length+' indicadores. '+(duplicou?'Seleções repetidas foram consolidadas. ':'')+'— indica ausência de valor disponível, não produção zero. Períodos e definições podem variar entre fontes.'+(it.some(x=>cs.some(c=>x.ler(c).situacao==='Fonte indisponível'))?' Há fontes indisponíveis nesta consulta; os indicadores foram preservados.':'');
       botao.disabled=cs.length===0;const anterior=gsel.selectedOptions[0]?.textContent;gsel.replaceChildren(...it.map((x,i)=>new Option(x.nome+' ('+x.unidade+')',String(i))));const ix=it.findIndex(x=>x.nome+' ('+x.unidade+')'===anterior);gsel.value=String(ix>=0?ix:0);gsel.disabled=!it.length;grafico();
     }
     inputs.forEach(s=>s.addEventListener('change',desenhar));filtro.addEventListener('change',desenhar);anoPpm.addEventListener('change',()=>{items=indicadores(dados,anoPpm.value,anoPam.value);desenhar()});anoPam.addEventListener('change',()=>{items=indicadores(dados,anoPpm.value,anoPam.value);desenhar()});

@@ -141,3 +141,41 @@ test('identificadores explícitos não dependem do título e recorte concorda co
  assert.equal(catalogo.construir(d,items).indicadores[0].id,'oliva_area_plantada');
  const {execFileSync}=require('node:child_process');const expected=JSON.parse(execFileSync('python3',['-c','import json,sys;sys.path.insert(0,"coleta");import regiao;print(json.dumps([x[0] for x in regiao.M]))'],{cwd:path.join(__dirname,'..'),encoding:'utf8'}));assert.deepEqual(catalogo.REGIAO,expected);
 });
+test('R1: falha de qualquer base opcional preserva os 38 IDs e anula métricas',()=>{
+ const d=completo(), ids=egot.indicadores(d).map(x=>x.id);
+ for(const [base,quantidade] of [['egot_alimentos',6],['egot_pam',12],['egot_perfil',2],['regiao_empresas',2],['regiao_emprego',4]]){
+  const falha={...d,[base]:null},items=egot.indicadores(falha);
+  assert.deepEqual(items.map(x=>x.id),ids);
+  const c=catalogo.construir(falha,items);
+  assert.ok(c.bases_indisponiveis.includes(base));
+  const ausentes=catalogo.filtrar(c.indicadores,'','','indisponivel');
+  assert.equal(ausentes.length,quantidade);
+  for(const x of ausentes){
+   assert.equal(x.cobertura_percentual,null);
+   assert.equal(x.municipios_disponiveis,null);
+   assert.equal(x.municipios_sem_valor,null);
+   assert.equal(x.zeros_observados,null);
+   assert.equal(x.coletado_em,null);
+   assert.equal(x.situacoes['Fonte indisponível'],x.municipios_esperados);
+   assert.equal(items.find(i=>i.id===x.id).ler('4301602').situacao,'Fonte indisponível');
+  }
+ }
+ const bases=['egot_alimentos','egot_pam','egot_perfil','regiao_empresas','regiao_emprego'];
+ const todas={...d,...Object.fromEntries(bases.map(k=>[k,null]))};
+ const c=catalogo.construir(todas,egot.indicadores(todas));
+ assert.equal(c.indicadores.length,38);
+ assert.equal(catalogo.filtrar(c.indicadores,'','','indisponivel').length,26);
+});
+test('R1: esquema fixo preserva indicador mesmo se metadado individual desaparecer',()=>{
+ const d=completo();delete d.egot_alimentos.indicadores.melq;
+ const c=catalogo.construir(d,egot.indicadores(d));
+ assert.equal(c.indicadores.length,38);
+ assert.equal(c.indicadores.find(x=>x.id==='ppm_melq').base_indisponivel,true);
+ assert.ok(c.bases_indisponiveis.includes('egot_alimentos'));
+});
+test('R2: zero explícito de base esparsa é contado sem calcular cobertura',()=>{
+ const d=completo();d.rs_cadastur['4301602'].restaurantes=0;
+ const r=catalogo.construir(d,egot.indicadores(d)).indicadores.find(x=>x.id==='cad_restaurantes');
+ assert.ok(r.zeros_observados>=1);
+ assert.equal(r.cobertura_percentual,null);
+});

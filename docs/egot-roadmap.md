@@ -46,7 +46,7 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 - Ficha para cada indicador da comparação municipal: unidade, grupo, escopo, fonte, referência, periodicidade e datas registradas, distinção entre monitoramento e publicação.
 - Cobertura: contagem de valores numéricos, zeros explícitos, ausências e estados da fonte. A cobertura não é medida de qualidade turística. Os 6 indicadores de ACTs têm denominador regional de 22 municípios, os demais usam a lista estadual de 497 municípios. A lista regional é fixada pelos códigos IBGE do painel já existente.
 - Filtros de grupo, nome e lacunas (data de publicação, data de coleta, cobertura, falha de coleta); o catálogo usa os períodos mais recentes, independentemente da seleção anual na comparação.
-- Exportação JSON integral do catálogo com versão de esquema e chaves de indicador derivadas dos nomes. Não representa uma API de dados brutos; títulos não devem ser renomeados sem considerar compatibilidade.
+- Exportação JSON integral do catálogo com versão de esquema e identificadores explícitos e estáveis, independentes dos nomes. Não representa uma API de dados brutos; preserve os IDs em revisões dos títulos.
 - Datas sem comprovação ficam nulas, não são preenchidas com a data de execução. Não há garantia de divulgação em calendário fixo quando a fonte não declara.
 - Não modifica os coletores, o Wix ou a correção experimental da ANTT. Próximas tarefas: validar datas oficiais de publicação, documentar licenças por base, ampliar séries e indicadores; avaliar backup e portabilidade tecnológica antes de criar serviços comerciais.
 
@@ -56,3 +56,10 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 - B3: falha de carregamento é explicitamente identificada por base e métricas numéricas de disponibilidade ficam nulas, nunca 0%. Monitor ausente, execução ignorada e cancelada são estados separados.
 - IDs explícitos, esquema JSON 2 com autoria, data de geração e condições de uso; busca por termos, notas específicas e identificação dos fluxos acumulados no ano. CI também roda em PR para main; testes de regressão do recorte e de indisponibilidade. Sem mudança nos coletores ou produção.
 - Pendentes: datas oficiais verificadas com evidência, links específicos do Cadastur, revisão dos coletores históricos, documentação de licenças, proteção de branch (requer decisão do titular), revisão restante de UX e arquitetura.
+
+## Segunda revisão cruzada — robustez antes de publicar
+- R1: os 38 indicadores permanecem no catálogo e na comparação mesmo se arquivos de dados não carregarem; métricas indisponíveis são nulas. Sem lista municipal, há aviso explícito e a comparação não é habilitada.
+- R2: fichas das bases esparsas informam zeros observados sem calcular cobertura enganosa.
+- R3: CI de validação inclui alterações nos coletores históricos e monitor, sem modificar a rotina de publicação.
+- R4: documentação alinhada com os IDs estáveis do esquema 2.
+- R5: aprofundar definições e evidências de publicação e licenciamento em etapa posterior.

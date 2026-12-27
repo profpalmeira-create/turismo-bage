@@ -37,6 +37,7 @@
       }
       const m=x.monitor_id,f=m?d.status_fontes?.fontes?.find(v=>v.id===m):null;
       const baseIndisponivel=!d[bases[x.chave_fonte]]||!!situacoes['Fonte indisponível'];
+      if(baseIndisponivel&&!indisponiveis.includes(bases[x.chave_fonte]))indisponiveis.push(bases[x.chave_fonte]);
       const modo=baseIndisponivel?'indisponivel':esparsas.has(x.chave_fonte)?'registros_sem_cobertura':(!regional&&municipios.length!==497)?'recorte_incompleto':'cobertura_numerica';
       rows.push({id:x.id,nome:x.nome,grupo:x.grupo,unidade:x.unidade,
         fonte:x.fonte,url:x.url,ref:x.ref,periodicidade:x.periodicidade,
@@ -74,7 +75,7 @@
     let page=0; const pageSize=9;
     function render(){
       const visible=filtrar(rows,search.value,group.value,gap.value);
-      by('cat-status').textContent=visible.length+' de '+rows.length+' fichas apresentadas.'+(cat.bases_indisponiveis.length?' Catálogo parcial — indisponíveis: '+cat.bases_indisponiveis.map(k=>nomesBases[k]).join(', ')+'.':'')+(cat.municipios_rs!==497?' Lista municipal incompleta: cobertura estadual requer revisão.':'')+(!cat.monitor_disponivel?' Monitoramento indisponível; não é possível verificar falhas de coleta.':'');
+      by('cat-status').textContent=visible.length+' de '+rows.length+' fichas apresentadas.'+(cat.bases_indisponiveis.length?' Dados de fontes indisponíveis (fichas preservadas): '+cat.bases_indisponiveis.map(k=>nomesBases[k]).join(', ')+'.':'')+(cat.municipios_rs!==497?' Lista municipal incompleta: cobertura estadual requer revisão.':'')+(!cat.monitor_disponivel?' Monitoramento indisponível; não é possível verificar falhas de coleta.':'');
       const pages=Math.max(1,Math.ceil(visible.length/pageSize));page=Math.min(page,pages-1);
       by('cat-pagina').textContent='Página '+(page+1)+' de '+pages;by('cat-anterior').disabled=page===0;by('cat-proxima').disabled=page>=pages-1;
       list.replaceChildren(...visible.slice(page*pageSize,(page+1)*pageSize).map(x=>{
@@ -82,7 +83,7 @@
         const link=node('a',x.fonte);link.href=x.url;
         const src=node('p',null,'cat-source');src.append(link,doc.createTextNode(' · '+root.EGOTProveniencia.detalhes(x)));
         const cov=node('p',x.base_indisponivel?'Base indisponível nesta consulta. Cobertura não calculada.':
-          x.modo_disponibilidade==='registros_sem_cobertura'?x.municipios_disponiveis+' municípios com valor registrado de '+x.municipios_esperados+'. A base não distingue ausência de ocorrência de ausência de informação; cobertura não calculável.':
+          x.modo_disponibilidade==='registros_sem_cobertura'?x.municipios_disponiveis+' municípios com valor registrado de '+x.municipios_esperados+'. '+x.zeros_observados+' zeros observados. A base não distingue ausência de ocorrência de ausência de informação; cobertura não calculável.':
           x.modo_disponibilidade==='recorte_incompleto'?'Lista municipal incompleta; cobertura não calculada.':x.municipios_disponiveis+'/'+x.municipios_esperados+' municípios com valor numérico ('+(x.cobertura_percentual===null?'n/d':fmt.format(x.cobertura_percentual)+'%')+'). '+x.zeros_observados+' zeros observados; '+x.municipios_sem_valor+' sem valor.','cat-cov');
         const meter=node('progress');meter.max=Math.max(1,x.municipios_esperados);meter.value=x.municipios_disponiveis;meter.setAttribute('aria-label','Cobertura de '+x.nome);
         const estados={success:'última execução bem-sucedida (não comprova novo download)',failure:'falha na última execução; dado anterior pode estar preservado',skipped:'execução ignorada',cancelled:'execução cancelada'};

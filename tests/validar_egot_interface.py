@@ -88,6 +88,27 @@ def main():
             assert falha.locator("#cat-lista progress").count()==0
             assert "Cobertura não calculada" in falha.locator("#cat-lista").inner_text()
             falha.close()
+            parcial=browser.new_page()
+            parcial.route("**/data/egot_alimentos.json*",lambda route:route.abort())
+            parcial.route("**/data/regiao_emprego.json*",lambda route:route.abort())
+            parcial.goto(url)
+            parcial.wait_for_function("document.querySelector('#cat-total').textContent==='38'")
+            assert parcial.locator("#egot-corpo tr").count()==38
+            assert "PPM" in parcial.locator("#cat-status").inner_text()
+            assert "Emprego regional" in parcial.locator("#cat-status").inner_text()
+            parcial.locator("#cat-lacuna").select_option("indisponivel")
+            assert "10 de 38" in parcial.locator("#cat-status").inner_text()
+            parcial.locator("#egot-grupo").select_option("Produção alimentar (PPM)")
+            assert parcial.locator("#egot-corpo tr").count()==6
+            assert "Fonte indisponível" in parcial.locator("#egot-corpo").inner_text()
+            parcial.close()
+            sem_municipios=browser.new_page()
+            sem_municipios.route("**/data/rs_municipios.json*",lambda route:route.abort())
+            sem_municipios.goto(url)
+            sem_municipios.wait_for_function("document.querySelector('#cat-status').textContent.includes('Catálogo indisponível')")
+            assert sem_municipios.locator("#egot-mun-a").is_disabled()
+            assert sem_municipios.locator("#cat-exportar").is_disabled()
+            sem_municipios.close()
             assert not errors,errors
             browser.close()
         print("Interface EGOT desktop/mobile: 38 indicadores, seleção anual, exportação e fontes OK")
