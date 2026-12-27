@@ -179,3 +179,31 @@ test('R2: zero explícito de base esparsa é contado sem calcular cobertura',()=
  assert.ok(r.zeros_observados>=1);
  assert.equal(r.cobertura_percentual,null);
 });
+test('O1: nomes, unidades e IDs fixos concordam com os metadados das bases PPM, PAM e perfil',()=>{
+ const d=completo(),items=egot.indicadores(d);
+ for(const [base,prefixo,quantidade] of [['egot_alimentos','ppm_',6],['egot_pam','pam_',12],['egot_perfil','perfil_',2]]){
+  const esperado=Object.entries(d[base].indicadores).map(([k,x])=>[prefixo+k,x.nome,x.unidade]);
+  assert.equal(esperado.length,quantidade,base);
+  const grupo=base==='egot_alimentos'?'Produção alimentar (PPM)':base==='egot_pam'?'Culturas agrícolas (PAM)':'Perfil econômico e demográfico';
+  const atual=items.filter(x=>x.grupo===grupo).map(x=>[x.id,x.nome,x.unidade]);
+  assert.deepEqual(atual.sort((a,b)=>a[0].localeCompare(b[0])),esperado.sort((a,b)=>a[0].localeCompare(b[0])),base);
+ }
+});
+test('O2: listas regionais vazias preservam IDs, mas são bases indisponíveis, não cobertura zero',()=>{
+ const d=completo(),ids=egot.indicadores(d).map(x=>x.id);
+ for(const [bases,total] of [[['regiao_empresas'],2],[['regiao_emprego'],4],[['regiao_empresas','regiao_emprego'],6]]){
+  const falha={...d,...Object.fromEntries(bases.map(k=>[k,[]]))};
+  const items=egot.indicadores(falha), c=catalogo.construir(falha,items);
+  assert.deepEqual(items.map(x=>x.id),ids);
+  assert.deepEqual(c.bases_indisponiveis,bases);
+  const ausentes=catalogo.filtrar(c.indicadores,'','','indisponivel');
+  assert.equal(ausentes.length,total);
+  for(const x of ausentes){
+   assert.equal(x.modo_disponibilidade,'indisponivel');
+   assert.equal(x.municipios_esperados,22);
+   for(const campo of ['cobertura_percentual','municipios_disponiveis','municipios_sem_valor','zeros_observados'])assert.equal(x[campo],null,campo);
+   assert.equal(x.situacoes['Fonte indisponível'],22);
+   assert.deepEqual(items.find(i=>i.id===x.id).ler('4301602'),{valor:null,situacao:'Fonte indisponível'});
+  }
+ }
+});

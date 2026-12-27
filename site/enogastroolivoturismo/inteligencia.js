@@ -79,7 +79,7 @@
       items.push(item('Perfil econômico e demográfico',nome,unidade,x.nome,disponivel?info.referencia:null,x.url,cod=>resultado(disponivel,campo(disponivel,'series',cod,k)),k,'perfil_'+k));
     }
     const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
-    const reg=(src,cod,key)=>{const nome=norm(d.rs_municipios?.[cod]);const row=Array.isArray(src)&&nome?src.find(r=>norm(r.municipio)===nome):null;return resultado(Array.isArray(src)?src:null,row?.[key],'Fora do recorte de 22 municípios ou sem registro')};
+    const reg=(src,cod,key)=>{const base=Array.isArray(src)&&src.length?src:null;const nome=norm(d.rs_municipios?.[cod]);const row=base&&nome?base.find(r=>norm(r.municipio)===nome):null;return resultado(base,row?.[key],'Fora do recorte de 22 municípios ou sem registro')};
     if('regiao_empresas' in d) for(const [k,t] of [['ativas','Estabelecimentos ativos em ACTs'],['mei','MEI em ACTs']]){
       const x=cat.cnpj;items.push(item('Empresas e empregos turísticos (recorte regional)',t,'registros',x.nome,x.ref,x.url,cod=>reg(d.regiao_empresas,cod,k),'cnpj','cnpj_'+k));
     }
