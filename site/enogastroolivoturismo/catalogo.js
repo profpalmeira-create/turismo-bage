@@ -6,7 +6,48 @@
   const bases={cadastro:'azeite_setor',pam:'egot',uva:'uva_municipio',cad:'rs_cadastur',ppm:'egot_alimentos',pam1612:'egot_pam',pam1613:'egot_pam',pop:'egot_perfil',pib:'egot_perfil',cnpj:'regiao_empresas',caged:'regiao_emprego',rais:'regiao_emprego'};
   const esparsas=new Set(['cadastro','pam','uva','cad']);
   const nomesBases={rs_municipios:'Lista de municípios',egot:'PAM — olivais e vinhedos',azeite_setor:'Cadastro Olivícola',uva_municipio:'Sisdevin — processamento de uva',rs_cadastur:'Cadastur estadual',egot_alimentos:'PPM',egot_pam:'PAM — culturas agrícolas',egot_perfil:'Perfil municipal',regiao_empresas:'Empresas regionais',regiao_emprego:'Emprego regional',meta:'Referências das bases',status_fontes:'Monitoramento das fontes'};
-  const definicoes={oliva_area_plantada:'Área plantada com oliveiras, incluindo plantas jovens.',oliva_produtores:'Produtores identificados no Cadastro Olivícola.',pam_azeitona_area:'Área destinada à colheita de azeitonas.',pam_azeitona_quantidade:'Quantidade de azeitonas colhidas.',pam_uva_area:'Área destinada à colheita de uva.',pam_uva_quantidade:'Quantidade de uvas colhidas.',sisdevin_uva_total:'Uvas americanas, híbridas e viníferas processadas pelas vinícolas.',sisdevin_uva_vinifera:'Uvas viníferas processadas; subconjunto do total, não somar.',cad_restaurantes:'Registros de restaurantes, cafeterias e bares na base Cadastur.',cad_hospedagem:'Registros de meios de hospedagem na base Cadastur.',cad_leitos:'Leitos informados na base Cadastur; não é contagem de estabelecimentos nem capacidade total do município.',cad_guias:'Registros de guias de turismo.',cnpj_ativas:'Estabelecimentos ativos classificados em ACTs.',cnpj_mei:'Microempreendedores individuais em ACTs; subconjunto dos ativos, não somar.',caged_admissoes:'Admissões acumuladas no ano até o período indicado.',caged_desligamentos:'Desligamentos acumulados no ano até o período indicado.',caged_saldo:'Admissões menos desligamentos acumulados no ano até o período indicado.',rais_estoque:'Estoque de vínculos formais na referência anual da RAIS.'};
+  // Definições editoriais do catálogo, baseadas nos indicadores coletados.
+  // Não são transcrições de manuais das fontes nem estimativas do impacto turístico.
+  const definicoes={
+    oliva_area_plantada:'Área plantada com oliveiras, incluindo plantas jovens.',
+    oliva_produtores:'Produtores identificados no Cadastro Olivícola.',
+    pam_azeitona_area:'Área destinada à colheita de azeitonas.',
+    pam_azeitona_quantidade:'Quantidade de azeitonas colhidas.',
+    pam_uva_area:'Área destinada à colheita de uva.',
+    pam_uva_quantidade:'Quantidade de uvas colhidas.',
+    sisdevin_uva_total:'Uvas americanas, híbridas e viníferas processadas pelas vinícolas.',
+    sisdevin_uva_vinifera:'Uvas viníferas processadas; subconjunto do total, não somar.',
+    cad_restaurantes:'Registros de restaurantes, cafeterias e bares na base Cadastur.',
+    cad_hospedagem:'Registros de meios de hospedagem na base Cadastur.',
+    cad_leitos:'Leitos informados na base Cadastur; não é contagem de estabelecimentos nem capacidade total do município.',
+    cad_guias:'Registros de guias de turismo.',
+    ppm_leiteq:'Volume de leite produzido no município no ano de referência, expresso em milhares de litros (1 corresponde a 1.000 litros). Não mede venda de leite nem produção de derivados.',
+    ppm_leitev:'Valor monetário nominal atribuído à produção de leite do município no ano de referência, em milhares de reais. Não é lucro nem faturamento de laticínios.',
+    ppm_melq:'Quantidade de mel de abelha produzida no município no ano de referência, em quilogramas. Não mede número de colmeias nem volume comercializado.',
+    ppm_melv:'Valor monetário nominal atribuído à produção de mel de abelha do município no ano de referência, em milhares de reais. Não é lucro nem receita de experiências turísticas.',
+    ppm_ovosq:'Quantidade de ovos de galinha produzida no município no ano de referência, em milhares de dúzias (1 corresponde a 12.000 ovos). Não é o número de galinhas.',
+    ppm_ovosv:'Valor monetário nominal atribuído à produção de ovos de galinha do município no ano de referência, em milhares de reais. Não é o valor das vendas do comércio varejista.',
+    pam_2697q:'Quantidade de cebola produzida no município no ano de referência, em toneladas (lavoura temporária). Não representa área colhida nem consumo local.',
+    pam_2697v:'Valor monetário nominal atribuído à produção municipal de cebola no ano de referência, em milhares de reais. Não é faturamento do comércio de cebola.',
+    pam_2708q:'Quantidade de mandioca produzida no município no ano de referência, em toneladas (lavoura temporária). Não mede a produção de farinha ou outros derivados.',
+    pam_2708v:'Valor monetário nominal atribuído à produção municipal de mandioca no ano de referência, em milhares de reais. Não inclui uma estimativa do faturamento de derivados.',
+    pam_2715q:'Quantidade de tomate produzida no município no ano de referência, em toneladas (lavoura temporária). Não mede produtos industrializados de tomate.',
+    pam_2715v:'Valor monetário nominal atribuído à produção municipal de tomate no ano de referência, em milhares de reais. Não é receita do processamento ou varejo.',
+    pam_2733q:'Quantidade de laranja produzida no município no ano de referência, em toneladas (lavoura permanente). Não mede litros de suco produzidos.',
+    pam_2733v:'Valor monetário nominal atribuído à produção municipal de laranja no ano de referência, em milhares de reais. Não é receita de sucos ou outros derivados.',
+    pam_2735q:'Quantidade de maçã produzida no município no ano de referência, em toneladas (lavoura permanente). Não mede a área dos pomares nem o volume comercializado.',
+    pam_2735v:'Valor monetário nominal atribuído à produção municipal de maçã no ano de referência, em milhares de reais. Não é receita de vendas no varejo.',
+    pam_2742q:'Quantidade de pêssego produzida no município no ano de referência, em toneladas (lavoura permanente). Não mede produção de conservas ou doces.',
+    pam_2742v:'Valor monetário nominal atribuído à produção municipal de pêssego no ano de referência, em milhares de reais. Não é faturamento da indústria de conservas.',
+    perfil_pop:'Estimativa do número de pessoas residentes no município na referência publicada pelo IBGE. Não corresponde ao fluxo de turistas ou à população temporariamente presente.',
+    perfil_pib:'Valor da produção econômica final no município no ano de referência, a preços correntes, expresso em milhares de reais. Abrange a economia municipal, não somente o turismo; não é PIB por habitante.',
+    cnpj_ativas:'Estabelecimentos ativos classificados em ACTs.',
+    cnpj_mei:'Microempreendedores individuais em ACTs; subconjunto dos ativos, não somar.',
+    caged_admissoes:'Admissões acumuladas no ano até o período indicado.',
+    caged_desligamentos:'Desligamentos acumulados no ano até o período indicado.',
+    caged_saldo:'Admissões menos desligamentos acumulados no ano até o período indicado.',
+    rais_estoque:'Estoque de vínculos formais na referência anual da RAIS.'
+  };
   const regio=new Set(['cnpj','caged','rais']);
   const slug=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   const notas={
@@ -47,7 +88,7 @@
         modo_disponibilidade:modo,base_indisponivel:baseIndisponivel,monitor_disponivel:Array.isArray(d.status_fontes?.fontes),
         municipios_disponiveis:baseIndisponivel?null:disponiveis,municipios_sem_valor:baseIndisponivel||modo==='registros_sem_cobertura'?null:escopo.length-disponiveis,zeros_observados:baseIndisponivel?null:zeros,
         cobertura_percentual:modo==='cobertura_numerica'&&escopo.length?100*disponiveis/escopo.length:null,
-        situacoes,definicao:definicoes[x.id]||x.nome+' ('+x.unidade+').',nota_metodologica:notas[x.chave_fonte]||'Consultar metodologia da fonte.'});
+        situacoes,definicao:definicoes[x.id]||'Definição ainda não documentada.',nota_metodologica:notas[x.chave_fonte]||'Consultar metodologia da fonte.'});
     }
     return {versao_esquema:2,gerado_em:new Date().toISOString(),autoria:'Eduardo Mauch Palmeira — Observatório EGOT',condicoes_uso:'https://github.com/profpalmeira-create/turismo-bage/blob/main/LICENSE',bases_indisponiveis:indisponiveis,monitor_disponivel:Array.isArray(d.status_fontes?.fontes),recorte_regional_codigos_ibge:[...REGIAO],municipios_rs:municipios.length,
       ultima_verificacao:d.status_fontes?.verificado_em??null,indicadores:rows};
