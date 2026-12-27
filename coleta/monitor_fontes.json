@@ -236,5 +236,74 @@
         "limite_meses": 4
       }
     ]
+  },
+  {
+    "id": "egot_ppm",
+    "nome": "IBGE • PPM (tabela 74)",
+    "indicadores": [
+      {
+        "id": "ppm",
+        "nome": "Produção alimentar",
+        "arquivo": "egot_alimentos",
+        "campo": "ate",
+        "tipo": "value",
+        "limite_meses": 30,
+        "campos_comparados": [
+          "anos",
+          "indicadores",
+          "series"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "egot_pam",
+    "nome": "IBGE • PAM (tabelas 1612 e 1613)",
+    "indicadores": [
+      {
+        "id": "pam_alimentos",
+        "nome": "Culturas agrícolas",
+        "arquivo": "egot_pam",
+        "campo": "ate",
+        "tipo": "value",
+        "limite_meses": 30,
+        "campos_comparados": [
+          "anos",
+          "indicadores",
+          "series",
+          "cobertura"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "egot_perfil",
+    "nome": "IBGE • Perfil municipal RS",
+    "indicadores": [
+      {
+        "id": "pop_rs",
+        "nome": "População estimada (RS)",
+        "arquivo": "egot_perfil",
+        "campo": "indicadores.pop.referencia",
+        "tipo": "value",
+        "limite_meses": 24,
+        "campos_comparados": [
+          "indicadores",
+          "series"
+        ]
+      },
+      {
+        "id": "pib_rs",
+        "nome": "PIB municipal (RS)",
+        "arquivo": "egot_perfil",
+        "campo": "indicadores.pib.referencia",
+        "tipo": "value",
+        "limite_meses": 36,
+        "campos_comparados": [
+          "indicadores",
+          "series"
+        ]
+      }
+    ]
   }
 ]

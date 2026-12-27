@@ -1,0 +1,62 @@
+"""Teste visual/funcional independente; requer Playwright e Chromium."""
+from functools import partial
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+from pathlib import Path
+from threading import Thread
+from playwright.sync_api import sync_playwright
+
+ROOT=Path(__file__).resolve().parents[1]
+class Handler(SimpleHTTPRequestHandler):
+    def log_message(self,*args): pass
+
+def main():
+    server=ThreadingHTTPServer(("127.0.0.1",0),partial(Handler,directory=str(ROOT/"site")))
+    Thread(target=server.serve_forever,daemon=True).start()
+    errors=[]
+    try:
+        with sync_playwright() as p:
+            browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
+            page=browser.new_page(viewport={"width":1440,"height":1000},accept_downloads=True)
+            page.on("pageerror",lambda e:errors.append(str(e)))
+            url=f"http://127.0.0.1:{server.server_port}/enogastroolivoturismo/"
+            page.goto(url);page.wait_for_function("document.querySelectorAll('#egot-corpo tr').length===38")
+            assert page.locator("#egot-mun-a option").count()==497
+            assert page.locator("#egot-cab th").count()==5
+            page.locator("#egot-grupo").select_option("Produção alimentar (PPM)")
+            assert page.locator("#egot-corpo tr").count()==6
+            data=page.locator("#egot-corpo").inner_text()
+            years=page.locator("#egot-ano-ppm option").all_text_contents()
+            assert len(years)==5
+            page.locator("#egot-ano-ppm").select_option(years[-1])
+            assert years[-1] in page.locator("#egot-corpo").inner_text()
+            assert data!=page.locator("#egot-corpo").inner_text()
+            page.locator("#egot-mun-c").select_option("")
+            assert page.locator("#egot-cab th").count()==4
+            with page.expect_download() as d:
+                page.locator("#egot-exportar").click()
+            assert d.value.suggested_filename=="egot-comparacao-municipal.csv"
+            csv=Path(d.value.path()).read_text(encoding="utf-8-sig")
+            assert len(csv.splitlines())==13 and "referencia" in csv and years[-1] in csv
+            page.locator(".egot-monitor summary").click()
+            assert page.locator("#egot-status li").count()>=4
+            assert page.locator("#egot-grafico-fonte a").count()==1
+            assert "Divulgação:" in page.locator("#egot-grafico-fonte").inner_text()
+            assert page.locator("#prov-g-li a").count()>=2
+            assert "Última coleta/consulta registrada:" in page.locator("#prov-g-li").inner_text()
+            page.locator("#egot-grupo").select_option("Culturas agrícolas (PAM)")
+            assert page.locator("#egot-corpo tr").count()==12
+            page.locator("#egot-ano-pam").select_option(page.locator("#egot-ano-pam option").last.get_attribute("value"))
+            assert page.locator("#egot-grafico-barras .egot-barra-linha").count()==2
+            page.evaluate("window.print=()=>{window.__egotPrint=true;window.dispatchEvent(new Event('afterprint'))}")
+            page.locator("#egot-imprimir").click()
+            assert page.evaluate("window.__egotPrint")
+            page.locator("#egot-grupo").select_option("")
+            assert page.locator("#egot-corpo tr").count()==38
+            page.set_viewport_size({"width":390,"height":844})
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),"Overflow horizontal da página"
+            assert page.locator("#egot-mun-a").is_visible()
+            assert not errors,errors
+            browser.close()
+        print("Interface EGOT desktop/mobile: 38 indicadores, seleção anual, exportação e fontes OK")
+    finally:server.shutdown()
+if __name__=="__main__":main()
