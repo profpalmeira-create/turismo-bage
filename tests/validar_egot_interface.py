@@ -1,5 +1,6 @@
 """Teste visual/funcional independente; requer Playwright e Chromium."""
 from functools import partial
+import os
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
 from threading import Thread
@@ -15,7 +16,7 @@ def main():
     errors=[]
     try:
         with sync_playwright() as p:
-            browser=p.chromium.launch(headless=True,args=["--no-sandbox"])
+            browser=p.chromium.launch(headless=True,args=["--no-sandbox"],executable_path=os.environ.get("EGOT_CHROMIUM_EXECUTABLE"))
             page=browser.new_page(viewport={"width":1440,"height":1000},accept_downloads=True)
             page.on("pageerror",lambda e:errors.append(str(e)))
             url=f"http://127.0.0.1:{server.server_port}/enogastroolivoturismo/"
@@ -52,6 +53,25 @@ def main():
             assert page.evaluate("window.__egotPrint")
             page.locator("#egot-grupo").select_option("")
             assert page.locator("#egot-corpo tr").count()==38
+            assert page.locator("#cat-lista article").count()==9
+            page.locator("#cat-proxima").click()
+            assert "Página 2 de 5" in page.locator("#cat-pagina").inner_text()
+            assert page.locator("#cat-total").inner_text()=="38"
+            assert page.locator("#cat-escopo").inner_text()=="32 / 6"
+            page.locator("#cat-busca").fill("mel")
+            assert page.locator("#cat-lista article").count()==2
+            assert "Divulgação: Anual" in page.locator("#cat-lista").inner_text()
+            page.locator("#cat-busca").fill("")
+            page.locator("#cat-grupo").select_option("Empresas e empregos turísticos (recorte regional)")
+            assert page.locator("#cat-lista article").count()==6
+            assert "22 municípios" in page.locator("#cat-lista").inner_text()
+            page.locator("#cat-grupo").select_option("")
+            with page.expect_download() as d:
+                page.locator("#cat-exportar").click()
+            import json
+            catalogo=json.loads(Path(d.value.path()).read_text())
+            assert len(catalogo["indicadores"])==38
+            assert len(catalogo["recorte_regional_codigos_ibge"])==22
             page.set_viewport_size({"width":390,"height":844})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),"Overflow horizontal da página"
             assert page.locator("#egot-mun-a").is_visible()

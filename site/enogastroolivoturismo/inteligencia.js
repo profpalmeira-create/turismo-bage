@@ -25,7 +25,7 @@
     const cadastro='SEAPI-RS · Cadastro Olivícola', linkCadastro=a?.fontes?.cadastro;
     const sis='SEAPI-RS · Sisdevin', linkSis=a?.fontes?.uva || 'https://www.agricultura.rs.gov.br/dados-uvas-vinhos';
     const cat=prov.catalogo(d);
-    const item=(grupo,nome,unidade,fonte,ref,url,ler,key)=>{const x=cat[key|| (fonte===fontePAM?'pam':fonte===fonteCad?'cad':fonte===cadastro?'cadastro':'uva')];return {grupo,nome,unidade,fonte,ref:ref||'n/d',url:url||x?.url,periodicidade:x?.periodicidade||'Não informada',coletado_em:x?.coletado_em||null,publicado_em:x?.publicado_em||null,ler};};
+    const item=(grupo,nome,unidade,fonte,ref,url,ler,key)=>{const chave_fonte=key|| (fonte===fontePAM?'pam':fonte===fonteCad?'cad':fonte===cadastro?'cadastro':'uva');const x=cat[chave_fonte];return {chave_fonte,grupo,nome,unidade,fonte,ref:ref||'n/d',url:url||x?.url,periodicidade:x?.periodicidade||'Não informada',coletado_em:x?.coletado_em||null,publicado_em:x?.publicado_em||null,ler};};
     const items = [
       item('Olivoturismo','Área plantada de olivais','ha',cadastro,'2022',linkCadastro,cod=>resultado(a,campo(a,'cadastro',cod,'ha'))),
       item('Olivoturismo','Produtores de oliva','produtores',cadastro,'2022',linkCadastro,cod=>resultado(a,campo(a,'cadastro',cod,'prod'))),
@@ -131,7 +131,7 @@
     if(ppm?.anos?.length){[...ppm.anos].reverse().forEach(a=>anoPpm.append(new Option(a,a)));anoPpm.value=ppm.ate;anoPpm.disabled=false;}else{anoPpm.append(new Option('Indisponível',''));}
     const anoPam=id('egot-ano-pam'),pam=dados.egot_pam;
     if(pam?.anos?.length){[...pam.anos].reverse().forEach(a=>anoPam.append(new Option(a,a)));anoPam.value=pam.ate;anoPam.disabled=false;}else anoPam.append(new Option('Indisponível',''));
-    let items=indicadores(dados,anoPpm.value,anoPam.value); const filtro=id('egot-grupo'), botao=id('egot-exportar');
+    let items=indicadores(dados,anoPpm.value,anoPam.value); try{root.EGOTCatalogo?.montar(dados,items)}catch{const aviso=id("cat-status");if(aviso)aviso.textContent="Catálogo temporariamente indisponível; a comparação continua disponível."} const filtro=id('egot-grupo'), botao=id('egot-exportar');
     const grupos=[...new Set(items.map(x=>x.grupo))];
     grupos.forEach(g=>filtro.append(new Option(g,g)));
     filtro.disabled=false;

@@ -41,3 +41,11 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 - Relatório imprimível/CSV e comparação visual com leitura descritiva, não ranking de qualidade.
 - Proposta de serviços: `docs/egot-servicos.md`; colaboração: `CLAUDE.md`. A estrutura comercial precisa de validação antes da oferta paga. Não há assinatura ativa.
 - Novos passos do workflow de atualização são independentes; em caso de erro, preservam arquivos anteriores. O monitor compara conteúdo e não apenas timestamp.
+
+## Quarta entrega — EGOT 3.0: catálogo e qualidade (proposta em teste)
+- Ficha para cada indicador da comparação municipal: unidade, grupo, escopo, fonte, referência, periodicidade e datas registradas, distinção entre monitoramento e publicação.
+- Cobertura: contagem de valores numéricos, zeros explícitos, ausências e estados da fonte. A cobertura não é medida de qualidade turística. Os 6 indicadores de ACTs têm denominador regional de 22 municípios, os demais usam a lista estadual de 497 municípios. A lista regional é fixada pelos códigos IBGE do painel já existente.
+- Filtros de grupo, nome e lacunas (data de publicação, data de coleta, cobertura, falha de coleta); o catálogo usa os períodos mais recentes, independentemente da seleção anual na comparação.
+- Exportação JSON integral do catálogo com versão de esquema e chaves de indicador derivadas dos nomes. Não representa uma API de dados brutos; títulos não devem ser renomeados sem considerar compatibilidade.
+- Datas sem comprovação ficam nulas, não são preenchidas com a data de execução. Não há garantia de divulgação em calendário fixo quando a fonte não declara.
+- Não modifica os coletores, o Wix ou a correção experimental da ANTT. Próximas tarefas: validar datas oficiais de publicação, documentar licenças por base, ampliar séries e indicadores; avaliar backup e portabilidade tecnológica antes de criar serviços comerciais.

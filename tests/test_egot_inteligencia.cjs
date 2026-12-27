@@ -77,3 +77,36 @@ test('metadados não inventam publicação de origem',()=>{
  assert.ok(p.detalhes(c.ppm).includes('Última publicação na origem: Não informada'));
  assert.equal(c.cad.periodicidade,'Trimestral (arquivos utilizados)');
 });
+const catalogo=require('../site/enogastroolivoturismo/catalogo.js');
+const completo=()=>({...dados,egot_alimentos:ler('egot_alimentos'),egot_pam:ler('egot_pam'),egot_perfil:ler('egot_perfil'),regiao_empresas:ler('regiao_empresas'),regiao_emprego:ler('regiao_emprego'),status_fontes:ler('status_fontes')});
+test('catálogo auditável: 38 identificadores únicos e recortes corretos',()=>{
+ const d=completo(),c=catalogo.construir(d,egot.indicadores(d));
+ assert.equal(c.indicadores.length,38);assert.equal(new Set(c.indicadores.map(i=>i.id)).size,38);
+ assert.equal(c.municipios_rs,497);assert.equal(c.recorte_regional_codigos_ibge.length,22);
+ for(const x of c.indicadores){
+   assert.equal(x.municipios_esperados,x.escopo.startsWith('Regional')?22:497);
+   assert.equal(x.municipios_disponiveis+x.municipios_sem_valor,x.municipios_esperados);
+   assert.ok(x.zeros_observados<=x.municipios_disponiveis);assert.ok(x.url&&x.ref&&x.periodicidade&&x.nota_metodologica);
+   assert.equal(Object.values(x.situacoes).reduce((a,b)=>a+b,0),x.municipios_esperados);
+ }
+ assert.equal(c.indicadores.filter(x=>x.escopo.startsWith('Regional')).length,6);
+ assert.equal(c.indicadores.find(x=>x.id==='populacao-residente-estimada').municipios_disponiveis,497);
+});
+test('cobertura distingue ausência de zero e não inventa data',()=>{
+ const d=completo(); const p=d.egot_alimentos;
+ p.series['4301602'].melq[4]=0;p.series['4304358'].melq[4]='X';p.series['4317103'].melq[4]=null;
+ const c=catalogo.construir(d,egot.indicadores(d));const m=c.indicadores.find(i=>i.id==='mel-de-abelha-quantidade-produzida');
+ assert.ok(m.zeros_observados>=1);assert.ok(m.situacoes['Dado inibido pelo IBGE']>=1);assert.ok(m.municipios_sem_valor>=2);
+ assert.equal(m.publicado_em,null);assert.equal(m.coletado_em,p.coletado_em);
+ assert.equal(catalogo.filtrar(c.indicadores,'mel','','').length,2);
+ assert.ok(catalogo.filtrar(c.indicadores,'','','publicacao').includes(m));
+});
+test('falha de fonte rastreável sem apagar valores preservados',()=>{
+ const d=completo();const f=d.status_fontes.fontes.find(x=>x.id==='cnpj');f.resultado_coleta='failure';
+ const c=catalogo.construir(d,egot.indicadores(d));const r=catalogo.filtrar(c.indicadores,'','','falha');
+ assert.equal(r.length,2);assert.ok(r.every(x=>x.municipios_disponiveis===22));
+});
+test('datas civis não retrocedem por fuso horário',()=>{
+ const p=require('../site/enogastroolivoturismo/proveniencia.js');
+ assert.equal(p.data('2026-12-27'),'27/12/2026');assert.equal(p.data('25/12/2026'),'25/12/2026');assert.equal(p.data(null),'Não informada');
+});

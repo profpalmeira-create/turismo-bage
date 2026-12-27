@@ -1,7 +1,7 @@
 name: Validar EGOT (sem publicação)
 on:
   push:
-    branches: [egot-2-inteligencia-territorial]
+    branches: [egot-2-inteligencia-territorial, egot-3-governanca]
     paths:
       - 'site/enogastroolivoturismo/**'
       - 'site/data/egot_*.json'

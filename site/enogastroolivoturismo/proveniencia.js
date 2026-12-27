@@ -1,7 +1,7 @@
 /* Catálogo de procedência. Referência, publicação na origem e coleta são eventos distintos. */
 (function(root){
   'use strict';
-  const data=(x)=>{if(!x)return 'Não informada';const d=new Date(x);return Number.isNaN(d.getTime())?String(x):d.toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'});};
+  const data=(x)=>{if(!x)return 'Não informada';if(/^\d{4}-\d{2}-\d{2}$/.test(String(x)))return String(x).split('-').reverse().join('/');if(/^\d{2}\/\d{2}\/\d{4}$/.test(String(x)))return String(x);const d=new Date(x);return Number.isNaN(d.getTime())?String(x):d.toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'});};
   function catalogo(d){
     const m=d.meta||{},a=d.azeite_setor||{},u=d.uva_municipio||{},w=d.vinho_vendas||{},ppm=d.egot_alimentos||{},pam=d.egot_pam||{},perfil=d.egot_perfil||{};
     const coleta=id=>d.status_fontes?.fontes?.find(f=>f.id===id)?.ultima_execucao_ok;
