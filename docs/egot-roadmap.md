@@ -42,7 +42,7 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 - Proposta de serviços: `docs/egot-servicos.md`; colaboração: `CLAUDE.md`. A estrutura comercial precisa de validação antes da oferta paga. Não há assinatura ativa.
 - Novos passos do workflow de atualização são independentes; em caso de erro, preservam arquivos anteriores. O monitor compara conteúdo e não apenas timestamp.
 
-## Quarta entrega — EGOT 3.0: catálogo e qualidade (proposta em teste)
+## Quarta entrega — EGOT 3.0: catálogo e qualidade (publicada em 27/12/2026)
 - Ficha para cada indicador da comparação municipal: unidade, grupo, escopo, fonte, referência, periodicidade e datas registradas, distinção entre monitoramento e publicação.
 - Cobertura: contagem de valores numéricos, zeros explícitos, ausências e estados da fonte. A cobertura não é medida de qualidade turística. Os 6 indicadores de ACTs têm denominador regional de 22 municípios, os demais usam a lista estadual de 497 municípios. A lista regional é fixada pelos códigos IBGE do painel já existente.
 - Filtros de grupo, nome e lacunas (data de publicação, data de coleta, cobertura, falha de coleta); o catálogo usa os períodos mais recentes, independentemente da seleção anual na comparação.
@@ -63,3 +63,25 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 - R3: CI de validação inclui alterações nos coletores históricos e monitor, sem modificar a rotina de publicação.
 - R4: documentação alinhada com os IDs estáveis do esquema 2.
 - R5: aprofundar definições e evidências de publicação e licenciamento em etapa posterior.
+
+## Terceira e quarta revisões — ajustes finais e publicação do EGOT 3.0
+- O1: teste automatizado confere se IDs, nomes e unidades fixos no código dos 20 indicadores de PPM, PAM (culturas agrícolas) e perfil coincidem com os metadados dos JSON.
+- O2: lista regional vazia (`[]`) em empresas ou emprego é tratada como base indisponível, com fichas preservadas e métricas nulas, nunca como cobertura de 0%.
+- O3: descrição do PR #4 atualizada com testes, CI e pareceres.
+- Integração autorizada pelo titular e executada em 27/12/2026 (commit revisado `b19dc58`, merge `3d0db55`). Publicação concluída na [execução 52155369137](https://github.com/profpalmeira-create/turismo-bage/actions/runs/52155369137).
+- Conferência após a publicação: página com 38 de 38 fichas, em computador e celular; 14 arquivos publicados idênticos aos da `main`; 33 testes aprovados com os dados novos. Em PPM, PAM (culturas agrícolas) e perfil, a coleta atualizou apenas a data. Os valores não foram conferidos contra as fontes oficiais.
+- Limitação conhecida: a execução terminou com alerta porque o portal da ANTT recusou a conexão nas quatro tentativas. A publicação foi concluída e os últimos dados da ANTT foram mantidos.
+
+### Proposta para decisão do titular — conferir nomes e unidades na coleta agendada (não implementada)
+- Problema: `atualiza.yml` não executa os testes. Se um coletor mudar nome ou unidade, a divergência com o código só aparece na próxima execução da CI, depois de publicada.
+- Proposta: após as coletas e antes de gravar os dados, comparar os metadados de PPM, PAM (culturas agrícolas) e perfil com o contrato do código. Em caso de divergência, manter o arquivo anterior somente da base afetada, registrar a falha no monitor e publicar o restante.
+- Alternativa mais simples: executar a mesma conferência e apenas emitir alerta, sem impedir a publicação.
+- As duas opções alteram a rotina de produção. Exigem PR próprio, teste e aprovação do titular.
+
+### Pendências, em PRs separados
+1. Definições dos indicadores (R5).
+2. Links do Cadastur para os conjuntos de dados utilizados.
+3. Datas oficiais de publicação e licenças por base, sempre com link da evidência; sem comprovação, manter "Não informada".
+4. Tamanho da seção do catálogo no celular.
+5. Investigação da conexão com o portal da ANTT, sem alterar a correção experimental antes de validação.
+6. Proteção da branch `main`, preservando a gravação automática dos dados pela rotina (decisão do titular).
