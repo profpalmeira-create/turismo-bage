@@ -38,3 +38,24 @@ test('exportação CSV contém fonte, referência, unidade e estado da ausência
  assert.ok(out.includes('"referencia"'));assert.ok(out.includes('"situacao"'));
  assert.ok(out.includes('Bagé'));assert.ok(out.includes('Candiota'));
 });
+test('PPM acrescenta seis indicadores, seleção anual e fonte',()=>{
+ const ppm=ler('egot_alimentos');
+ const items=egot.indicadores({...dados,egot_alimentos:ppm},'2021');
+ assert.equal(items.length,18);
+ const q=items.find(x=>x.nome==='Mel de abelha — quantidade produzida');
+ assert.equal(q.ref,'2021');assert.equal(q.unidade,'Quilogramas');
+ assert.equal(q.ler('4301602').valor,ppm.series['4301602'].melq[0]);
+ assert.equal(q.ler('9999999').valor,null);
+ const out=egot.exportar(dados.rs_municipios,['4301602'],items);
+ assert.equal(out.split('\r\n').length,19);
+ assert.ok(out.includes('Pesquisa da Pecuária Municipal (PPM)'));
+});
+test('PPM mantém estados de ausência sem produzir zeros falsos',()=>{
+ const p=ler('egot_alimentos');
+ p.series['4301602'].melq[0]='X';
+ let q=egot.indicadores({...dados,egot_alimentos:p},p.anos[0]).find(x=>x.nome==='Mel de abelha — quantidade produzida');
+ assert.deepEqual(q.ler('4301602'),{valor:null,situacao:'Dado inibido pelo IBGE'});
+ p.series['4301602'].melq[0]='..';assert.equal(q.ler('4301602').situacao,'Não se aplica');
+ p.series['4301602'].melq[0]='...';assert.equal(q.ler('4301602').situacao,'Dado não disponível');
+ p.series['4301602'].melq[0]=0;assert.deepEqual(q.ler('4301602'),{valor:0,situacao:'Disponível'});
+});

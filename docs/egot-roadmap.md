@@ -3,11 +3,17 @@
 Objetivo: organizar indicadores territoriais confiáveis, comparáveis e úteis à tomada de decisão, começando pelos 497 municípios do Rio Grande do Sul. A proposta é independente, de autoria de Eduardo Mauch Palmeira, e utiliza bases públicas com indicação de procedência. Não se trata de um sistema oficial.
 
 ## Entrega inicial: comparação territorial
-- Seleção de até três municípios, filtro temático e tabela com 12 indicadores.
+- Seleção de até três municípios, filtro temático e tabela com 18 indicadores, incluindo seis da produção alimentar.
 - Exportação CSV com código IBGE, unidade, valor, situação, fonte, referência e endereço da fonte.
 - Informação ausente é distinta de zero observado; a fonte pode estar indisponível.
 - Status de coleta mostra o último registro da rotina, não a data de publicação da fonte.
 - Preservação dos painéis e rotinas existentes.
+
+## Segunda entrega experimental — produção alimentar
+- PPM/IBGE tabela 74: leite, mel de abelha e ovos de galinha (quantidade e valor nominal, cinco anos).
+- Cobertura dos 497 municípios e total estadual; verificação de símbolos, unidades, duplicidade, completude e consistência com os agregados.
+- A coleta experimental é executável com `python coleta/egot_alimentos.py --output site/data/egot_alimentos.json`; ainda não integra o agendamento de produção.
+- Comparação por ano PPM, distinta das referências das demais bases.
 
 ## Próximas entregas (propostas, não disponíveis ainda)
 1. Catálogo de indicadores com documentação de definição, universo, unidade, data de referência e periodicidade, revisão e licenciamento.
@@ -25,4 +31,4 @@ Objetivo: organizar indicadores territoriais confiáveis, comparáveis e úteis 
 - Não publicar material privado ou de terceiros sem autorização. O desenvolvimento deve preservar a coleta e a publicação já existentes; novas integrações precisam de teste próprio antes de chegar à versão principal.
 
 ## Validação técnica inicial
-Execute `node --test tests/test_egot_inteligencia.cjs`.
+Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest discover -s tests -p test_egot_alimentos.py`. A validação no navegador requer Playwright e Chromium; o workflow de testes não publica o site.

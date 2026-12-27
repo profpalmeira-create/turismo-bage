@@ -10,7 +10,7 @@
   };
   const csvCell = v => '"' + String(v ?? '').replace(/"/g,'""') + '"';
   const csv = rows => '\uFEFF' + rows.map(r => r.map(csvCell).join(';')).join('\r\n');
-  function indicadores(d) {
+  function indicadores(d, anoPpm) {
     const {egot:e,azeite_setor:a,uva_municipio:u,rs_cadastur:c,meta:m} = d;
     const i = e?.anos?.length - 1;
     const pam = (cod,p,k) => resultado(e, campo(e,'series',cod,p,k,i),'Não disponível na série');
@@ -24,7 +24,7 @@
     const cadastro='SEAPI-RS · Cadastro Olivícola', linkCadastro=a?.fontes?.cadastro;
     const sis='SEAPI-RS · Sisdevin', linkSis=a?.fontes?.uva || 'https://www.agricultura.rs.gov.br/dados-uvas-vinhos';
     const item=(grupo,nome,unidade,fonte,ref,url,ler)=>({grupo,nome,unidade,fonte,ref:ref||'n/d',url,ler});
-    return [
+    const items = [
       item('Olivoturismo','Área plantada de olivais','ha',cadastro,'2022',linkCadastro,cod=>resultado(a,campo(a,'cadastro',cod,'ha'))),
       item('Olivoturismo','Produtores de oliva','produtores',cadastro,'2022',linkCadastro,cod=>resultado(a,campo(a,'cadastro',cod,'prod'))),
       item('Olivoturismo','Área destinada à colheita de azeitona','ha',fontePAM,e?.ate,linkPAM,cod=>pam(cod,'azeitona','area')),
@@ -38,6 +38,18 @@
       item('Gastronomia e serviços','Leitos informados','leitos',fonteCad,m?.cadastur_rs,linkCad,cod=>cad(cod,'leitos')),
       item('Gastronomia e serviços','Guias de turismo cadastrados','registros',fonteCad,m?.cadastur_rs,linkCad,cod=>cad(cod,'guias'))
     ];
+    const ppm=d.egot_alimentos;
+    if(ppm?.indicadores && Array.isArray(ppm.anos)){
+      const ano=ppm.anos.includes(anoPpm)?anoPpm:ppm.ate, j=ppm.anos.indexOf(ano);
+      for(const [k, info] of Object.entries(ppm.indicadores)){
+        items.push(item('Produção alimentar (PPM)',info.nome,info.unidade,ppm.fonte.nome,ano,ppm.fonte.url,cod=>{
+          const v=campo(ppm,'series',cod,k,j);
+          const situacao=v==='X'?'Dado inibido pelo IBGE':v==='..'?'Não se aplica':v==='...'?'Dado não disponível':'Sem registro na base';
+          return resultado(ppm,v,situacao);
+        }));
+      }
+    }
+    return items;
   }
   function exportar(municipios, codigos, items) {
     const linhas=[['codigo_ibge','municipio','grupo','indicador','unidade','valor','situacao','fonte','referencia','url_fonte']];
@@ -69,11 +81,11 @@
       const s=f.resultado_coleta==='success'?'Coleta executada':f.resultado_coleta==='failure'?'Falha na coleta; verificar último dado':'Coleta: '+(f.resultado_coleta||'n/d');
       li.append(node('span',s,'nota'));lista.append(li);
     }
-    const nota=node('p','O Cadastro Olivícola 2022 e o resumo municipal de uva processada não são atualizados por este monitor: consulte as referências exibidas em cada indicador.','nota');
+    const nota=node('p','O Cadastro Olivícola 2022, o resumo municipal de uva processada e a nova série PPM experimental não são atualizados por este monitor: consulte as referências exibidas em cada indicador.','nota');
     box.replaceChildren(p,lista,nota);
   }
   async function iniciar() {
-    const nomes=['rs_municipios','egot','azeite_setor','uva_municipio','rs_cadastur','meta','status_fontes'];
+    const nomes=['rs_municipios','egot','azeite_setor','uva_municipio','rs_cadastur','meta','status_fontes','egot_alimentos'];
     const dados=Object.fromEntries(await Promise.all(nomes.map(async n=>[n,await carregar(n)])));
     statusFontes(dados.status_fontes);
     if(!dados.rs_municipios) {id('egot-comparacao-aviso').textContent='Não foi possível carregar os municípios. Tente atualizar a página.';return;}
@@ -86,7 +98,9 @@
       inputs[j].value=municipios[defaults[j]]?defaults[j]:codigos[j]||'';
       inputs[j].disabled=false;
     }
-    const items=indicadores(dados), filtro=id('egot-grupo'), botao=id('egot-exportar');
+    const anoPpm=id('egot-ano-ppm'), ppm=dados.egot_alimentos;
+    if(ppm?.anos?.length){[...ppm.anos].reverse().forEach(a=>anoPpm.append(new Option(a,a)));anoPpm.value=ppm.ate;anoPpm.disabled=false;}else{anoPpm.append(new Option('Indisponível',''));}
+    let items=indicadores(dados,anoPpm.value); const filtro=id('egot-grupo'), botao=id('egot-exportar');
     const grupos=[...new Set(items.map(x=>x.grupo))];
     grupos.forEach(g=>filtro.append(new Option(g,g)));
     filtro.disabled=false;
@@ -107,7 +121,7 @@
       id('egot-comparacao-aviso').textContent=cs.length+' município(s) selecionado(s) · '+it.length+' indicadores. '+(duplicou?'Seleções repetidas foram consolidadas. ':'')+'— indica ausência de valor disponível, não produção zero. Períodos e definições podem variar entre fontes.';
       botao.disabled=cs.length===0;
     }
-    inputs.forEach(s=>s.addEventListener('change',desenhar));filtro.addEventListener('change',desenhar);
+    inputs.forEach(s=>s.addEventListener('change',desenhar));filtro.addEventListener('change',desenhar);anoPpm.addEventListener('change',()=>{items=indicadores(dados,anoPpm.value);desenhar()});
     botao.addEventListener('click',()=>{
       const b=new Blob([exportar(municipios,selecionados(),filtrados())],{type:'text/csv;charset=utf-8'});
       const url=URL.createObjectURL(b);const a=node('a');a.href=url;a.download='egot-comparacao-municipal.csv';doc.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
