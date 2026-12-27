@@ -1,4 +1,5 @@
 """Testes offline do catalogo ANTT; nao baixam nem publicam dados."""
+import datetime
 import json
 import pathlib
 import subprocess
@@ -47,6 +48,22 @@ class CatalogoANTT(unittest.TestCase):
             meta.assert_not_called()
         self.assertEqual(run.call_count,4)
         self.assertEqual([c.args[0] for c in sleep.call_args_list],[5,10,20])
+
+    @patch("antt.time.sleep")
+    @patch("antt.subprocess.run")
+    def test_conexao_recusada_informa_causa(self,run,sleep):
+        run.side_effect=subprocess.CalledProcessError(7,["curl"],stderr=b"curl: (7) Failed to connect")
+        with patch("builtins.print") as p, self.assertRaises(SystemExit):
+            antt.lista_recursos()
+        aviso=[c.args[0] for c in p.call_args_list if c.args[0].startswith("::warning")]
+        self.assertEqual(len(aviso),1); self.assertIn("curl: (7) Failed to connect",aviso[0])
+
+    def test_situacao(self):
+        with patch("antt.le",return_value={"meses":{"2026-11":{}}}):
+            self.assertIn("nenhum mes fechado em falta",antt.situacao(datetime.date(2026,12,27)))
+            self.assertIn("falta 2026-12",antt.situacao(datetime.date(2027,1,5)))
+        with patch("antt.le",return_value=None):
+            self.assertIn("nenhum)",antt.situacao(datetime.date(2027,1,5)))
 
 if __name__=="__main__":
     unittest.main()

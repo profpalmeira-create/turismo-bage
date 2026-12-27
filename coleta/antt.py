@@ -40,8 +40,15 @@ def processa(f):
             if k!="x" and (nome in grupos or nome=="Bagé"): O[nome][uf or "Exterior"]+=p
     ult=max(int(d) for d in dias); med=sum(dias.values())/ult; fim=[dias[f"{d:02d}"] for d in range(26,31)]
     return dict(licencas=len(g),parcial=sum(fim)/5<.45*med,c={k:dict(x) for k,x in C.items()},o={k:dict(x) for k,x in O.items()},descartadas=fora)
+def situacao(hoje):
+    """diz se a falha ja deixa algum mes fechado de fora, para o aviso nao assustar nem esconder atraso"""
+    ms=(le("fretamento_mes") or {}).get("meses",{}); a,m=(hoje.year,hoje.month-1) if hoje.month>1 else (hoje.year-1,12)
+    if f"{a}-{m:02d}" in ms: return f"nenhum mes fechado em falta (ultimo: {max(ms)})"
+    return f"falta {a}-{m:02d} (ultimo: {max(ms) if ms else 'nenhum'}); rodar coleta/antt.py fora do GitHub"
 def lista_recursos():
-    """Repete falhas de transporte, HTTP e respostas invalidas sem alterar dados locais."""
+    """Repete falhas de transporte, HTTP e respostas invalidas sem alterar dados locais.
+    Em dez/2026 o portal recusava a conexao das maquinas do GitHub (curl 7): repetir nao resolve esse caso, so as falhas passageiras."""
+    causa=""
     for tentativa in range(4):
         try:
             resposta=subprocess.run(
@@ -56,8 +63,11 @@ def lista_recursos():
                 raise ValueError("catalogo CKAN sem CSV")
             return recursos
         except (subprocess.CalledProcessError,ValueError,KeyError,TypeError,AttributeError) as erro:
-            print(f"ANTT: tentativa {tentativa+1}/4 falhou: {erro}",file=sys.stderr,flush=True)
+            causa=(erro.stderr or b"").decode("utf-8","ignore").strip() if isinstance(erro,subprocess.CalledProcessError) else ""
+            causa=" ".join((causa or f"{type(erro).__name__}: {erro}").split())[:200]
+            print(f"ANTT: tentativa {tentativa+1}/4 falhou: {causa}",file=sys.stderr,flush=True)
             if tentativa<3: time.sleep(5*2**tentativa)
+    print(f"::warning title=ANTT::{causa} | {situacao(datetime.date.today())}",flush=True)      # aparece no resumo da execucao, sem abrir o registro
     raise SystemExit("portal da ANTT sem resposta valida; o site mantem os ultimos dados")
 def main():
     if len(sys.argv)<2:
