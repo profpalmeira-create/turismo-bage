@@ -10,7 +10,8 @@
   };
   const csvCell = v => '"' + String(v ?? '').replace(/"/g,'""') + '"';
   const csv = rows => '\uFEFF' + rows.map(r => r.map(csvCell).join(';')).join('\r\n');
-  function indicadores(d, anoPpm) {
+  const prov=typeof module!=='undefined'&&module.exports?require('./proveniencia.js'):root?.EGOTProveniencia;
+  function indicadores(d, anoPpm, anoPam) {
     const {egot:e,azeite_setor:a,uva_municipio:u,rs_cadastur:c,meta:m} = d;
     const i = e?.anos?.length - 1;
     const pam = (cod,p,k) => resultado(e, campo(e,'series',cod,p,k,i),'Não disponível na série');
@@ -23,7 +24,8 @@
     const fonteCad='Ministério do Turismo · Cadastur', linkCad='https://dados.turismo.gov.br/';
     const cadastro='SEAPI-RS · Cadastro Olivícola', linkCadastro=a?.fontes?.cadastro;
     const sis='SEAPI-RS · Sisdevin', linkSis=a?.fontes?.uva || 'https://www.agricultura.rs.gov.br/dados-uvas-vinhos';
-    const item=(grupo,nome,unidade,fonte,ref,url,ler)=>({grupo,nome,unidade,fonte,ref:ref||'n/d',url,ler});
+    const cat=prov.catalogo(d);
+    const item=(grupo,nome,unidade,fonte,ref,url,ler,key)=>{const x=cat[key|| (fonte===fontePAM?'pam':fonte===fonteCad?'cad':fonte===cadastro?'cadastro':'uva')];return {grupo,nome,unidade,fonte,ref:ref||'n/d',url:url||x?.url,periodicidade:x?.periodicidade||'Não informada',coletado_em:x?.coletado_em||null,publicado_em:x?.publicado_em||null,ler};};
     const items = [
       item('Olivoturismo','Área plantada de olivais','ha',cadastro,'2022',linkCadastro,cod=>resultado(a,campo(a,'cadastro',cod,'ha'))),
       item('Olivoturismo','Produtores de oliva','produtores',cadastro,'2022',linkCadastro,cod=>resultado(a,campo(a,'cadastro',cod,'prod'))),
@@ -46,16 +48,43 @@
           const v=campo(ppm,'series',cod,k,j);
           const situacao=v==='X'?'Dado inibido pelo IBGE':v==='..'?'Não se aplica':v==='...'?'Dado não disponível':'Sem registro na base';
           return resultado(ppm,v,situacao);
-        }));
+        },'ppm'));
       }
+    }
+    const p=d.egot_pam;
+    if(p?.indicadores && Array.isArray(p.anos)){
+      const ano=p.anos.includes(anoPam)?anoPam:p.ate,j=p.anos.indexOf(ano);
+      for(const [k,info] of Object.entries(p.indicadores)){
+        const key='pam'+info.tabela, fonte=cat[key];
+        items.push(item('Culturas agrícolas (PAM)',info.nome,info.unidade,fonte.nome,ano,fonte.url,cod=>{
+          const v=campo(p,'series',cod,k,j);
+          return resultado(p,v,v==='X'?'Dado inibido pelo IBGE':v==='..'?'Não se aplica':v==='...'?'Dado não disponível':'Célula não retornada pelo SIDRA');
+        },key));
+      }
+    }
+    const perfil=d.egot_perfil;
+    if(perfil?.indicadores)for(const [k,info] of Object.entries(perfil.indicadores)){
+      const x=cat[k];
+      items.push(item('Perfil econômico e demográfico',info.nome,info.unidade,x.nome,info.referencia,x.url,cod=>resultado(perfil,campo(perfil,'series',cod,k)),k));
+    }
+    const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+    const reg=(src,cod,key)=>{const nome=norm(d.rs_municipios?.[cod]);const row=Array.isArray(src)&&nome?src.find(r=>norm(r.municipio)===nome):null;return resultado(src,row?.[key],'Fora do recorte de 22 municípios ou sem registro')};
+    if(Array.isArray(d.regiao_empresas)) for(const [k,t] of [['ativas','Estabelecimentos ativos em ACTs'],['mei','MEI em ACTs']]){
+      const x=cat.cnpj;items.push(item('Empresas e empregos turísticos (recorte regional)',t,'registros',x.nome,x.ref,x.url,cod=>reg(d.regiao_empresas,cod,k),'cnpj'));
+    }
+    if(Array.isArray(d.regiao_emprego)){
+      for(const [k,t] of [['admissoes','Admissões em ACTs'],['desligamentos','Desligamentos em ACTs'],['saldo','Saldo de empregos em ACTs']]){
+        const x=cat.caged;items.push(item('Empresas e empregos turísticos (recorte regional)',t,'vínculos',x.nome,x.ref,x.url,cod=>reg(d.regiao_emprego,cod,k),'caged'));
+      }
+      const x=cat.rais;items.push(item('Empresas e empregos turísticos (recorte regional)','Estoque de vínculos em ACTs (RAIS)','vínculos',x.nome,x.ref,x.url,cod=>reg(d.regiao_emprego,cod,'dez'),'rais'));
     }
     return items;
   }
   function exportar(municipios, codigos, items) {
-    const linhas=[['codigo_ibge','municipio','grupo','indicador','unidade','valor','situacao','fonte','referencia','url_fonte']];
+    const linhas=[['codigo_ibge','municipio','grupo','indicador','unidade','valor','situacao','fonte','referencia','url_fonte','periodicidade_divulgacao','ultima_coleta_ou_consulta','ultima_publicacao_na_origem']];
     for(const cod of codigos) for(const item of items) {
       const r=item.ler(cod);
-      linhas.push([cod,municipios[cod],item.grupo,item.nome,item.unidade,r.valor,r.situacao,item.fonte,item.ref,item.url]);
+      linhas.push([cod,municipios[cod],item.grupo,item.nome,item.unidade,r.valor,r.situacao,item.fonte,item.ref,item.url,item.periodicidade,item.coletado_em,item.publicado_em]);
     }
     return csv(linhas);
   }
@@ -74,18 +103,18 @@
     const t=new Date(status.verificado_em);
     p.textContent='Última verificação registrada: '+(Number.isNaN(t.getTime())?'n/d':t.toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'}))+' (Brasília). Uma execução bem-sucedida não significa que a fonte publicou nova informação.';
     const lista=node('ul',null,'egot-fontes');
-    for(const [fid,iid] of [['ibge','egot'],['cadastur','cadastur'],['cadastur','leitos'],['sisdevin','vendas']]){
+    for(const [fid,iid] of [['ibge','egot'],['cadastur','cadastur'],['cadastur','leitos'],['sisdevin','vendas'],['egot_ppm','ppm'],['egot_pam','pam_alimentos'],['egot_perfil','pop_rs'],['egot_perfil','pib_rs']]){
       const f=status.fontes.find(x=>x.id===fid),i=f?.indicadores?.find(x=>x.id===iid);
       if(!f||!i) continue;
       const li=node('li');li.append(node('strong',i.nome),node('span',f.nome+' · '+(i.referencia||'n/d')));
       const s=f.resultado_coleta==='success'?'Coleta executada':f.resultado_coleta==='failure'?'Falha na coleta; verificar último dado':'Coleta: '+(f.resultado_coleta||'n/d');
       li.append(node('span',s,'nota'));lista.append(li);
     }
-    const nota=node('p','O Cadastro Olivícola 2022, o resumo municipal de uva processada e a nova série PPM experimental não são atualizados por este monitor: consulte as referências exibidas em cada indicador.','nota');
+    const nota=node('p','O Cadastro Olivícola e o resumo municipal de uva processada não possuem rotina de atualização neste monitor. Novas bases: a data da coleta não é necessariamente a data da publicação oficial.','nota');
     box.replaceChildren(p,lista,nota);
   }
   async function iniciar() {
-    const nomes=['rs_municipios','egot','azeite_setor','uva_municipio','rs_cadastur','meta','status_fontes','egot_alimentos'];
+    const nomes=['rs_municipios','egot','azeite_setor','uva_municipio','rs_cadastur','meta','status_fontes','egot_alimentos','egot_pam','egot_perfil','regiao_empresas','regiao_emprego'];
     const dados=Object.fromEntries(await Promise.all(nomes.map(async n=>[n,await carregar(n)])));
     statusFontes(dados.status_fontes);
     if(!dados.rs_municipios) {id('egot-comparacao-aviso').textContent='Não foi possível carregar os municípios. Tente atualizar a página.';return;}
@@ -100,32 +129,54 @@
     }
     const anoPpm=id('egot-ano-ppm'), ppm=dados.egot_alimentos;
     if(ppm?.anos?.length){[...ppm.anos].reverse().forEach(a=>anoPpm.append(new Option(a,a)));anoPpm.value=ppm.ate;anoPpm.disabled=false;}else{anoPpm.append(new Option('Indisponível',''));}
-    let items=indicadores(dados,anoPpm.value); const filtro=id('egot-grupo'), botao=id('egot-exportar');
+    const anoPam=id('egot-ano-pam'),pam=dados.egot_pam;
+    if(pam?.anos?.length){[...pam.anos].reverse().forEach(a=>anoPam.append(new Option(a,a)));anoPam.value=pam.ate;anoPam.disabled=false;}else anoPam.append(new Option('Indisponível',''));
+    let items=indicadores(dados,anoPpm.value,anoPam.value); const filtro=id('egot-grupo'), botao=id('egot-exportar');
     const grupos=[...new Set(items.map(x=>x.grupo))];
     grupos.forEach(g=>filtro.append(new Option(g,g)));
     filtro.disabled=false;
     const selecionados=()=>[...new Set(inputs.map(s=>s.value).filter(c=>municipios[c]))];
     const filtrados=()=>items.filter(x=>!filtro.value||x.grupo===filtro.value);
+    const gsel=id('egot-grafico-ind');
+    function grafico(){
+      const it=filtrados(),cs=selecionados(),x=it[Number(gsel.value)];
+      const b=id('egot-grafico-barras'), fonte=id('egot-grafico-fonte'), leitura=id('egot-grafico-leitura');
+      b.replaceChildren();fonte.replaceChildren();leitura.textContent='';
+      if(!x)return;
+      const vals=cs.map(c=>({nome:municipios[c],...x.ler(c)})), ns=vals.filter(r=>r.valor!==null), max=Math.max(1,...ns.map(r=>Math.abs(r.valor))), negativo=ns.some(r=>r.valor<0);
+      b.setAttribute('aria-label',[x.nome,...vals.map(r=>r.nome+': '+(r.valor===null?r.situacao:formato.format(r.valor)+' '+x.unidade))].join('; '));
+      for(const r of vals){
+        const linha=node('div',null,'egot-barra-linha'),trilho=node('div',null,'egot-barra-trilho');
+        if(r.valor!==null){const bar=node('i',null,r.valor<0?'neg':'');const w=Math.abs(r.valor)/max*(negativo?50:100);bar.style.width=w+'%';bar.style.left=(negativo?(r.valor<0?50-w:50):0)+'%';trilho.append(bar)}
+        linha.append(node('span',r.nome),trilho,node('span',r.valor===null?'—':formato.format(r.valor)));b.append(linha);
+      }
+      const a=node('a',x.fonte);a.href=x.url;fonte.append(a,doc.createTextNode(' · '+x.nome+' ('+x.unidade+') · '+prov.detalhes(x)));
+      const ordenado=ns.slice().sort((a,b)=>b.valor-a.valor);
+      if(ordenado.length>1){const maior=ordenado[0],menor=ordenado.at(-1);leitura.textContent=maior.valor===menor.valor?'Os valores disponíveis são iguais.':'Maior valor entre os selecionados: '+maior.nome+' ('+formato.format(maior.valor)+'). Diferença entre extremos: '+formato.format(maior.valor-menor.valor)+' '+x.unidade+'. Não constitui ranking de qualidade ou desempenho turístico.'}
+      else leitura.textContent='Valores insuficientes para comparar os municípios selecionados.';
+    }
+    gsel.addEventListener('change',grafico);
     function desenhar() {
       const cs=selecionados(), it=filtrados();
-      const head=node('tr');head.append(node('th','Indicador / unidade'));cs.forEach(c=>head.append(node('th',municipios[c])));head.append(node('th','Fonte / referência'));
+      const head=node('tr');head.append(node('th','Indicador / unidade'));cs.forEach(c=>head.append(node('th',municipios[c])));head.append(node('th','Fonte / referência / atualização'));
       id('egot-cab').replaceChildren(head);
       const rows=[];
       for(const x of it){
         const tr=node('tr');const th=node('th',x.nome+' ('+x.unidade+')');th.scope='row';tr.append(th);
         cs.forEach(c=>{const r=x.ler(c),td=node('td',r.valor===null?'—':formato.format(r.valor));if(r.valor===null)td.append(node('small',r.situacao,'egot-sem'));tr.append(td)});
-        const src=node('td');if(x.url){const a=node('a',x.fonte);a.href=x.url;src.append(a)}else src.append(node('span',x.fonte));src.append(node('small',x.ref,'egot-sem'));tr.append(src);rows.push(tr);
+        const src=node('td');if(x.url){const a=node('a',x.fonte);a.href=x.url;src.append(a)}else src.append(node('span',x.fonte));src.append(node('small',prov.detalhes(x),'egot-sem'));tr.append(src);rows.push(tr);
       }
       id('egot-corpo').replaceChildren(...rows);
       const duplicou=inputs.filter(s=>s.value).length!==cs.length;
       id('egot-comparacao-aviso').textContent=cs.length+' município(s) selecionado(s) · '+it.length+' indicadores. '+(duplicou?'Seleções repetidas foram consolidadas. ':'')+'— indica ausência de valor disponível, não produção zero. Períodos e definições podem variar entre fontes.';
-      botao.disabled=cs.length===0;
+      botao.disabled=cs.length===0;const anterior=gsel.selectedOptions[0]?.textContent;gsel.replaceChildren(...it.map((x,i)=>new Option(x.nome+' ('+x.unidade+')',String(i))));const ix=it.findIndex(x=>x.nome+' ('+x.unidade+')'===anterior);gsel.value=String(ix>=0?ix:0);gsel.disabled=!it.length;grafico();
     }
-    inputs.forEach(s=>s.addEventListener('change',desenhar));filtro.addEventListener('change',desenhar);anoPpm.addEventListener('change',()=>{items=indicadores(dados,anoPpm.value);desenhar()});
+    inputs.forEach(s=>s.addEventListener('change',desenhar));filtro.addEventListener('change',desenhar);anoPpm.addEventListener('change',()=>{items=indicadores(dados,anoPpm.value,anoPam.value);desenhar()});anoPam.addEventListener('change',()=>{items=indicadores(dados,anoPpm.value,anoPam.value);desenhar()});
     botao.addEventListener('click',()=>{
       const b=new Blob([exportar(municipios,selecionados(),filtrados())],{type:'text/csv;charset=utf-8'});
       const url=URL.createObjectURL(b);const a=node('a');a.href=url;a.download='egot-comparacao-municipal.csv';doc.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
     });
+    id('egot-imprimir').disabled=false;id('egot-imprimir').addEventListener('click',()=>{doc.body.classList.add('egot-print');root.print();});root.addEventListener('afterprint',()=>doc.body.classList.remove('egot-print'));
     desenhar();
   }
   iniciar().catch(()=>{id('egot-comparacao-aviso').textContent='Não foi possível montar a comparação. Atualize a página.'});

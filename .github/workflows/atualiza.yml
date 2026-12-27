@@ -19,6 +19,9 @@ jobs:
         with: {path: raw/caged, key: "caged22-${{ github.run_id }}", restore-keys: "caged22-"}
       # cada fonte falha sozinha: se uma cair, o site mantem o ultimo dado dela
       - {name: IBGE, id: ibge, continue-on-error: true, run: python coleta/ibge.py && python coleta/egot.py}
+      - {name: EGOT PPM, id: egot_ppm, continue-on-error: true, run: python coleta/egot_alimentos.py --output site/data/egot_alimentos.json}
+      - {name: EGOT PAM, id: egot_pam, continue-on-error: true, run: python coleta/egot_expansao.py pam --output site/data/egot_pam.json}
+      - {name: EGOT Perfil, id: egot_perfil, continue-on-error: true, run: python coleta/egot_expansao.py perfil --output site/data/egot_perfil.json}
       - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py && python coleta/cadastur_rs.py}
       - {name: Mapa do Turismo, id: mapatur, continue-on-error: true, run: python coleta/mapatur.py}
       - {name: Fungetur, id: fungetur, continue-on-error: true, run: python coleta/fungetur.py}
@@ -35,7 +38,7 @@ jobs:
         continue-on-error: true
         env:
           RESULTADOS: >-
-            {"ibge":"${{ steps.ibge.outcome }}","cadastur":"${{ steps.cadastur.outcome }}","mapatur":"${{ steps.mapatur.outcome }}","fungetur":"${{ steps.fungetur.outcome }}","fronteira":"${{ steps.fronteira.outcome }}","antt":"${{ steps.antt.outcome }}","valor":"${{ steps.valor.outcome }}","iatur":"${{ steps.iatur.outcome }}","rais":"${{ steps.rais.outcome }}","caged":"${{ steps.caged.outcome }}","cnpj":"${{ steps.cnpj.outcome }}","sisdevin":"${{ steps.sisdevin.outcome }}"}
+            {"ibge":"${{ steps.ibge.outcome }}","cadastur":"${{ steps.cadastur.outcome }}","mapatur":"${{ steps.mapatur.outcome }}","fungetur":"${{ steps.fungetur.outcome }}","fronteira":"${{ steps.fronteira.outcome }}","antt":"${{ steps.antt.outcome }}","valor":"${{ steps.valor.outcome }}","iatur":"${{ steps.iatur.outcome }}","rais":"${{ steps.rais.outcome }}","caged":"${{ steps.caged.outcome }}","cnpj":"${{ steps.cnpj.outcome }}","sisdevin":"${{ steps.sisdevin.outcome }}","egot_ppm":"${{ steps.egot_ppm.outcome }}","egot_pam":"${{ steps.egot_pam.outcome }}","egot_perfil":"${{ steps.egot_perfil.outcome }}"}
         run: python coleta/monitor_fontes.py
       - name: Guardar dados novos
         run: |
@@ -50,5 +53,5 @@ jobs:
         if: >-
           ${{ contains(toJSON(steps), '"outcome": "failure"') }}
         run: |
-          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Mapa ${{ steps.mapatur.outcome }}, Fungetur ${{ steps.fungetur.outcome }}, Fronteira ${{ steps.fronteira.outcome }}, ANTT ${{ steps.antt.outcome }}, Valor ${{ steps.valor.outcome }}, Indice ${{ steps.iatur.outcome }}, RAIS ${{ steps.rais.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}"
+          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Mapa ${{ steps.mapatur.outcome }}, Fungetur ${{ steps.fungetur.outcome }}, Fronteira ${{ steps.fronteira.outcome }}, ANTT ${{ steps.antt.outcome }}, Valor ${{ steps.valor.outcome }}, Indice ${{ steps.iatur.outcome }}, RAIS ${{ steps.rais.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}, EGOT PPM ${{ steps.egot_ppm.outcome }}, EGOT PAM ${{ steps.egot_pam.outcome }}, EGOT Perfil ${{ steps.egot_perfil.outcome }}"
           exit 1

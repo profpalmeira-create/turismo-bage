@@ -3,6 +3,7 @@ Uso experimental: python coleta/egot_alimentos.py --output site/data/egot_alimen
 Não é acionado pela rotina de produção. Só grava após todas as validações.
 """
 import argparse
+import datetime
 import concurrent.futures
 import json
 import pathlib
@@ -97,6 +98,7 @@ def main():
     with concurrent.futures.ThreadPoolExecutor(max_workers=2) as ex:
         partes=list(ex.map(busca,["n6/in%20n3%2043","n3/43"]))
     d=montar(partes[0]+partes[1],municipios)
+    d["coletado_em"]=datetime.datetime.now(datetime.timezone.utc).isoformat()
     a.output.parent.mkdir(parents=True,exist_ok=True)
     temp=a.output.with_suffix(".tmp")
     temp.write_text(json.dumps(d,ensure_ascii=False,separators=(",",":"))+"\n",encoding="utf-8")

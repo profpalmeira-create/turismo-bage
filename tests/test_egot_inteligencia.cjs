@@ -59,3 +59,21 @@ test('PPM mantém estados de ausência sem produzir zeros falsos',()=>{
  p.series['4301602'].melq[0]='...';assert.equal(q.ler('4301602').situacao,'Dado não disponível');
  p.series['4301602'].melq[0]=0;assert.deepEqual(q.ler('4301602'),{valor:0,situacao:'Disponível'});
 });
+test('ampliação cobre 38 indicadores, frequência e referência explícitas',()=>{
+ const full={...dados,egot_alimentos:ler('egot_alimentos'),egot_pam:ler('egot_pam'),egot_perfil:ler('egot_perfil'),regiao_empresas:ler('regiao_empresas'),regiao_emprego:ler('regiao_emprego'),status_fontes:ler('status_fontes')};
+ const items=egot.indicadores(full,'2021','2022');
+ assert.equal(items.length,38);
+ assert.ok(items.every(i=>i.url&&i.periodicidade&&i.ref));
+ const pam=items.find(i=>i.nome==='Cebola — quantidade produzida');
+ assert.equal(pam.ref,'2022'); assert.equal(pam.ler('4301602').valor,full.egot_pam.series['4301602']['2697q'][1]);
+ const emp=items.find(i=>i.nome==='Estabelecimentos ativos em ACTs');assert.equal(emp.ler('4301602').valor,1290);assert.equal(emp.ler('4300109').valor,null);assert.equal(emp.periodicidade,'Mensal');
+ const pop=items.find(i=>i.nome==='População residente estimada');assert.equal(pop.ref,full.egot_perfil.indicadores.pop.referencia);
+ const out=egot.exportar(full.rs_municipios,['4301602'],items);assert.ok(out.includes('periodicidade_divulgacao'));assert.ok(out.includes('ultima_publicacao_na_origem'));assert.ok(out.includes('ultima_coleta_ou_consulta'));
+});
+test('metadados não inventam publicação de origem',()=>{
+ const p=require('../site/enogastroolivoturismo/proveniencia.js');
+ const c=p.catalogo({...dados,status_fontes:ler('status_fontes'),egot_alimentos:ler('egot_alimentos')});
+ assert.equal(c.ppm.periodicidade,'Anual');assert.ok(c.ppm.coletado_em);assert.equal(c.ppm.publicado_em,null);
+ assert.ok(p.detalhes(c.ppm).includes('Última publicação na origem: Não informada'));
+ assert.equal(c.cad.periodicidade,'Trimestral (arquivos utilizados)');
+});
