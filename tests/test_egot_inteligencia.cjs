@@ -66,7 +66,7 @@ test('ampliação cobre 38 indicadores, frequência e referência explícitas',(
  assert.ok(items.every(i=>i.url&&i.periodicidade&&i.ref));
  const pam=items.find(i=>i.nome==='Cebola — quantidade produzida');
  assert.equal(pam.ref,'2022'); assert.equal(pam.ler('4301602').valor,full.egot_pam.series['4301602']['2697q'][1]);
- const emp=items.find(i=>i.nome==='Estabelecimentos ativos em ACTs');assert.equal(emp.ler('4301602').valor,1290);assert.equal(emp.ler('4300109').valor,null);assert.equal(emp.periodicidade,'Mensal');
+ const emp=items.find(i=>i.nome==='Estabelecimentos ativos em ACTs');assert.equal(emp.ler('4301602').valor,full.regiao_empresas.find(r=>r.municipio==='Bagé').ativas);assert.equal(emp.ler('4300109').valor,null);assert.equal(emp.periodicidade,'Mensal');
  const pop=items.find(i=>i.nome==='População residente estimada');assert.equal(pop.ref,full.egot_perfil.indicadores.pop.referencia);
  const out=egot.exportar(full.rs_municipios,['4301602'],items);assert.ok(out.includes('periodicidade_divulgacao'));assert.ok(out.includes('ultima_publicacao_na_origem'));assert.ok(out.includes('ultima_coleta_ou_consulta'));
 });
@@ -76,4 +76,134 @@ test('metadados não inventam publicação de origem',()=>{
  assert.equal(c.ppm.periodicidade,'Anual');assert.ok(c.ppm.coletado_em);assert.equal(c.ppm.publicado_em,null);
  assert.ok(p.detalhes(c.ppm).includes('Última publicação na origem: Não informada'));
  assert.equal(c.cad.periodicidade,'Trimestral (arquivos utilizados)');
+});
+const catalogo=require('../site/enogastroolivoturismo/catalogo.js');
+const completo=()=>({...dados,egot_alimentos:ler('egot_alimentos'),egot_pam:ler('egot_pam'),egot_perfil:ler('egot_perfil'),regiao_empresas:ler('regiao_empresas'),regiao_emprego:ler('regiao_emprego'),status_fontes:ler('status_fontes')});
+test('catálogo auditável: 38 identificadores únicos e recortes corretos',()=>{
+ const d=completo(),c=catalogo.construir(d,egot.indicadores(d));
+ assert.equal(c.indicadores.length,38);assert.equal(new Set(c.indicadores.map(i=>i.id)).size,38);
+ assert.equal(c.municipios_rs,497);assert.equal(c.recorte_regional_codigos_ibge.length,22);
+ for(const x of c.indicadores){
+   assert.equal(x.municipios_esperados,x.escopo.startsWith('Regional')?22:497);
+   if(x.modo_disponibilidade==='registros_sem_cobertura'){assert.equal(x.cobertura_percentual,null);assert.equal(x.municipios_sem_valor,null);}else assert.equal(x.municipios_disponiveis+x.municipios_sem_valor,x.municipios_esperados);
+   assert.ok(x.zeros_observados<=x.municipios_disponiveis);assert.ok(x.url&&x.ref&&x.periodicidade&&x.nota_metodologica);
+   assert.equal(Object.values(x.situacoes).reduce((a,b)=>a+b,0),x.municipios_esperados);
+ }
+ assert.equal(c.indicadores.filter(x=>x.escopo.startsWith('Regional')).length,6);
+ assert.equal(c.indicadores.find(x=>x.id==='perfil_pop').municipios_disponiveis,497);
+});
+test('cobertura distingue ausência de zero e não inventa data',()=>{
+ const d=completo(); const p=d.egot_alimentos;
+ p.series['4301602'].melq[4]=0;p.series['4304358'].melq[4]='X';p.series['4317103'].melq[4]=null;
+ const c=catalogo.construir(d,egot.indicadores(d));const m=c.indicadores.find(i=>i.id==='ppm_melq');
+ assert.ok(m.zeros_observados>=1);assert.ok(m.situacoes['Dado inibido pelo IBGE']>=1);assert.ok(m.municipios_sem_valor>=2);
+ assert.equal(m.publicado_em,null);assert.equal(m.coletado_em,p.coletado_em);
+ assert.equal(catalogo.filtrar(c.indicadores,'mel','','').length,2);
+ assert.ok(catalogo.filtrar(c.indicadores,'','','publicacao').includes(m));
+});
+test('falha de fonte rastreável sem apagar valores preservados',()=>{
+ const d=completo();const f=d.status_fontes.fontes.find(x=>x.id==='cnpj');f.resultado_coleta='failure';
+ const c=catalogo.construir(d,egot.indicadores(d));const r=catalogo.filtrar(c.indicadores,'','','falha');
+ assert.equal(r.length,2);assert.ok(r.every(x=>x.municipios_disponiveis===22));
+});
+test('datas civis não retrocedem por fuso horário',()=>{
+ const p=require('../site/enogastroolivoturismo/proveniencia.js');
+ assert.equal(p.data('2026-12-27'),'27/12/2026');assert.equal(p.data('25/12/2026'),'25/12/2026');assert.equal(p.data(null),'Não informada');
+});
+test('B1: 12 bases esparsas não geram falsa cobertura nem zero inventado',()=>{
+ const d=completo(),items=egot.indicadores(d),c=catalogo.construir(d,items);
+ const sparse=c.indicadores.filter(i=>i.modo_disponibilidade==='registros_sem_cobertura');
+ assert.equal(sparse.length,12);
+ for(const r of sparse){assert.equal(r.cobertura_percentual,null);assert.equal(r.municipios_sem_valor,null);}
+ const x=items.find(i=>i.id==='pam_azeitona_area');
+ const cod=Object.keys(d.rs_municipios).find(c=>!(c in d.egot.series));
+ assert.equal(x.ler(cod).valor,null);assert.match(x.ler(cod).situacao,/base não distingue/);
+ assert.equal(catalogo.filtrar(c.indicadores,'uva processada','','').length>=1,true);
+});
+test('B2: execução bem-sucedida não vira data de coleta',()=>{
+ const d=completo();const c=catalogo.construir(d,egot.indicadores(d));
+ assert.equal(c.indicadores.filter(i=>!i.coletado_em).length,18);
+ const x=c.indicadores.find(i=>i.id==='cnpj_ativas');assert.equal(x.coletado_em,null);assert.ok(x.ultima_execucao_ok);
+ const p=require('../site/enogastroolivoturismo/proveniencia.js');assert.match(p.detalhes(x),/Última execução bem-sucedida da rotina/);
+ const noDate=completo();delete noDate.egot_alimentos.coletado_em;
+ const y=catalogo.construir(noDate,egot.indicadores(noDate)).indicadores.find(i=>i.id==='ppm_melq');assert.equal(y.coletado_em,null);
+});
+test('B3: base e monitor indisponíveis não são cobertura zero',()=>{
+ const d=completo();d.rs_cadastur=null;d.status_fontes=null;
+ const c=catalogo.construir(d,egot.indicadores(d));assert.deepEqual(c.bases_indisponiveis,['rs_cadastur','status_fontes']);
+ assert.equal(c.monitor_disponivel,false);
+ const missing=catalogo.filtrar(c.indicadores,'','','indisponivel');assert.equal(missing.length,4);
+ for(const i of missing){assert.equal(i.cobertura_percentual,null);assert.equal(i.municipios_disponiveis,null);assert.equal(i.municipios_sem_valor,null);assert.equal(i.zeros_observados,null);assert.equal(i.resultado_coleta,null);assert.equal(i.situacoes['Fonte indisponível'],497);}
+ assert.equal(catalogo.filtrar(c.indicadores,'','','cobertura').some(i=>i.base_indisponivel),false);
+});
+test('identificadores explícitos não dependem do título e recorte concorda com coletor',()=>{
+ const d=completo(),items=egot.indicadores(d);items[0].nome='Título revisado';
+ assert.equal(catalogo.construir(d,items).indicadores[0].id,'oliva_area_plantada');
+ const {execFileSync}=require('node:child_process');const expected=JSON.parse(execFileSync('python3',['-c','import json,sys;sys.path.insert(0,"coleta");import regiao;print(json.dumps([x[0] for x in regiao.M]))'],{cwd:path.join(__dirname,'..'),encoding:'utf8'}));assert.deepEqual(catalogo.REGIAO,expected);
+});
+test('R1: falha de qualquer base opcional preserva os 38 IDs e anula métricas',()=>{
+ const d=completo(), ids=egot.indicadores(d).map(x=>x.id);
+ for(const [base,quantidade] of [['egot_alimentos',6],['egot_pam',12],['egot_perfil',2],['regiao_empresas',2],['regiao_emprego',4]]){
+  const falha={...d,[base]:null},items=egot.indicadores(falha);
+  assert.deepEqual(items.map(x=>x.id),ids);
+  const c=catalogo.construir(falha,items);
+  assert.ok(c.bases_indisponiveis.includes(base));
+  const ausentes=catalogo.filtrar(c.indicadores,'','','indisponivel');
+  assert.equal(ausentes.length,quantidade);
+  for(const x of ausentes){
+   assert.equal(x.cobertura_percentual,null);
+   assert.equal(x.municipios_disponiveis,null);
+   assert.equal(x.municipios_sem_valor,null);
+   assert.equal(x.zeros_observados,null);
+   assert.equal(x.coletado_em,null);
+   assert.equal(x.situacoes['Fonte indisponível'],x.municipios_esperados);
+   assert.equal(items.find(i=>i.id===x.id).ler('4301602').situacao,'Fonte indisponível');
+  }
+ }
+ const bases=['egot_alimentos','egot_pam','egot_perfil','regiao_empresas','regiao_emprego'];
+ const todas={...d,...Object.fromEntries(bases.map(k=>[k,null]))};
+ const c=catalogo.construir(todas,egot.indicadores(todas));
+ assert.equal(c.indicadores.length,38);
+ assert.equal(catalogo.filtrar(c.indicadores,'','','indisponivel').length,26);
+});
+test('R1: esquema fixo preserva indicador mesmo se metadado individual desaparecer',()=>{
+ const d=completo();delete d.egot_alimentos.indicadores.melq;
+ const c=catalogo.construir(d,egot.indicadores(d));
+ assert.equal(c.indicadores.length,38);
+ assert.equal(c.indicadores.find(x=>x.id==='ppm_melq').base_indisponivel,true);
+ assert.ok(c.bases_indisponiveis.includes('egot_alimentos'));
+});
+test('R2: zero explícito de base esparsa é contado sem calcular cobertura',()=>{
+ const d=completo();d.rs_cadastur['4301602'].restaurantes=0;
+ const r=catalogo.construir(d,egot.indicadores(d)).indicadores.find(x=>x.id==='cad_restaurantes');
+ assert.ok(r.zeros_observados>=1);
+ assert.equal(r.cobertura_percentual,null);
+});
+test('O1: nomes, unidades e IDs fixos concordam com os metadados das bases PPM, PAM e perfil',()=>{
+ const d=completo(),items=egot.indicadores(d);
+ for(const [base,prefixo,quantidade] of [['egot_alimentos','ppm_',6],['egot_pam','pam_',12],['egot_perfil','perfil_',2]]){
+  const esperado=Object.entries(d[base].indicadores).map(([k,x])=>[prefixo+k,x.nome,x.unidade]);
+  assert.equal(esperado.length,quantidade,base);
+  const grupo=base==='egot_alimentos'?'Produção alimentar (PPM)':base==='egot_pam'?'Culturas agrícolas (PAM)':'Perfil econômico e demográfico';
+  const atual=items.filter(x=>x.grupo===grupo).map(x=>[x.id,x.nome,x.unidade]);
+  assert.deepEqual(atual.sort((a,b)=>a[0].localeCompare(b[0])),esperado.sort((a,b)=>a[0].localeCompare(b[0])),base);
+ }
+});
+test('O2: listas regionais vazias preservam IDs, mas são bases indisponíveis, não cobertura zero',()=>{
+ const d=completo(),ids=egot.indicadores(d).map(x=>x.id);
+ for(const [bases,total] of [[['regiao_empresas'],2],[['regiao_emprego'],4],[['regiao_empresas','regiao_emprego'],6]]){
+  const falha={...d,...Object.fromEntries(bases.map(k=>[k,[]]))};
+  const items=egot.indicadores(falha), c=catalogo.construir(falha,items);
+  assert.deepEqual(items.map(x=>x.id),ids);
+  assert.deepEqual(c.bases_indisponiveis,bases);
+  const ausentes=catalogo.filtrar(c.indicadores,'','','indisponivel');
+  assert.equal(ausentes.length,total);
+  for(const x of ausentes){
+   assert.equal(x.modo_disponibilidade,'indisponivel');
+   assert.equal(x.municipios_esperados,22);
+   for(const campo of ['cobertura_percentual','municipios_disponiveis','municipios_sem_valor','zeros_observados'])assert.equal(x[campo],null,campo);
+   assert.equal(x.situacoes['Fonte indisponível'],22);
+   assert.deepEqual(items.find(i=>i.id===x.id).ler('4301602'),{valor:null,situacao:'Fonte indisponível'});
+  }
+ }
 });

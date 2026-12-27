@@ -1,36 +1,39 @@
 /* Catálogo de procedência. Referência, publicação na origem e coleta são eventos distintos. */
 (function(root){
   'use strict';
-  const data=(x)=>{if(!x)return 'Não informada';const d=new Date(x);return Number.isNaN(d.getTime())?String(x):d.toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'});};
+  const data=(x)=>{if(!x)return 'Não informada';if(/^\d{4}-\d{2}-\d{2}$/.test(String(x)))return String(x).split('-').reverse().join('/');if(/^\d{2}\/\d{2}\/\d{4}$/.test(String(x)))return String(x);const d=new Date(x);return Number.isNaN(d.getTime())?String(x):d.toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'});};
   function catalogo(d){
     const m=d.meta||{},a=d.azeite_setor||{},u=d.uva_municipio||{},w=d.vinho_vendas||{},ppm=d.egot_alimentos||{},pam=d.egot_pam||{},perfil=d.egot_perfil||{};
-    const coleta=id=>d.status_fontes?.fontes?.find(f=>f.id===id)?.ultima_execucao_ok;
+    const execucao=id=>d.status_fontes?.fontes?.find(f=>f.id===id)?.ultima_execucao_ok;
+    const vinculo={pam:'ibge',vendas:'sisdevin',cad:'cadastur',ppm:'egot_ppm',pam1612:'egot_pam',pam1613:'egot_pam',pop:'egot_perfil',pib:'egot_perfil',cnpj:'cnpj',caged:'caged',rais:'rais'};
     const f=a.fontes||{};
     const src=(nome,url,ref,periodicidade,coletado,publicado)=>({nome,url,ref:ref??'Não informada',periodicidade,coletado_em:coletado??null,publicado_em:publicado??null});
-    return {
+    const fontes={
       cadastro:src('SEAPI-RS · Cadastro Olivícola',f.cadastro||'https://www.agricultura.rs.gov.br/pro-oliva','2022','Sem calendário de divulgação informado',null),
       prooliva:src('SEAPI-RS · Pró-Oliva',f.pagina||'https://www.agricultura.rs.gov.br/pro-oliva','Lista sem referência datada','Sem calendário de divulgação informado','25/12/2026'),
       safras:src('SEAPI-RS · Pró-Oliva / safras',f.safras||'https://www.agricultura.rs.gov.br/pro-oliva',a.litros?.slice(0,-1).at(-1)?.[0]??'2025','Por safra; calendário de divulgação não informado',null),
       evolucao:src('SEAPI-RS · Série de azeites',f.evolucao||'https://www.agricultura.rs.gov.br/pro-oliva','2010–2024','Divulgação em publicações setoriais, sem calendário fixo informado',null),
       rag:src('SEAPI-RS · Radiografia da Agropecuária Gaúcha',f.rag||'https://www.agricultura.rs.gov.br/','2026','Anual (edição)',null),
       ibraoliva:src('Ibraoliva · levantamento setorial',f.ibraoliva||'https://www.ibraoliva.com.br/','2026','Por safra; calendário de divulgação não informado',null),
-      pam:src('IBGE · PAM (tabela 1613)','https://sidra.ibge.gov.br/tabela/1613',d.egot?.ate,'Anual',coleta('ibge')),
+      pam:src('IBGE · PAM (tabela 1613)','https://sidra.ibge.gov.br/tabela/1613',d.egot?.ate,'Anual',null),
       uva:src('SEAPI-RS · Sisdevin, processamento de uva',f.uva||'https://www.agricultura.rs.gov.br/dados-uvas-vinhos',u.ano,'Anual (safra)',null),
       resumo:src('SEAPI-RS · Resumo da safra',f.resumo||'https://www.agricultura.rs.gov.br/dados-uvas-vinhos',u.ano,'Anual (safra)',null),
-      vendas:src('SEAPI-RS · Sisdevin, vendas','https://www.agricultura.rs.gov.br/dados-uvas-vinhos',w.ate||m.sisdevin_ate,'Mensal',coleta('sisdevin')),
-      cad:src('Ministério do Turismo · Cadastur','https://dados.turismo.gov.br/',m.cadastur_rs,'Trimestral (arquivos utilizados)',coleta('cadastur')),
-      ppm:src('IBGE · PPM (tabela 74)','https://sidra.ibge.gov.br/tabela/74',ppm.ate,'Anual',ppm.coletado_em||coleta('egot_ppm')),
-      pam1612:src('IBGE · PAM (tabela 1612)','https://sidra.ibge.gov.br/tabela/1612',pam.ate,'Anual',pam.coletado_em||coleta('egot_pam')),
-      pam1613:src('IBGE · PAM (tabela 1613)','https://sidra.ibge.gov.br/tabela/1613',pam.ate,'Anual',pam.coletado_em||coleta('egot_pam')),
-      pop:src('IBGE · Estimativas da população (tabela 6579)','https://sidra.ibge.gov.br/tabela/6579',perfil.indicadores?.pop?.referencia,'Anual',perfil.coletado_em||coleta('egot_perfil')),
-      pib:src('IBGE · PIB dos municípios (tabela 5938)','https://sidra.ibge.gov.br/tabela/5938',perfil.indicadores?.pib?.referencia,'Anual',perfil.coletado_em||coleta('egot_perfil')),
-      cnpj:src('Receita Federal · Dados Abertos CNPJ','https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj',m.cnpj_base,'Mensal',coleta('cnpj')),
-      caged:src('MTE · Novo Caged','https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged',m.caged_periodo&&m.caged_ano?m.caged_periodo+'/'+m.caged_ano:m.caged_ate,'Mensal',coleta('caged')),
-      rais:src('MTE · RAIS anual','https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais',m.rais_ano,'Anual',coleta('rais')),
+      vendas:src('SEAPI-RS · Sisdevin, vendas','https://www.agricultura.rs.gov.br/dados-uvas-vinhos',w.ate||m.sisdevin_ate,'Mensal',null),
+      cad:src('Ministério do Turismo · Cadastur','https://dados.turismo.gov.br/',m.cadastur_rs,'Trimestral (arquivos utilizados)',null),
+      ppm:src('IBGE · PPM (tabela 74)','https://sidra.ibge.gov.br/tabela/74',ppm.ate,'Anual',ppm.coletado_em),
+      pam1612:src('IBGE · PAM (tabela 1612)','https://sidra.ibge.gov.br/tabela/1612',pam.ate,'Anual',pam.coletado_em),
+      pam1613:src('IBGE · PAM (tabela 1613)','https://sidra.ibge.gov.br/tabela/1613',pam.ate,'Anual',pam.coletado_em),
+      pop:src('IBGE · Estimativas da população (tabela 6579)','https://sidra.ibge.gov.br/tabela/6579',perfil.indicadores?.pop?.referencia,'Anual',perfil.coletado_em),
+      pib:src('IBGE · PIB dos municípios (tabela 5938)','https://sidra.ibge.gov.br/tabela/5938',perfil.indicadores?.pib?.referencia,'Anual',perfil.coletado_em),
+      cnpj:src('Receita Federal · Dados Abertos CNPJ','https://dados.gov.br/dados/conjuntos-dados/cadastro-nacional-da-pessoa-juridica---cnpj',m.cnpj_base,'Mensal',null),
+      caged:src('MTE · Novo Caged','https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/novo-caged',m.caged_periodo&&m.caged_ano?m.caged_periodo+'/'+m.caged_ano:m.caged_ate,'Mensal',null),
+      rais:src('MTE · RAIS anual','https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/rais',m.rais_ano,'Anual',null),
       leis:src('Legislação municipal · links individuais na tabela','https://www.enogastroolivoturismo.com/','Leis e projetos com datas próprias','Conforme publicação oficial','25/12/2026')
     };
+    for(const [k,x] of Object.entries(fontes)){x.monitor_id=vinculo[k]??null;x.ultima_execucao_ok=x.monitor_id?execucao(x.monitor_id)??null:null;}
+    return fontes;
   }
-  function detalhes(x){return 'Referência: '+(x.ref??'Não informada')+' · Divulgação: '+(x.periodicidade||'Não informada')+' · Última publicação na origem: '+data(x.publicado_em)+' · Última coleta/consulta registrada: '+data(x.coletado_em);}
+  function detalhes(x){return 'Referência: '+(x.ref??'Não informada')+' · Divulgação: '+(x.periodicidade||'Não informada')+' · Última publicação na origem: '+data(x.publicado_em)+' · Última coleta/consulta registrada: '+data(x.coletado_em)+(x.monitor_id?' · Última execução bem-sucedida da rotina: '+data(x.ultima_execucao_ok):'');}
   const api={catalogo,detalhes,data};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   if(!root?.document)return;
