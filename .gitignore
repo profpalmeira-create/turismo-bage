@@ -1,2 +1,9 @@
 raw/
 __pycache__/
+
+# senhas e chaves nunca vao para o repositorio
+.env
+.env.*
+!.env.example
+*.pem
+*.key
