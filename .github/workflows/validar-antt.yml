@@ -1,0 +1,61 @@
+name: Validar ANTT sem publicar
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'coleta/antt.py'
+      - 'coleta/comum.py'
+      - 'coleta/regiao.py'
+      - 'tests/test_antt.py'
+      - '.github/workflows/validar-antt.yml'
+permissions:
+  contents: read
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -v
+  fonte-oficial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Consultar catalogo oficial sem gravar dados
+        run: |
+          PYTHONPATH=coleta python - <<'PY'
+          import datetime, re
+          import antt
+          recursos = antt.lista_recursos()
+          meses = set()
+          for recurso in recursos:
+              if not isinstance(recurso, dict):
+                  continue
+              nome = recurso.get("name")
+              url = recurso.get("url")
+              data = recurso.get("last_modified")
+              if not isinstance(nome, str) or not isinstance(url, str) or not data:
+                  continue
+              m = re.search(r"(Jan|Fev|Mar|Abr|Mai|Jun|Jul|Ago|Set|Out|Nov|Dez)(20\d\d)$", nome)
+              if m and url.endswith(".csv") and int(m[2]) >= antt.INICIO:
+                  mes = f"{m[2]}-{antt.MESES.index(m[1].lower())+1:02d}"
+                  if mes < datetime.date.today().strftime("%Y-%m"):
+                      meses.add(mes)
+          if not meses:
+              raise SystemExit("Catalogo sem CSV mensal elegivel")
+          print(f"Catalogo ANTT: {len(meses)} meses fechados; mais recente: {max(meses)}")
+          PY
+      - name: Verificar que nenhum dado foi alterado
+        if: always()
+        run: git diff --exit-code -- site/data
