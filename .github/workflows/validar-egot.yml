@@ -4,7 +4,19 @@ on:
     branches: [egot-2-inteligencia-territorial, egot-3-governanca]
     paths:
       - 'site/enogastroolivoturismo/**'
-      - 'site/data/egot_*.json'
+      - 'site/data/**'
+      - 'coleta/regiao.py'
+      - 'coleta/egot_*.py'
+      - 'coleta/monitor_fontes.json'
+      - '.github/workflows/atualiza.yml'
+      - 'tests/*egot*'
+      - '.github/workflows/validar-egot.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'site/enogastroolivoturismo/**'
+      - 'site/data/**'
+      - 'coleta/regiao.py'
       - 'coleta/egot_*.py'
       - 'coleta/monitor_fontes.json'
       - '.github/workflows/atualiza.yml'

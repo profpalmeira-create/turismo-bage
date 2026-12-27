@@ -75,6 +75,19 @@ def main():
             page.set_viewport_size({"width":390,"height":844})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),"Overflow horizontal da página"
             assert page.locator("#egot-mun-a").is_visible()
+            # Simular fontes não carregadas: não exibir uma falsa cobertura de 0%.
+            falha=browser.new_page(viewport={"width":390,"height":844})
+            falha.route("**/data/rs_cadastur.json*",lambda route:route.abort())
+            falha.route("**/data/status_fontes.json*",lambda route:route.abort())
+            falha.goto(url)
+            falha.wait_for_function("document.querySelectorAll('#cat-lista article').length>0")
+            assert "Cadastur estadual" in falha.locator("#cat-status").inner_text()
+            assert "Monitoramento indisponível" in falha.locator("#cat-status").inner_text()
+            falha.locator("#cat-lacuna").select_option("indisponivel")
+            assert falha.locator("#cat-lista article").count()==4
+            assert falha.locator("#cat-lista progress").count()==0
+            assert "Cobertura não calculada" in falha.locator("#cat-lista").inner_text()
+            falha.close()
             assert not errors,errors
             browser.close()
         print("Interface EGOT desktop/mobile: 38 indicadores, seleção anual, exportação e fontes OK")
