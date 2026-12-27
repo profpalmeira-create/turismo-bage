@@ -207,3 +207,27 @@ test('O2: listas regionais vazias preservam IDs, mas são bases indisponíveis, 
   }
  }
 });
+test('R5: 38 indicadores têm definições específicas e independentes do título',()=>{
+ const d=completo(),items=egot.indicadores(d),cat=catalogo.construir(d,items);
+ assert.equal(cat.indicadores.length,38);
+ const defs=cat.indicadores.map(x=>x.definicao);
+ assert.equal(new Set(defs).size,38);
+ for(const x of cat.indicadores){
+  assert.ok(x.definicao.length>20,x.id);
+  assert.notEqual(x.definicao,'Definição ainda não documentada.',x.id);
+  assert.notEqual(x.definicao,x.nome+' ('+x.unidade+').',x.id);
+ }
+ const porId=id=>cat.indicadores.find(x=>x.id===id).definicao;
+ assert.match(porId('ppm_leiteq'),/1\.000 litros/);
+ assert.match(porId('ppm_ovosq'),/12\.000 ovos/);
+ assert.match(porId('perfil_pop'),/residentes/);
+ assert.match(porId('perfil_pib'),/não somente o turismo/);
+ for(const x of cat.indicadores.filter(x=>/^ppm_.*v$|^pam_\d+v$/.test(x.id))){
+  assert.match(x.definicao,/nominal/);
+  assert.match(x.definicao,/milhares de reais/);
+ }
+ const renomeado={...items.find(x=>x.id==='ppm_leiteq'),nome:'Título experimental'};
+ assert.equal(catalogo.construir(d,[renomeado]).indicadores[0].definicao,porId('ppm_leiteq'));
+ const novo={...renomeado,id:'indicador_inexistente'};
+ assert.equal(catalogo.construir(d,[novo]).indicadores[0].definicao,'Definição ainda não documentada.');
+});
