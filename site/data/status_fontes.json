@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "verificado_em": "2026-12-27T19:02:14.968120+00:00",
-  "execucao": "52155369137",
+  "verificado_em": "2026-12-28T14:56:55.809867+00:00",
+  "execucao": "52316067032",
   "nota": "Sucesso da rotina não confirma publicação nova na origem. Os limites são janelas operacionais para revisão, não calendários oficiais. Falhas podem coexistir com alterações parciais.",
   "fontes": [
     {
       "id": "ibge",
       "nome": "IBGE",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "pop",
@@ -64,7 +64,7 @@
       "id": "cadastur",
       "nome": "Ministério do Turismo • Cadastur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "cadastur",
@@ -92,7 +92,7 @@
       "id": "mapatur",
       "nome": "Ministério do Turismo • Mapa",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "mapatur",
@@ -102,7 +102,7 @@
           "referencia": null,
           "hash": "0da0c1ab28025dde7a70a21b1f3970bd924152c2ff6ebcaeaade30e519349bc9",
           "alteracao": "sem_alteracao",
-          "consultado_em": "27/12/2026",
+          "consultado_em": "28/12/2026",
           "sinal_referencia": "fonte_sem_data_de_referencia"
         }
       ]
@@ -111,7 +111,7 @@
       "id": "fungetur",
       "nome": "Ministério do Turismo • Fungetur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "fungetur",
@@ -129,7 +129,7 @@
       "id": "fronteira",
       "nome": "MTur / Banco Central / ANAC",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "chegadas",
@@ -185,7 +185,7 @@
       "id": "valor",
       "nome": "DEE-RS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "valor",
@@ -203,7 +203,7 @@
       "id": "iatur",
       "nome": "IBGE • PMS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "iatur",
@@ -221,7 +221,7 @@
       "id": "rais",
       "nome": "MTE • RAIS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "rais",
@@ -239,7 +239,7 @@
       "id": "caged",
       "nome": "MTE • Novo Caged",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "caged",
@@ -257,7 +257,7 @@
       "id": "cnpj",
       "nome": "Receita Federal",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "cnpj",
@@ -275,7 +275,7 @@
       "id": "sisdevin",
       "nome": "Secretaria da Agricultura RS • Sisdevin",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "vendas",
@@ -293,7 +293,7 @@
       "id": "egot_ppm",
       "nome": "IBGE • PPM (tabela 74)",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "ppm",
@@ -316,7 +316,7 @@
       "id": "egot_pam",
       "nome": "IBGE • PAM (tabelas 1612 e 1613)",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "pam_alimentos",
@@ -340,7 +340,7 @@
       "id": "egot_perfil",
       "nome": "IBGE • Perfil municipal RS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-27T19:02:14.968120+00:00",
+      "ultima_execucao_ok": "2026-12-28T14:56:55.809867+00:00",
       "indicadores": [
         {
           "id": "pop_rs",
