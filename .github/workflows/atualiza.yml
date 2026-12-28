@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       aceitar: {description: "Arquivos recusados pela validacao que ja foram conferidos (ex.: regiao_cadastur)", required: false, default: ""}
-  push: {branches: [main], paths: ["site/**", ".github/workflows/atualiza.yml"]}   # mudanca na pagina so testa e republica, sem coletar
+  push: {branches: [main], paths: ["site/**", "requirements.txt", ".github/workflows/atualiza.yml"]}   # mudanca na pagina so testa e republica, sem coletar
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: site, cancel-in-progress: false}
 jobs:
