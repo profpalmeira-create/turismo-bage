@@ -1,0 +1,747 @@
+{
+"versao": 1,
+"municipio": "Bagé",
+"periodos": [
+"2019-T1",
+"2019-T2",
+"2019-T3",
+"2019-T4",
+"2020-T1",
+"2020-T2",
+"2020-T3",
+"2020-T4",
+"2021-T1",
+"2021-T2",
+"2021-T3",
+"2021-T4",
+"2022-T1",
+"2022-T2",
+"2022-T3",
+"2022-T4",
+"2023-T1",
+"2023-T2",
+"2023-T3",
+"2023-T4",
+"2024-T1",
+"2024-T2",
+"2024-T3",
+"2024-T4",
+"2025-T1",
+"2025-T2",
+"2025-T3",
+"2025-T4",
+"2026-T1",
+"2026-T2",
+"2026-T3"
+],
+"categorias": {
+"Meios de hospedagem": [
+6,
+6,
+5,
+5,
+6,
+6,
+9,
+9,
+8,
+9,
+9,
+8,
+8,
+8,
+3,
+5,
+6,
+6,
+7,
+9,
+9,
+8,
+6,
+11,
+11,
+12,
+12,
+12,
+14,
+17,
+17
+],
+"Agências de turismo": [
+17,
+17,
+18,
+18,
+19,
+19,
+20,
+19,
+20,
+18,
+20,
+19,
+20,
+21,
+18,
+20,
+21,
+23,
+21,
+20,
+21,
+24,
+22,
+20,
+21,
+21,
+21,
+23,
+19,
+20,
+21
+],
+"Guias de turismo": [
+49,
+43,
+45,
+45,
+45,
+43,
+46,
+46,
+45,
+47,
+48,
+43,
+43,
+42,
+35,
+33,
+33,
+34,
+34,
+34,
+33,
+30,
+30,
+27,
+27,
+27,
+28,
+28,
+28,
+31,
+33
+],
+"Restaurantes, cafeterias e bares": [
+3,
+3,
+3,
+4,
+4,
+2,
+4,
+6,
+6,
+7,
+7,
+6,
+6,
+6,
+5,
+3,
+2,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+2,
+2,
+3,
+8,
+8
+],
+"Transportadoras turísticas": [
+17,
+17,
+16,
+16,
+16,
+15,
+13,
+13,
+13,
+12,
+14,
+14,
+14,
+15,
+15,
+14,
+13,
+13,
+12,
+12,
+12,
+10,
+11,
+12,
+12,
+12,
+12,
+12,
+12,
+12,
+12
+],
+"Organizadores de eventos": [
+2,
+2,
+3,
+3,
+3,
+2,
+2,
+3,
+3,
+4,
+3,
+3,
+3,
+3,
+3,
+2,
+2,
+1,
+1,
+1,
+2,
+2,
+2,
+1,
+1,
+1,
+1,
+1,
+2,
+4,
+4
+],
+"Locadoras de veículos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1
+],
+"Infraestrutura para eventos": [
+1,
+1,
+1,
+1,
+1,
+1,
+2,
+2,
+2,
+3,
+3,
+3,
+3,
+3,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+2,
+3,
+3,
+3,
+3,
+3
+],
+"Segmentos turísticos especializados": [
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+2,
+3,
+3,
+3,
+3,
+3,
+3,
+2,
+2,
+1,
+1,
+1,
+1,
+3,
+3,
+3,
+2,
+2,
+3,
+4,
+4,
+null,
+7,
+7
+],
+"Casas de espetáculos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+2,
+2
+],
+"Acampamentos turísticos": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1
+]
+},
+"sem_registro": [
+"Centros de convenções",
+"Entretenimento e lazer",
+"Parques temáticos",
+"Turismo náutico e pesca"
+],
+"ausentes": {
+"Segmentos turísticos especializados": [
+"2026-T1"
+],
+"Entretenimento e lazer": [
+"2025-T1",
+"2025-T2",
+"2025-T3",
+"2025-T4",
+"2026-T1",
+"2026-T2",
+"2026-T3"
+],
+"Parques temáticos": [
+"2025-T1",
+"2025-T2",
+"2025-T3",
+"2025-T4",
+"2026-T1",
+"2026-T2",
+"2026-T3"
+]
+},
+"repetidos": {
+"Guias de turismo": [
+"2026-T1"
+],
+"Locadoras de veículos": [
+"2026-T1"
+],
+"Turismo náutico e pesca": [
+"2026-T1"
+]
+},
+"hospedagem": [
+{
+"periodo": "2019-T1",
+"tipos": {
+"Hotel": 6
+},
+"meios": 6,
+"unidades": 236,
+"leitos": 428
+},
+{
+"periodo": "2019-T2",
+"tipos": {
+"Hotel": 6
+},
+"meios": 6,
+"unidades": 236,
+"leitos": 428
+},
+{
+"periodo": "2019-T3",
+"tipos": {
+"Hotel": 5
+},
+"meios": 5,
+"unidades": 172,
+"leitos": 256
+},
+{
+"periodo": "2019-T4",
+"tipos": {
+"Hotel": 5
+},
+"meios": 5,
+"unidades": 172,
+"leitos": 256
+},
+{
+"periodo": "2020-T1",
+"tipos": {
+"Hotel": 6
+},
+"meios": 6,
+"unidades": 192,
+"leitos": 308
+},
+{
+"periodo": "2020-T2",
+"tipos": {
+"Hotel": 6
+},
+"meios": 6,
+"unidades": 185,
+"leitos": 400
+},
+{
+"periodo": "2020-T3",
+"tipos": {
+"Hotel": 9
+},
+"meios": 9,
+"unidades": 321,
+"leitos": 592
+},
+{
+"periodo": "2020-T4",
+"tipos": {
+"Hotel": 9
+},
+"meios": 9,
+"unidades": 321,
+"leitos": 592
+},
+{
+"periodo": "2021-T1",
+"tipos": {
+"Hotel": 8
+},
+"meios": 8,
+"unidades": 279,
+"leitos": 502
+},
+{
+"periodo": "2021-T2",
+"tipos": {
+"Hotel": 9
+},
+"meios": 9,
+"unidades": 321,
+"leitos": 592
+},
+{
+"periodo": "2021-T3",
+"tipos": {
+"Hotel": 9
+},
+"meios": 9,
+"unidades": 321,
+"leitos": 592
+},
+{
+"periodo": "2021-T4",
+"tipos": {
+"Hotel": 8
+},
+"meios": 8,
+"unidades": 301,
+"leitos": 540
+},
+{
+"periodo": "2022-T1",
+"tipos": {
+"Hotel": 8
+},
+"meios": 8,
+"unidades": 301,
+"leitos": 540
+},
+{
+"periodo": "2022-T2",
+"tipos": {
+"Hotel": 8
+},
+"meios": 8,
+"unidades": 408,
+"leitos": 640
+},
+{
+"periodo": "2022-T3",
+"tipos": {
+"Hotel": 3
+},
+"meios": 3,
+"unidades": 164,
+"leitos": 317
+},
+{
+"periodo": "2022-T4",
+"tipos": {
+"Hotel": 5
+},
+"meios": 5,
+"unidades": 185,
+"leitos": 421
+},
+{
+"periodo": "2023-T1",
+"tipos": {
+"Hotel": 6
+},
+"meios": 6,
+"unidades": 282,
+"leitos": 518
+},
+{
+"periodo": "2023-T2",
+"tipos": {
+"Hotel": 6
+},
+"meios": 6,
+"unidades": 303,
+"leitos": 554
+},
+{
+"periodo": "2023-T3",
+"tipos": {
+"Hotel": 7
+},
+"meios": 7,
+"unidades": 354,
+"leitos": 644
+},
+{
+"periodo": "2023-T4",
+"tipos": {
+"Hotel": 9
+},
+"meios": 9,
+"unidades": 421,
+"leitos": 733
+},
+{
+"periodo": "2024-T1",
+"tipos": {
+"Hotel": 9
+},
+"meios": 9,
+"unidades": 421,
+"leitos": 733
+},
+{
+"periodo": "2024-T2",
+"tipos": {
+"Hotel": 8
+},
+"meios": 8,
+"unidades": 313,
+"leitos": 533
+},
+{
+"periodo": "2024-T3",
+"tipos": {
+"Hotel": 6
+},
+"meios": 6,
+"unidades": 227,
+"leitos": 380
+},
+{
+"periodo": "2024-T4",
+"tipos": {
+"Hotel": 11
+},
+"meios": 11,
+"unidades": 588,
+"leitos": 1072
+},
+{
+"periodo": "2025-T1",
+"tipos": {
+"Hotel": 11
+},
+"meios": 11,
+"unidades": 588,
+"leitos": 1072
+},
+{
+"periodo": "2025-T2",
+"tipos": {
+"Hotel": 12
+},
+"meios": 12,
+"unidades": 648,
+"leitos": 1152
+},
+{
+"periodo": "2025-T3",
+"tipos": {
+"Hotel": 12
+},
+"meios": 12,
+"unidades": 648,
+"leitos": 1152
+},
+{
+"periodo": "2025-T4",
+"tipos": {
+"Hotel": 12
+},
+"meios": 12,
+"unidades": 624,
+"leitos": 1162
+},
+{
+"periodo": "2026-T1",
+"tipos": {
+"Hotel": 13,
+"Outros": 1
+},
+"meios": 14,
+"unidades": 680,
+"leitos": 1146
+},
+{
+"periodo": "2026-T2",
+"tipos": {
+"Hotel": 14,
+"Outros": 1,
+"Albergue/Hostel": 1,
+"Pousada": 1
+},
+"meios": 17,
+"unidades": 716,
+"leitos": 1201
+},
+{
+"periodo": "2026-T3",
+"tipos": {
+"Hotel": 14,
+"Outros": 1,
+"Albergue/Hostel": 1,
+"Pousada": 1
+},
+"meios": 17,
+"unidades": 716,
+"leitos": 1201
+}
+],
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 14,
+"unidades": 665,
+"leitos": 1132,
+"acessiveis": 121
+},
+{
+"tipo": "Demais tipos",
+"meios": 3,
+"unidades": 51,
+"leitos": 69,
+"acessiveis": 39
+}
+],
+"publicado_em": "2026-12-03"
+}

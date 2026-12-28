@@ -22,7 +22,7 @@ jobs:
       - {name: EGOT PPM, id: egot_ppm, continue-on-error: true, run: python coleta/egot_alimentos.py --output site/data/egot_alimentos.json}
       - {name: EGOT PAM, id: egot_pam, continue-on-error: true, run: python coleta/egot_expansao.py pam --output site/data/egot_pam.json}
       - {name: EGOT Perfil, id: egot_perfil, continue-on-error: true, run: python coleta/egot_expansao.py perfil --output site/data/egot_perfil.json}
-      - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py && python coleta/cadastur_rs.py}
+      - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py && python coleta/cadastur_rs.py && python coleta/cadastur_serie.py}
       - {name: Mapa do Turismo, id: mapatur, continue-on-error: true, run: python coleta/mapatur.py}
       - {name: Fungetur, id: fungetur, continue-on-error: true, run: python coleta/fungetur.py}
       - {name: Fronteira, id: fronteira, continue-on-error: true, run: python coleta/fronteira.py}

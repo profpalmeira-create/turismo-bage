@@ -15,13 +15,13 @@ function barras(el,rows,key,series,fmt,label,opt={}){const nar=el.clientWidth<48
       if(s.sub&&r[s.sub])svg.append('rect').attr('x',x(0)).attr('y',yy).attr('width',x(r[s.sub])-x(0)).attr('height',bh-2).attr('rx',2).style('fill',V('c2')).on('pointermove',ev=>on(ev,`${r[key]}: ${r[s.sub]} ${s.subn}`)).on('pointerleave',off);
       svg.append('text').attr('x',v<0?x(v)-5:x(v)+5).attr('text-anchor',v<0?'end':'start').attr('y',yy+bh/2+3).text(fmt(v,r));});});
   if(mn<0)svg.append('line').attr('x1',x(0)).attr('x2',x(0)).attr('y1',0).attr('y2',H).style('stroke',V('suave'));}
-// linhas; opt.area pinta a primeira serie, opt.fim escreve o nome no fim da linha
+// linhas; opt.area pinta a primeira serie, opt.fim escreve o nome no fim da linha; opt.furos interrompe a linha onde nao ha dado
 function linhas(el,rows,xs,series,ticks,label,opt={}){const H=opt.h??240,{W,svg,on,off}=base(el,H,label);if(!W)return;const m={t:12,r:opt.fim?opt.fim:14,b:26,l:opt.l??42},f=opt.fmt??nf;
   const x=d3.scalePoint(d3.range(rows.length),[m.l,W-m.r]),vs=rows.flatMap(r=>series.map(s=>r[s.f])).filter(v=>v!=null),lo=opt.min??Math.min(0,d3.min(vs)),y=d3.scaleLinear([lo,d3.max(vs)||1],[H-m.b,m.t]).nice(4);
   y.ticks(4).forEach(t=>{svg.append('line').attr('x1',m.l).attr('x2',W-m.r).attr('y1',y(t)).attr('y2',y(t)).style('stroke',t===0?V('suave'):V('linha'));svg.append('text').attr('x',m.l-6).attr('y',y(t)+4).attr('text-anchor','end').text(f(t));});
   const st=Math.max(1,Math.ceil(ticks.length*42/(W-m.l-m.r)));ticks.forEach((t,i)=>{if(i%st===0)svg.append('text').attr('x',x(t.i)).attr('y',H-7).attr('text-anchor',rows.length<8&&t.i===rows.length-1?'end':'middle').text(t.t);});
-  if(opt.area)svg.append('path').datum(rows).attr('d',d3.area((r,i)=>x(i),y(Math.max(lo,0)),r=>y(r[series[0].f]))).style('fill',series[0].c).attr('opacity',.14);
-  let ys=[];series.forEach(s=>{const d=rows.map((r,i)=>[i,r[s.f]]).filter(p=>p[1]!=null);svg.append('path').datum(d).attr('fill','none').style('stroke',s.c).attr('stroke-width',s.w??2).attr('d',d3.line(p=>x(p[0]),p=>y(p[1])));
+  if(opt.area)svg.append('path').datum(rows).attr('d',d3.area((r,i)=>x(i),y(Math.max(lo,0)),r=>y(r[series[0].f])).defined(r=>r[series[0].f]!=null)).style('fill',series[0].c).attr('opacity',.14);
+  let ys=[];series.forEach(s=>{const d=rows.map((r,i)=>[i,r[s.f]]).filter(p=>p[1]!=null);svg.append('path').datum(opt.furos?rows.map((r,i)=>[i,r[s.f]]):d).attr('fill','none').style('stroke',s.c).attr('stroke-width',s.w??2).attr('d',d3.line(p=>x(p[0]),p=>y(p[1])).defined(p=>p[1]!=null));
     const u=d[d.length-1];if(!u)return;svg.append('circle').attr('cx',x(u[0])).attr('cy',y(u[1])).attr('r',3).style('fill',s.c);if(opt.fim)ys.push({n:s.n,x:x(u[0])+7,y:y(u[1])+4,f:s.w>2});});
   ys.sort((a,b)=>a.y-b.y);ys.forEach((p,i)=>{if(i&&p.y-ys[i-1].y<14)p.y=ys[i-1].y+14;svg.append('text').attr('class',p.f?'f':null).attr('x',p.x).attr('y',p.y).text(p.n);});
   const g=svg.append('line').attr('y1',m.t).attr('y2',H-m.b).style('stroke',V('suave')).style('display','none');

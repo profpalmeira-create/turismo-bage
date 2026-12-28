@@ -69,8 +69,8 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 - O2: lista regional vazia (`[]`) em empresas ou emprego é tratada como base indisponível, com fichas preservadas e métricas nulas, nunca como cobertura de 0%.
 - O3: descrição do PR #4 atualizada com testes, CI e pareceres.
 - Integração autorizada pelo titular e executada em 27/12/2026 (commit revisado `b19dc58`, merge `3d0db55`). Publicação concluída na [execução 52155369137](https://github.com/profpalmeira-create/turismo-bage/actions/runs/52155369137).
-- Conferência após a publicação: página com 38 de 38 fichas, em computador e celular; 14 arquivos publicados idênticos aos da `main`; 33 testes aprovados com os dados novos. Em PPM, PAM (culturas agrícolas) e perfil, a coleta atualizou apenas a data. Os valores não foram conferidos contra as fontes oficiais.
-- Limitação conhecida: a execução terminou com alerta porque o portal da ANTT recusou a conexão nas quatro tentativas. A publicação foi concluída e os últimos dados da ANTT foram mantidos.
+- Conferência após a publicação, feita pelo Claude: página com 38 de 38 fichas, em computador e celular; 14 arquivos publicados idênticos aos da `main`; 33 testes aprovados com os dados novos. Em PPM, PAM (culturas agrícolas) e perfil, a coleta atualizou apenas a data. Os valores não foram conferidos contra as fontes oficiais.
+- Limitação conhecida: a execução terminou com alerta porque a rotina não conseguiu estabelecer conexão com o portal da ANTT nas quatro tentativas. A publicação foi concluída e os últimos dados da ANTT foram mantidos.
 
 ### Proposta para decisão do titular — conferir nomes e unidades na coleta agendada (não implementada)
 - Problema: `atualiza.yml` não executa os testes. Se um coletor mudar nome ou unidade, a divergência com o código só aparece na próxima execução da CI, depois de publicada.
@@ -85,3 +85,10 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 4. Tamanho da seção do catálogo no celular.
 5. Investigação da conexão com o portal da ANTT, sem alterar a correção experimental antes de validação.
 6. Proteção da branch `main`, preservando a gravação automática dos dados pela rotina (decisão do titular).
+
+## Painel de Bagé: matriz hoteleira e procedência por gráfico (dez/2026)
+- Série trimestral do Cadastur para Bagé desde 2019, por categoria e por tipo de hospedagem (`coleta/cadastur_serie.py`). Trimestre sem arquivo na origem fica nulo; arquivo idêntico ao do trimestre anterior é sinalizado.
+- Capacidade por tipo só com 3 ou mais estabelecimentos no grupo; os demais vão somados.
+- Fonte, período, periodicidade e última execução da rotina junto de cada gráfico e tabela do painel de Bagé. A data de publicação só aparece quando conhecida (Cadastur e Fungetur).
+- A série trimestral não acompanha a consulta pública do Cadastur, que é contínua: em 28/12/2026 a consulta mostrava 22 agências e o arquivo do 3º trimestre, 21.
+- Pendente: as contagens fixas de `validar-monitor.yml` (11 fontes e 16 indicadores) estão defasadas em relação a `coleta/monitor_fontes.json`.

@@ -1,0 +1,2702 @@
+{
+"versao": 1,
+"arquivos": {
+"Acampamentos turísticos|2019-T1": {
+"marca": "cd494a64-eb0c-47eb-ae61-f825108c113a|2021-10-04T13:39:01.460915",
+"sha": "ebca74983827d6a3",
+"n": 0
+},
+"Acampamentos turísticos|2019-T2": {
+"marca": "48c9a10e-f6ff-4233-b0bc-64c8c5bf8e18|2021-10-04T13:39:27.398386",
+"sha": "b652bc5bb5668b10",
+"n": 0
+},
+"Acampamentos turísticos|2019-T3": {
+"marca": "c5b8bc8c-238b-4508-a14d-9a423f42575f|2021-10-04T13:39:55.098904",
+"sha": "0a4e397f5da5d4e7",
+"n": 0
+},
+"Acampamentos turísticos|2019-T4": {
+"marca": "f1899786-1d46-4bb1-948c-8b9fa41bad41|2021-10-04T13:40:18.888650",
+"sha": "249e94758abb2c25",
+"n": 0
+},
+"Acampamentos turísticos|2020-T1": {
+"marca": "d3fdd20d-0b47-442d-a623-1d57cbb8d80f|2021-10-04T13:40:41.274129",
+"sha": "f95a84ee2161cb36",
+"n": 0
+},
+"Acampamentos turísticos|2020-T2": {
+"marca": "5d070ebe-05f3-4b70-be97-c133e9eff2d1|2021-10-04T13:41:03.448859",
+"sha": "4ba5d400155e3403",
+"n": 0
+},
+"Acampamentos turísticos|2020-T3": {
+"marca": "445ffccd-54f3-4006-8381-e2cbafc3d57e|2021-10-04T13:41:28.964315",
+"sha": "7cd087d84174381b",
+"n": 0
+},
+"Acampamentos turísticos|2020-T4": {
+"marca": "9cfa6a12-3431-4cfd-8bf9-56bb36de6cb0|2021-10-04T13:41:54.622581",
+"sha": "e93bada0ac9a8e44",
+"n": 1
+},
+"Acampamentos turísticos|2021-T1": {
+"marca": "c4828b30-c73e-4410-9273-403902451dfd|2021-10-04T13:42:19.009058",
+"sha": "a72358ecf542ffcc",
+"n": 1
+},
+"Acampamentos turísticos|2021-T2": {
+"marca": "8801c1d5-9859-46f7-ada1-15c34978ca77|2021-10-04T13:42:45.527946",
+"sha": "b1c9635e47eed17c",
+"n": 1
+},
+"Acampamentos turísticos|2021-T3": {
+"marca": "0cb0273c-48bb-472c-a37c-fdafef66ce17|2021-10-28T18:10:49.369487",
+"sha": "90c9fbec06ad5af1",
+"n": 1
+},
+"Acampamentos turísticos|2021-T4": {
+"marca": "50454828-9bb4-4dc8-8322-368a38dc4e6e|2022-04-14T20:08:48.544450",
+"sha": "f8ea94b3f0a4aab2",
+"n": 1
+},
+"Acampamentos turísticos|2022-T1": {
+"marca": "9ee31450-f58a-4aa9-952b-099b79ca9e51|2022-04-28T18:28:49.226440",
+"sha": "2ea4e00589c4d036",
+"n": 1
+},
+"Acampamentos turísticos|2022-T2": {
+"marca": "f82a3a0f-e08d-4505-b893-8b99fdbfc381|2022-08-02T19:23:28.298306",
+"sha": "6ad470d9e03a14f5",
+"n": 1
+},
+"Acampamentos turísticos|2022-T3": {
+"marca": "74949497-281a-47b3-bc8a-5adb45707f0e|2022-11-09T14:52:27.091099",
+"sha": "9dbce649cb56df21",
+"n": 1
+},
+"Acampamentos turísticos|2022-T4": {
+"marca": "6e5b4535-ee94-4ac9-be9b-0b5ae77d309c|2024-01-29T16:59:18.829694",
+"sha": "206f361815235edc",
+"n": 0
+},
+"Acampamentos turísticos|2023-T1": {
+"marca": "e3752208-10ae-47af-9728-ba9cdab98d9e|2024-01-29T13:19:28.234716",
+"sha": "fa6dc7719c5ffa8e",
+"n": 0
+},
+"Acampamentos turísticos|2023-T2": {
+"marca": "b0e30c76-a0ce-4d38-b257-43b8237b8209|2023-08-17T18:38:24.651207",
+"sha": "a027112db4924eb9",
+"n": 0
+},
+"Acampamentos turísticos|2023-T3": {
+"marca": "6c2eaef2-6fcc-4ce6-bb65-dc402ef43b48|2023-10-02T11:52:09.016376",
+"sha": "7da63954b65f4640",
+"n": 0
+},
+"Acampamentos turísticos|2023-T4": {
+"marca": "749ff67f-e310-41df-8a10-2d4408547e53|2024-01-29T17:50:38.602282",
+"sha": "7dfea0600b5d386a",
+"n": 0
+},
+"Acampamentos turísticos|2024-T1": {
+"marca": "41c3f4ae-c08f-463c-a31a-a36227fe49e0|2024-04-03T18:19:28.682046",
+"sha": "e2c0505337d945a0",
+"n": 0
+},
+"Acampamentos turísticos|2024-T2": {
+"marca": "60ed83ae-4465-41a5-9190-c697b1233a19|2024-07-03T14:23:05.958050",
+"sha": "c0e08978f425aefb",
+"n": 0
+},
+"Acampamentos turísticos|2024-T3": {
+"marca": "deeca176-1d5b-4499-a09a-3b176735f7a3|2024-10-08T14:17:50.995546",
+"sha": "6bdad681c35a0c9c",
+"n": 0
+},
+"Acampamentos turísticos|2024-T4": {
+"marca": "d04456d4-2f28-4d36-a29d-8941157a6983|2026-03-16T17:46:36.333877",
+"sha": "5b381c9f4f8fe998",
+"n": 0
+},
+"Acampamentos turísticos|2025-T1": {
+"marca": "63449404-d460-42db-8261-7611df31ee75|2026-03-18T20:08:15.286955",
+"sha": "c0df9b4176a2a9ab",
+"n": 0
+},
+"Acampamentos turísticos|2025-T2": {
+"marca": "df4c5179-8860-48ed-b6e7-e0255a02077d|2026-03-18T20:45:11.515717",
+"sha": "48af6964a488cc19",
+"n": 0
+},
+"Acampamentos turísticos|2025-T3": {
+"marca": "87cdb377-ce7e-4c9c-97ec-7b9f4271dc13|2026-03-19T12:02:00.977519",
+"sha": "d4f7c8f96af1eb7b",
+"n": 0
+},
+"Acampamentos turísticos|2025-T4": {
+"marca": "e024d51c-672e-4cd4-b9c2-d83c7b3990ee|2026-12-01T20:21:23.539982",
+"sha": "9a2214d61cf6b762",
+"n": 0
+},
+"Acampamentos turísticos|2026-T1": {
+"marca": "9e10019b-a23e-4c20-b325-d9b62a5c0252|2026-12-02T20:33:02.422547",
+"sha": "9fb75e9cbf5006ad",
+"n": 1
+},
+"Acampamentos turísticos|2026-T2": {
+"marca": "ffab3d48-7d5a-446e-89d5-18373b4ce1eb|2026-12-02T22:59:40.022930",
+"sha": "95d1a5e61dc743a4",
+"n": 1
+},
+"Acampamentos turísticos|2026-T3": {
+"marca": "20badf10-9918-405c-983a-34ebad62154a|2026-12-03T01:51:04.729047",
+"sha": "8ff6a663839281de",
+"n": 1
+},
+"Agências de turismo|2019-T1": {
+"marca": "b73898de-ff7e-4a62-a995-472965054a76|2021-10-04T18:14:15.699966",
+"sha": "c004ef88aa7964af",
+"n": 17
+},
+"Agências de turismo|2019-T2": {
+"marca": "96d7600e-5f3c-4401-bd90-551b1aceb974|2021-10-04T18:14:44.065744",
+"sha": "96dc5986228c32f0",
+"n": 17
+},
+"Agências de turismo|2019-T3": {
+"marca": "ef7745f5-3827-4597-b2c0-48dc7de7e5e5|2021-10-04T18:15:14.980913",
+"sha": "39a2336194cb3bb6",
+"n": 18
+},
+"Agências de turismo|2019-T4": {
+"marca": "360f04bb-fe22-4893-8a8c-e07854b81a8e|2021-10-04T18:15:53.804120",
+"sha": "75aadd63129d34b8",
+"n": 18
+},
+"Agências de turismo|2020-T1": {
+"marca": "45e15d96-29d8-42e6-b551-ec01a810b290|2021-10-04T18:16:27.165732",
+"sha": "9837520a5ba8e8e5",
+"n": 19
+},
+"Agências de turismo|2020-T2": {
+"marca": "d4faba59-db3c-465e-88fa-d13fe0c786e2|2021-10-04T18:16:57.595421",
+"sha": "62551ae996eefea4",
+"n": 19
+},
+"Agências de turismo|2020-T3": {
+"marca": "f3d81157-5d66-4968-add5-29890785c2c0|2021-10-04T18:17:30.631837",
+"sha": "35adaa41aad33c2a",
+"n": 20
+},
+"Agências de turismo|2020-T4": {
+"marca": "ab4028ab-d7bf-43df-93c6-c72caec89501|2021-10-04T18:18:08.304540",
+"sha": "80528bb849c5060a",
+"n": 19
+},
+"Agências de turismo|2021-T1": {
+"marca": "d91e5d69-4f87-4d9d-a286-175a0e706802|2021-10-04T18:18:50.645052",
+"sha": "1543a5617173d496",
+"n": 20
+},
+"Agências de turismo|2021-T2": {
+"marca": "d739bd71-7ff5-4568-a016-cb1b9064ffa0|2021-10-04T18:19:34.272732",
+"sha": "c9a733f6f93fda87",
+"n": 18
+},
+"Agências de turismo|2021-T3": {
+"marca": "5f85cc4b-1e63-439b-8795-b8495f6cb0eb|2021-10-28T12:49:07.932195",
+"sha": "76e068fe2d6e9da3",
+"n": 20
+},
+"Agências de turismo|2021-T4": {
+"marca": "57728f56-303a-455a-bd7d-e446ac3ad60f|2022-04-14T20:14:10.041562",
+"sha": "29680930b84f6212",
+"n": 19
+},
+"Agências de turismo|2022-T1": {
+"marca": "aa52ea02-4574-4c5a-ab1d-0ed704274709|2022-04-28T18:28:08.557711",
+"sha": "fe6cb0763f3068f9",
+"n": 20
+},
+"Agências de turismo|2022-T2": {
+"marca": "89525f52-9b7c-44e3-893b-ed20d9e7d4c8|2022-08-04T20:20:43.287358",
+"sha": "3294c8ed6f52b8e9",
+"n": 21
+},
+"Agências de turismo|2022-T3": {
+"marca": "acd96cb3-97f6-40cc-82a1-7731d0fc7134|2022-11-09T15:06:08.190917",
+"sha": "60b6f62f67493f54",
+"n": 18
+},
+"Agências de turismo|2022-T4": {
+"marca": "1d1891e6-1db2-4969-8c25-38be0e5363cf|2024-01-29T16:59:53.721800",
+"sha": "cd7361a2faf8ab68",
+"n": 20
+},
+"Agências de turismo|2023-T1": {
+"marca": "790add81-2204-4fed-b45f-81ec0c83e172|2024-02-19T12:17:51.220549",
+"sha": "7482b7222ca6576d",
+"n": 21
+},
+"Agências de turismo|2023-T2": {
+"marca": "46ff0e87-d4b8-47dc-bc45-549877ec23fd|2023-08-17T18:43:10.517650",
+"sha": "b6979f64415f4907",
+"n": 23
+},
+"Agências de turismo|2023-T3": {
+"marca": "c4424b67-bd5b-4f97-8f58-213b4b2bbfdf|2023-10-02T11:53:41.521373",
+"sha": "5555ed8b4ce5792a",
+"n": 21
+},
+"Agências de turismo|2023-T4": {
+"marca": "9019b21e-7fce-4586-ab2d-9a363b1bde97|2024-01-29T18:02:35.722570",
+"sha": "93eaf20e1d34048a",
+"n": 20
+},
+"Agências de turismo|2024-T1": {
+"marca": "d0edd358-a502-45eb-af90-3bd8ef9e8aa1|2024-04-03T17:09:09.802336",
+"sha": "6e8b1ebf42903a6e",
+"n": 21
+},
+"Agências de turismo|2024-T2": {
+"marca": "751e296c-4198-4d98-8c01-3bcfcf78aca8|2024-07-03T14:47:01.174019",
+"sha": "c7519988fc49a236",
+"n": 24
+},
+"Agências de turismo|2024-T3": {
+"marca": "1ae0dd18-5b1f-4f5b-ad45-f83c03f5d134|2024-10-08T13:40:28.569164",
+"sha": "7c0b2077afc9f7b9",
+"n": 22
+},
+"Agências de turismo|2024-T4": {
+"marca": "62265931-03d3-41e8-863d-3f9f6338c636|2026-03-16T17:45:52.419038",
+"sha": "18d98c2ae0feebfa",
+"n": 20
+},
+"Agências de turismo|2025-T1": {
+"marca": "d1adaede-1266-4a9d-8b9e-e5926be476b2|2026-03-18T20:09:09.055526",
+"sha": "91d40e4be0a91700",
+"n": 21
+},
+"Agências de turismo|2025-T2": {
+"marca": "4faf72c3-f84c-4df4-b062-6eec48cb8a35|2026-03-18T20:44:15.832024",
+"sha": "f816e6d9e8854905",
+"n": 21
+},
+"Agências de turismo|2025-T3": {
+"marca": "67f1be58-7500-4634-acd8-cd6fad376c02|2026-03-19T12:02:43.733035",
+"sha": "f83d3cbfafa372e8",
+"n": 21
+},
+"Agências de turismo|2025-T4": {
+"marca": "55504a71-36f8-4e77-99d3-f3a53c4f79d0|2026-12-01T20:22:50.799969",
+"sha": "b53fc8c68a4f3704",
+"n": 23
+},
+"Agências de turismo|2026-T1": {
+"marca": "bd784703-c82b-44ca-a318-514f9ced593b|2026-12-02T20:28:40.663756",
+"sha": "81c91d1cbdea54b4",
+"n": 19
+},
+"Agências de turismo|2026-T2": {
+"marca": "c0a6765f-c999-4c80-baeb-c0677cdfaa82|2026-12-02T23:43:44.412721",
+"sha": "35f7befbd95cd587",
+"n": 20
+},
+"Agências de turismo|2026-T3": {
+"marca": "cf773cef-d12d-4564-82b9-0edd18895d41|2026-12-03T01:45:22.035481",
+"sha": "6556541287e5cae8",
+"n": 21
+},
+"Casas de espetáculos|2019-T1": {
+"marca": "f6d72e83-8ba1-4f2b-bba3-873072244d3d|2021-10-04T19:07:33.531199",
+"sha": "e9b8715a8647b5de",
+"n": 0
+},
+"Casas de espetáculos|2019-T2": {
+"marca": "913de41c-b644-444d-8aef-f638090afd65|2021-10-04T19:07:56.640338",
+"sha": "3b3899ffa80c4368",
+"n": 0
+},
+"Casas de espetáculos|2019-T3": {
+"marca": "181e013f-67a6-4c49-94ba-8d2c78ddae38|2021-10-04T19:08:14.621894",
+"sha": "26605de70ed79bf8",
+"n": 0
+},
+"Casas de espetáculos|2019-T4": {
+"marca": "f88427aa-fb23-4c5d-958e-37c5ffdd3a1e|2021-10-04T19:08:40.873497",
+"sha": "75beef9870226ff9",
+"n": 0
+},
+"Casas de espetáculos|2020-T1": {
+"marca": "4b92f52e-d8c3-4d00-947f-1bfb2acc8994|2021-10-04T19:09:54.240138",
+"sha": "59ac909ad7bad040",
+"n": 0
+},
+"Casas de espetáculos|2020-T2": {
+"marca": "5df31ce5-aafd-4f89-8583-8b8ce8ee4fd7|2021-10-04T19:10:17.859449",
+"sha": "1cee2594d9ad5dca",
+"n": 0
+},
+"Casas de espetáculos|2020-T3": {
+"marca": "7ece0790-c7f1-4ccd-9c87-16b21d4a201a|2021-10-04T19:10:39.617374",
+"sha": "f03c7ed2ac7aaa99",
+"n": 0
+},
+"Casas de espetáculos|2020-T4": {
+"marca": "3924d533-bff9-408b-bee8-810da0ad3803|2021-10-04T19:10:59.483278",
+"sha": "38079d9feafdd0c5",
+"n": 0
+},
+"Casas de espetáculos|2021-T1": {
+"marca": "1427d442-5aaf-4c10-9c8b-88044158de09|2021-10-04T19:11:14.503971",
+"sha": "0a89989a88354d16",
+"n": 0
+},
+"Casas de espetáculos|2021-T2": {
+"marca": "5e28deb9-beed-407c-bd8e-61cb6cf8ffc9|2021-10-04T19:11:32.227272",
+"sha": "76ff7982b9a55a8d",
+"n": 0
+},
+"Casas de espetáculos|2021-T3": {
+"marca": "f29652a5-2ece-474d-9e61-de89672a9854|2021-10-28T17:55:30.945275",
+"sha": "aceb576d0a745cf4",
+"n": 0
+},
+"Casas de espetáculos|2021-T4": {
+"marca": "dd3d1cab-bc28-49cb-9b28-41c021daa188|2022-04-14T20:19:00.738527",
+"sha": "ecec32293cf34edf",
+"n": 0
+},
+"Casas de espetáculos|2022-T1": {
+"marca": "8908f4b3-40db-4dfb-8d3c-c13fcc585e50|2022-04-28T18:27:05.765093",
+"sha": "6cf0aaa8f0f996fa",
+"n": 0
+},
+"Casas de espetáculos|2022-T2": {
+"marca": "b2872186-bb0d-45c2-81c2-5af85dbdd306|2022-08-04T20:22:39.926915",
+"sha": "25ef59ce32f30f44",
+"n": 0
+},
+"Casas de espetáculos|2022-T3": {
+"marca": "67cd4597-f284-423d-81cc-54e913c7cb35|2022-11-09T17:14:41.415122",
+"sha": "5d997b7f4c44f5c2",
+"n": 0
+},
+"Casas de espetáculos|2022-T4": {
+"marca": "0d1e9dc1-aec2-49d9-a377-ba3097db9fa2|2024-01-29T17:00:22.842405",
+"sha": "4abb41d30ea78f7b",
+"n": 0
+},
+"Casas de espetáculos|2023-T1": {
+"marca": "369684a1-2a84-4ee4-81d1-9943059a7f11|2024-01-29T13:18:06.128404",
+"sha": "0f189340d185a1b7",
+"n": 0
+},
+"Casas de espetáculos|2023-T2": {
+"marca": "e901cc1a-e828-43ea-b2fd-327cd63cbdf1|2023-08-17T18:58:34.931121",
+"sha": "2f034591e0792a50",
+"n": 0
+},
+"Casas de espetáculos|2023-T3": {
+"marca": "41b2fb8d-91d1-423a-a9d8-465a93678d06|2023-10-02T11:54:45.307301",
+"sha": "b2360dafd0581da5",
+"n": 0
+},
+"Casas de espetáculos|2023-T4": {
+"marca": "1ff21e2d-54f5-4e52-bf61-6062c0ae808c|2024-01-29T18:04:34.335625",
+"sha": "b579a4c68eca7d2a",
+"n": 0
+},
+"Casas de espetáculos|2024-T1": {
+"marca": "184bc54e-a6dc-40bb-bd6c-bc2bb87a32dc|2024-06-04T17:03:26.953733",
+"sha": "ea74c0f70e0ba8f8",
+"n": 0
+},
+"Casas de espetáculos|2024-T2": {
+"marca": "5df024e9-5748-4f2b-af48-92587005a9e3|2024-07-03T14:17:07.411744",
+"sha": "28111f65f5c35434",
+"n": 0
+},
+"Casas de espetáculos|2024-T3": {
+"marca": "a43da3c8-9701-4f0d-a54c-f3b152cc499e|2024-10-08T14:19:48.982310",
+"sha": "6e962839e5c98df1",
+"n": 0
+},
+"Casas de espetáculos|2024-T4": {
+"marca": "44d4b516-b9c1-49db-9e2a-d8f2fbd50630|2026-03-16T17:45:19.134742",
+"sha": "253528d3cbbb5fbf",
+"n": 0
+},
+"Casas de espetáculos|2025-T1": {
+"marca": "47b1a11a-ee21-4974-8a7a-8e001cb1e8cb|2026-03-18T20:09:39.210699",
+"sha": "943f4cd332c2a811",
+"n": 0
+},
+"Casas de espetáculos|2025-T2": {
+"marca": "14417ba8-25b0-4179-89ee-2cca18cf2893|2026-03-18T20:43:37.889191",
+"sha": "f567363a18bfcfa1",
+"n": 0
+},
+"Casas de espetáculos|2025-T3": {
+"marca": "2479264c-37ca-42ff-8ba1-9c6a78b347fe|2026-03-19T12:03:10.518568",
+"sha": "a02d6144fb6d1baa",
+"n": 0
+},
+"Casas de espetáculos|2025-T4": {
+"marca": "3a3c043d-00b2-4ddc-a8af-2b5eda6a27f7|2026-12-01T20:24:14.955660",
+"sha": "29450b63dfdc5f80",
+"n": 0
+},
+"Casas de espetáculos|2026-T1": {
+"marca": "df3da8ba-d484-41bb-b188-4adea693397a|2026-12-02T20:26:45.912639",
+"sha": "59de922c2b500107",
+"n": 1
+},
+"Casas de espetáculos|2026-T2": {
+"marca": "323ea4ce-a42c-46a0-ba16-fd3bed265982|2026-12-02T23:45:37.744019",
+"sha": "b35ce3e2a63f6013",
+"n": 2
+},
+"Casas de espetáculos|2026-T3": {
+"marca": "4f527528-223b-4aec-8e67-2b21beb5664e|2026-12-03T01:35:03.014788",
+"sha": "716558097dda38e9",
+"n": 2
+},
+"Centros de convenções|2019-T1": {
+"marca": "dc3b5591-5d5a-4105-a1c1-27fb37241d6f|2021-10-05T21:31:08.830630",
+"sha": "b32c9dd9f33fa4a7",
+"n": 0
+},
+"Centros de convenções|2019-T2": {
+"marca": "04938dec-78cf-42fd-95a9-e754ed8a3b6d|2021-10-05T21:31:26.746958",
+"sha": "e0009c10b7abb1e9",
+"n": 0
+},
+"Centros de convenções|2019-T3": {
+"marca": "e1aea0bf-e820-4b86-a8d9-8f3b015fbfdc|2021-10-05T21:31:44.587761",
+"sha": "66ebaf1d49605924",
+"n": 0
+},
+"Centros de convenções|2019-T4": {
+"marca": "01119d3d-49c3-4db5-bbc6-1727d404d34c|2021-10-05T21:34:34.126472",
+"sha": "21b552835ec82ad6",
+"n": 0
+},
+"Centros de convenções|2020-T1": {
+"marca": "962c42c0-7373-4cb5-980b-d3ac3beac8c1|2021-10-05T21:35:12.272166",
+"sha": "611342def09c1e3c",
+"n": 0
+},
+"Centros de convenções|2020-T2": {
+"marca": "cc98cec8-fe14-4883-8eca-c9bedc59f621|2021-10-05T21:35:31.882100",
+"sha": "d44a69099b66c03c",
+"n": 0
+},
+"Centros de convenções|2020-T3": {
+"marca": "715638ec-f504-4392-8e62-98ebf195d3f0|2021-10-05T21:35:51.198630",
+"sha": "2dbdce7763c103e2",
+"n": 0
+},
+"Centros de convenções|2020-T4": {
+"marca": "cc4fad61-b0be-4a47-842d-57c1f53cf84b|2021-10-05T21:36:11.358491",
+"sha": "d963762f0792636b",
+"n": 0
+},
+"Centros de convenções|2021-T1": {
+"marca": "77b33c50-92ca-4386-bf31-6f1e032ded0b|2021-10-05T21:36:34.105837",
+"sha": "8506d20cdccd12e3",
+"n": 0
+},
+"Centros de convenções|2021-T2": {
+"marca": "ebf6ea8b-5987-494e-ae51-86d4b796e71d|2021-10-05T21:36:54.803078",
+"sha": "73973cc457ba9b45",
+"n": 0
+},
+"Centros de convenções|2021-T3": {
+"marca": "40e04bd3-ce99-4b06-acd5-b0f4fcced968|2021-10-28T17:52:04.495141",
+"sha": "840f850dcd6c0b44",
+"n": 0
+},
+"Centros de convenções|2021-T4": {
+"marca": "438f9fb5-05b0-402b-9ef0-b4b51ef07b0c|2022-04-14T20:21:57.270852",
+"sha": "216ae4eecbf16116",
+"n": 0
+},
+"Centros de convenções|2022-T1": {
+"marca": "7c014e0c-0b3b-4804-ad75-53a039b81d45|2022-04-28T18:26:08.340644",
+"sha": "63636c253046bfac",
+"n": 0
+},
+"Centros de convenções|2022-T2": {
+"marca": "f32dab2e-54ef-425b-b987-1f5abf0ea686|2022-08-04T20:23:53.858965",
+"sha": "a14345f35d1980c6",
+"n": 0
+},
+"Centros de convenções|2022-T3": {
+"marca": "d56e4269-28dd-49b0-8461-10bb1f5dc8c0|2022-11-09T17:18:19.087034",
+"sha": "1eb51ae325e83890",
+"n": 0
+},
+"Centros de convenções|2022-T4": {
+"marca": "5ebf6475-1e63-48c8-bdbe-5627ddcb53ec|2024-01-29T17:00:50.406515",
+"sha": "b02d1b2add75d87b",
+"n": 0
+},
+"Centros de convenções|2023-T1": {
+"marca": "66b880ef-1188-4c25-9a43-b5f71e84be27|2024-01-29T13:17:33.251747",
+"sha": "fb377bbebd369a63",
+"n": 0
+},
+"Centros de convenções|2023-T2": {
+"marca": "0454dbd7-8e6d-4b0e-b21b-63f040c0088b|2023-08-17T19:03:05.638507",
+"sha": "9d15f93aabcf18c1",
+"n": 0
+},
+"Centros de convenções|2023-T3": {
+"marca": "d54ab208-aa82-4ad2-9408-a480f0e8a05d|2023-10-02T11:55:23.068597",
+"sha": "4fff04d38ef7981b",
+"n": 0
+},
+"Centros de convenções|2023-T4": {
+"marca": "116f71aa-4fdc-4b19-a84c-c889605a61d2|2024-01-29T18:14:58.238938",
+"sha": "e73ab91ebaad5f6c",
+"n": 0
+},
+"Centros de convenções|2024-T1": {
+"marca": "1804e2be-11e5-4455-bf49-4191c0a1f940|2024-04-03T17:43:28.280653",
+"sha": "041f4d2d15faf8bc",
+"n": 0
+},
+"Centros de convenções|2024-T2": {
+"marca": "bf4e231c-8941-461b-b585-54d66c6e2f59|2024-07-03T14:25:07.864663",
+"sha": "c4786046b956643b",
+"n": 0
+},
+"Centros de convenções|2024-T3": {
+"marca": "be697859-101f-4dc3-b8a9-d08cf891e958|2024-10-08T14:15:23.655598",
+"sha": "963cd6f86ad720f2",
+"n": 0
+},
+"Centros de convenções|2024-T4": {
+"marca": "048e50c7-a103-4a9b-8f85-1b243eba8542|2026-03-16T17:44:34.367026",
+"sha": "79073dd56677dee1",
+"n": 0
+},
+"Centros de convenções|2025-T1": {
+"marca": "e66b4993-a730-4319-932d-035ec7aa176c|2026-03-18T20:13:06.503062",
+"sha": "b2f52d4867b2bb8d",
+"n": 0
+},
+"Centros de convenções|2025-T2": {
+"marca": "b8b6e6ce-9f4c-4a45-b49b-1b4f0fbdffb1|2026-03-18T20:43:08.880558",
+"sha": "90fbf5abf658e9bd",
+"n": 0
+},
+"Centros de convenções|2025-T3": {
+"marca": "8743a3a4-f481-437f-84c2-e19f2c20835e|2026-03-19T12:03:42.319871",
+"sha": "2ba149a6f64dc512",
+"n": 0
+},
+"Centros de convenções|2025-T4": {
+"marca": "aeac47d8-ca22-4c1a-96a2-04f5b85f9458|2026-12-01T20:26:15.918438",
+"sha": "29450b63dfdc5f80",
+"n": 0
+},
+"Centros de convenções|2026-T1": {
+"marca": "b51c61db-c2b1-4a53-84a3-df10c549e5bb|2026-12-02T20:23:27.001906",
+"sha": "c9079848e971b95f",
+"n": 0
+},
+"Centros de convenções|2026-T2": {
+"marca": "4102d5de-ca83-493d-9ca6-4b21b890c605|2026-12-02T23:47:52.532736",
+"sha": "11b93cd71e937164",
+"n": 0
+},
+"Centros de convenções|2026-T3": {
+"marca": "9b5bc9ec-784f-4f6d-8cf0-e421757bd7d7|2026-12-03T01:31:46.785274",
+"sha": "2cc4ce02c66677d4",
+"n": 0
+},
+"Entretenimento e lazer|2019-T1": {
+"marca": "6e93a390-cd1c-4544-871c-c102cf31a39f|2021-10-15T13:19:28.419404",
+"sha": "78b3666344a2b7c5",
+"n": 0
+},
+"Entretenimento e lazer|2019-T2": {
+"marca": "6a199072-60ce-4e49-b9f1-1fed0d608967|2021-10-15T13:19:49.958637",
+"sha": "6587fa0bf9e4a029",
+"n": 0
+},
+"Entretenimento e lazer|2019-T3": {
+"marca": "d98a9ea9-9f0b-4449-9515-f331d841007c|2021-10-15T13:20:09.352499",
+"sha": "9e98713023923f21",
+"n": 0
+},
+"Entretenimento e lazer|2019-T4": {
+"marca": "74ae1336-4a77-464a-9b2c-0035103350b3|2021-10-15T13:20:29.357477",
+"sha": "fe2f4c134d16ba8d",
+"n": 0
+},
+"Entretenimento e lazer|2020-T1": {
+"marca": "5a22f0df-d3a4-4922-865e-00e203467e47|2021-10-15T13:20:47.484891",
+"sha": "b31966386197c461",
+"n": 0
+},
+"Entretenimento e lazer|2020-T2": {
+"marca": "cb1917a2-93dc-40aa-ac4b-3a3b36d1f655|2021-10-15T13:21:03.971305",
+"sha": "f2174cf68dc01d29",
+"n": 0
+},
+"Entretenimento e lazer|2020-T3": {
+"marca": "2fc77be1-a466-41f6-b235-9bfe484e2a0a|2021-10-15T13:21:35.329381",
+"sha": "7082354e9bf7ea17",
+"n": 0
+},
+"Entretenimento e lazer|2020-T4": {
+"marca": "3fd7fc51-640f-4b08-9910-626fa077472e|2021-10-15T13:25:58.321470",
+"sha": "4ca8d12018023faf",
+"n": 0
+},
+"Entretenimento e lazer|2021-T1": {
+"marca": "11b5634e-1e44-4660-8c40-f794fca2ee80|2021-10-15T13:26:53.514078",
+"sha": "4c46962223d8f58d",
+"n": 0
+},
+"Entretenimento e lazer|2021-T2": {
+"marca": "32ae3630-d21e-4839-a6f4-4885cd313bed|2021-10-15T13:27:11.246268",
+"sha": "c26b6431d9794cfd",
+"n": 0
+},
+"Entretenimento e lazer|2021-T3": {
+"marca": "dd81b66d-aca7-4920-b64f-26b853b0eda6|2021-10-28T15:02:32.796009",
+"sha": "8c35a334c74ea352",
+"n": 0
+},
+"Entretenimento e lazer|2021-T4": {
+"marca": "8f617b9b-a996-456d-8678-d04115fc3553|2022-04-14T20:27:43.814062",
+"sha": "9aded0bcd14333e2",
+"n": 0
+},
+"Entretenimento e lazer|2022-T1": {
+"marca": "5837f164-10ae-474f-ac64-c402cb97dafc|2022-04-28T18:23:32.384319",
+"sha": "77b835b5b26e8d0b",
+"n": 0
+},
+"Entretenimento e lazer|2022-T2": {
+"marca": "833e4cd7-0cb1-44b3-8f2e-8f27164a1fbb|2022-08-04T20:27:21.400710",
+"sha": "0141eab24ffe1986",
+"n": 0
+},
+"Entretenimento e lazer|2022-T3": {
+"marca": "6f98c70b-fbfc-44d0-829a-6e86ca62db00|2022-11-09T17:27:05.352120",
+"sha": "70a13e47fb75987c",
+"n": 0
+},
+"Entretenimento e lazer|2022-T4": {
+"marca": "a16ceaa5-5a4c-4193-9d2c-971a6d7be1e8|2024-01-29T17:05:14.121391",
+"sha": "53320b4a87acca57",
+"n": 0
+},
+"Entretenimento e lazer|2023-T1": {
+"marca": "c4f210c5-c68a-49b3-a749-5fc1aedb9bf0|2024-01-29T13:12:28.777395",
+"sha": "3aa5c14d33467d78",
+"n": 0
+},
+"Entretenimento e lazer|2023-T2": {
+"marca": "7b9c2186-a325-4610-8c56-69be18349733|2023-08-17T19:10:17.869673",
+"sha": "56d4995f74c2b745",
+"n": 0
+},
+"Entretenimento e lazer|2023-T3": {
+"marca": "be22f7e7-63a1-4344-81a2-f180b961e071|2023-10-02T11:56:45.730349",
+"sha": "65866098106a746e",
+"n": 0
+},
+"Entretenimento e lazer|2023-T4": {
+"marca": "94cb3684-63c4-484e-b0db-c43bf1ccc67b|2024-01-29T19:06:36.637470",
+"sha": "c98964a2ab56d881",
+"n": 0
+},
+"Entretenimento e lazer|2024-T1": {
+"marca": "5ffd7737-26c0-40f7-88f5-5ae55db60b40|2024-04-03T17:34:52.285113",
+"sha": "d5011369730191ad",
+"n": 0
+},
+"Entretenimento e lazer|2024-T2": {
+"marca": "3eba4f79-6bf1-4964-9e25-2b8f34c4d88c|2024-07-03T14:34:40.098010",
+"sha": "7d4e9c088cc2f7cf",
+"n": 0
+},
+"Entretenimento e lazer|2024-T3": {
+"marca": "1848be57-4116-4061-9d0e-aabd9634d352|2024-10-08T13:52:16.357219",
+"sha": "905abbe2b996d25f",
+"n": 0
+},
+"Entretenimento e lazer|2024-T4": {
+"marca": "b046a424-fb0c-463e-81f4-ab82a70219ab|2025-01-15T16:49:47.661446",
+"sha": "d5417a0e7f16e14e",
+"n": 0
+},
+"Guias de turismo|2019-T1": {
+"marca": "b6f01d85-71dd-4ec0-a8f1-55a9b3eebf8f|2021-09-08T20:53:37.126198",
+"sha": "c06a20e246bdd523",
+"n": 49
+},
+"Guias de turismo|2019-T2": {
+"marca": "f8be31a4-bc72-40c5-a783-959dd55925aa|2021-09-08T20:54:03.839434",
+"sha": "ce7220a415d6c479",
+"n": 43
+},
+"Guias de turismo|2019-T3": {
+"marca": "faaa2e4c-5d5b-4df0-b575-7253211bae5a|2021-09-08T20:54:36.112213",
+"sha": "06118afd302366a0",
+"n": 45
+},
+"Guias de turismo|2019-T4": {
+"marca": "8602eede-a0c3-4a1e-a755-7bd24bf0cb4c|2021-09-08T20:55:34.995684",
+"sha": "a15bee9d2f5e6c67",
+"n": 45
+},
+"Guias de turismo|2020-T1": {
+"marca": "9802e6e5-b2e9-47d0-9167-0477a9277c5a|2021-09-08T20:56:56.345624",
+"sha": "5f716787d704ef93",
+"n": 45
+},
+"Guias de turismo|2020-T2": {
+"marca": "cc1fc5b1-fd1b-41ed-b12e-cd228f6ede6a|2021-09-08T20:57:20.082080",
+"sha": "bf9c7a7cedba46ce",
+"n": 43
+},
+"Guias de turismo|2020-T3": {
+"marca": "121a8777-75f4-4158-bf39-000d1de84ede|2021-09-08T20:57:49.589577",
+"sha": "fa59a427a406e992",
+"n": 46
+},
+"Guias de turismo|2020-T4": {
+"marca": "5480af91-4195-42ec-a7ec-b543c84bf62b|2021-09-08T20:58:22.455134",
+"sha": "355c0bedbb6ecebd",
+"n": 46
+},
+"Guias de turismo|2021-T1": {
+"marca": "e0a5650e-74c0-46ab-a988-eaa2da515223|2021-09-08T20:59:26.153183",
+"sha": "429219e9f9ccc952",
+"n": 45
+},
+"Guias de turismo|2021-T2": {
+"marca": "ffe5f525-3e8a-40d3-98f2-a71cc3ed24d3|2021-09-08T21:00:00.285184",
+"sha": "43dcb0067748f313",
+"n": 47
+},
+"Guias de turismo|2021-T3": {
+"marca": "8852e3b9-a6f0-4e79-89a8-6e44e1183717|2021-10-27T18:33:08.510433",
+"sha": "c1fc9ab12ba56448",
+"n": 48
+},
+"Guias de turismo|2021-T4": {
+"marca": "211e46cd-a7ea-4e66-8d3e-9fecc6d0ee35|2022-04-14T20:30:20.490215",
+"sha": "e51f1859486dda96",
+"n": 43
+},
+"Guias de turismo|2022-T1": {
+"marca": "9d43db21-76a7-4460-83bc-5d68d9e6684a|2022-04-28T18:22:46.124968",
+"sha": "3c14bc15e60dc0d6",
+"n": 43
+},
+"Guias de turismo|2022-T2": {
+"marca": "3072888f-1e23-438c-b03a-20bb8e6e38d8|2022-08-04T20:28:26.346334",
+"sha": "81a59f33f07a75e8",
+"n": 42
+},
+"Guias de turismo|2022-T3": {
+"marca": "9223b670-a261-45f8-96bb-9a1f9113ded8|2022-11-09T17:29:34.004349",
+"sha": "44a0e1a8b26c0d28",
+"n": 35
+},
+"Guias de turismo|2022-T4": {
+"marca": "6656af46-6829-4d39-9a8c-ca07f445daed|2024-01-29T16:57:47.059951",
+"sha": "11fdfe75772f2b0c",
+"n": 33
+},
+"Guias de turismo|2023-T1": {
+"marca": "a4276342-ab67-4452-bfb9-6c410458e7ae|2024-01-29T13:15:53.326154",
+"sha": "044604db70c3671c",
+"n": 33
+},
+"Guias de turismo|2023-T2": {
+"marca": "c6248667-4c78-4286-a44c-1c5c1b24efef|2023-08-17T19:14:16.144544",
+"sha": "3cef7aaf31002675",
+"n": 34
+},
+"Guias de turismo|2023-T3": {
+"marca": "c963e515-021c-4e1d-af14-6086a8b1385a|2023-10-02T11:57:29.798449",
+"sha": "ecf900aa659d35b3",
+"n": 34
+},
+"Guias de turismo|2023-T4": {
+"marca": "cb9337fd-9f2c-40e6-b445-c482b36c55bd|2024-01-09T17:10:51.516887",
+"sha": "fbb5a0e914c70256",
+"n": 34
+},
+"Guias de turismo|2024-T1": {
+"marca": "b73e3153-bab3-4457-85b1-7cf42a4a92b2|2024-04-03T18:21:10.829476",
+"sha": "f146f16939f02d65",
+"n": 33
+},
+"Guias de turismo|2024-T2": {
+"marca": "1c3dd0f9-9608-4bb6-b5cd-65e6c4629a85|2024-08-16T20:10:59.750618",
+"sha": "57d03a4a39f23bbf",
+"n": 30
+},
+"Guias de turismo|2024-T3": {
+"marca": "6090a89c-5ba6-4b52-a353-8ec89e7ce088|2024-10-08T13:35:46.356312",
+"sha": "6c7dda788f30c939",
+"n": 30
+},
+"Guias de turismo|2024-T4": {
+"marca": "06694bf8-57c7-4f45-96ab-3a7267389e79|2026-03-16T17:43:11.695563",
+"sha": "b3607ffed5f2f371",
+"n": 27
+},
+"Guias de turismo|2025-T1": {
+"marca": "f1ace23a-e1ee-41af-bf83-dbfc5f1d1a57|2026-03-18T20:14:15.907667",
+"sha": "c0fc837ccd6aacf3",
+"n": 27
+},
+"Guias de turismo|2025-T2": {
+"marca": "18b80f48-5242-4b7a-8224-61a3cf047e04|2026-03-18T20:41:42.534315",
+"sha": "5376ebc8b7f90186",
+"n": 27
+},
+"Guias de turismo|2025-T3": {
+"marca": "85fca6a7-fdc0-4a87-8233-07c9e1ba4d05|2026-03-19T12:05:24.642848",
+"sha": "7beb1d3be77a4069",
+"n": 28
+},
+"Guias de turismo|2025-T4": {
+"marca": "78d31d8d-942b-4b82-bf62-2fb28aed2b62|2026-12-02T18:06:49.374961",
+"sha": "c6f2ebc99b5ea453",
+"n": 28
+},
+"Guias de turismo|2026-T1": {
+"marca": "81c8b8df-9a1e-41ed-abe4-793919d6c9ef|2026-12-02T19:26:56.412282",
+"sha": "c6f2ebc99b5ea453",
+"n": 28
+},
+"Guias de turismo|2026-T2": {
+"marca": "15f3d150-898a-495a-9249-d35296adef90|2026-12-03T00:04:14.446976",
+"sha": "cc241d140fe3609e",
+"n": 31
+},
+"Guias de turismo|2026-T3": {
+"marca": "097c1fb2-1ab6-40d7-9b39-e8d46d689ffd|2026-12-03T01:58:48.222637",
+"sha": "5960e70aba4372e9",
+"n": 33
+},
+"Infraestrutura para eventos|2019-T1": {
+"marca": "a4b686fe-c669-475d-a8fc-2a56c30a91f6|2021-10-15T14:30:57.519123",
+"sha": "dbae8be79beb1d95",
+"n": 1
+},
+"Infraestrutura para eventos|2019-T2": {
+"marca": "84eea8c4-40a3-4c1b-81f6-b4b4b287bcfb|2021-10-15T14:31:15.842470",
+"sha": "982db928ae5d0b6f",
+"n": 1
+},
+"Infraestrutura para eventos|2019-T3": {
+"marca": "a65e59e8-67c4-4940-a023-41affb9c4656|2021-10-15T14:31:31.382457",
+"sha": "f88138a6e14a5a08",
+"n": 1
+},
+"Infraestrutura para eventos|2019-T4": {
+"marca": "fd47e28d-4e03-4d9d-8484-166416391513|2021-10-15T14:31:45.527949",
+"sha": "444b8ab8b3debc9b",
+"n": 1
+},
+"Infraestrutura para eventos|2020-T1": {
+"marca": "fbbf4afe-7ae5-4a43-91d1-314c25236dd9|2021-10-15T14:32:02.892647",
+"sha": "2684837bbf671250",
+"n": 1
+},
+"Infraestrutura para eventos|2020-T2": {
+"marca": "9c6c29c7-d1be-4dd9-94bd-feae27bf6f91|2021-10-15T14:32:17.004162",
+"sha": "dbc872de3c10bb63",
+"n": 1
+},
+"Infraestrutura para eventos|2020-T3": {
+"marca": "81720063-16f7-4fdc-82ab-6b846e271ca2|2021-10-15T14:32:33.050687",
+"sha": "862b5bf8ac3a7df6",
+"n": 2
+},
+"Infraestrutura para eventos|2020-T4": {
+"marca": "8067f01d-465f-4e8b-940b-397dbe9f6842|2021-10-15T14:32:47.872412",
+"sha": "c68f3df69a827ccc",
+"n": 2
+},
+"Infraestrutura para eventos|2021-T1": {
+"marca": "dbc43d1e-152d-4d51-a320-8bc1cac43cdd|2021-10-15T14:33:04.489608",
+"sha": "6061a175d349a1a8",
+"n": 2
+},
+"Infraestrutura para eventos|2021-T2": {
+"marca": "ace6edef-d320-46ee-a020-1d7535b11d62|2021-10-15T14:33:18.810486",
+"sha": "1e7c5e4c9bba1193",
+"n": 3
+},
+"Infraestrutura para eventos|2021-T3": {
+"marca": "0273af79-3f2e-4e5c-97ac-f7e3db65ecf5|2021-10-28T13:14:12.596835",
+"sha": "da673d7a8618862f",
+"n": 3
+},
+"Infraestrutura para eventos|2021-T4": {
+"marca": "37356c7d-78bb-4d69-b2a5-718f44610c26|2022-04-14T20:45:06.724508",
+"sha": "1b5502564cb0fc61",
+"n": 3
+},
+"Infraestrutura para eventos|2022-T1": {
+"marca": "aadc2f3c-f508-4de8-8ad3-fd1a935377a5|2022-04-28T18:07:30.997958",
+"sha": "c066644f776be480",
+"n": 3
+},
+"Infraestrutura para eventos|2022-T2": {
+"marca": "0cb73577-256c-42a1-8646-b03389cf99bd|2022-08-04T20:33:11.649473",
+"sha": "049d7983fe7bc85c",
+"n": 3
+},
+"Infraestrutura para eventos|2022-T3": {
+"marca": "1395272e-1bfc-41ed-9495-a6713b9ca344|2022-11-09T17:50:49.080324",
+"sha": "37d003822dd91be2",
+"n": 1
+},
+"Infraestrutura para eventos|2022-T4": {
+"marca": "eb269a08-6e05-41ce-8071-b7dc9556cdae|2024-01-29T17:06:20.174189",
+"sha": "19001d36ab8c2cff",
+"n": 1
+},
+"Infraestrutura para eventos|2023-T1": {
+"marca": "ee820c5f-c597-45e6-8b13-6d518cb7028c|2024-01-29T13:10:37.330520",
+"sha": "53d0f2107ffb4cd2",
+"n": 1
+},
+"Infraestrutura para eventos|2023-T2": {
+"marca": "e37d886f-8599-4cc2-aeb2-db72ea6d94e9|2023-08-17T19:31:29.135829",
+"sha": "4b66e20f1369d222",
+"n": 0
+},
+"Infraestrutura para eventos|2023-T3": {
+"marca": "691edee8-7ee9-4882-9be6-d28073940ed9|2023-10-02T12:01:40.973268",
+"sha": "53588a4a66d19ab9",
+"n": 0
+},
+"Infraestrutura para eventos|2023-T4": {
+"marca": "ae3d6791-8b0f-4317-991e-3e63f14ac930|2024-01-29T19:20:49.974854",
+"sha": "fc0718f3265da77b",
+"n": 0
+},
+"Infraestrutura para eventos|2024-T1": {
+"marca": "5597d1a6-9e0f-4a6c-ac04-1989928ba6bc|2024-04-03T17:27:28.518139",
+"sha": "2a19c081bd5b143e",
+"n": 0
+},
+"Infraestrutura para eventos|2024-T2": {
+"marca": "50c79704-8395-4043-a7f8-e67100c471cc|2024-07-03T14:38:24.504085",
+"sha": "080dba5f86b1fa54",
+"n": 0
+},
+"Infraestrutura para eventos|2024-T3": {
+"marca": "154c6964-e617-4895-a3ff-c8e83a8b3111|2024-10-08T13:49:29.196661",
+"sha": "31ff71191f415d28",
+"n": 0
+},
+"Infraestrutura para eventos|2024-T4": {
+"marca": "2c0b5f29-0806-4c00-bdf1-c1832b6c2595|2026-03-16T17:47:43.693075",
+"sha": "63cdd54bd4e5db22",
+"n": 1
+},
+"Infraestrutura para eventos|2025-T1": {
+"marca": "b0bd80c3-2b24-4ad7-83f2-ed4ca9018ac8|2026-03-18T20:06:49.362679",
+"sha": "9178b0797e46b1c3",
+"n": 1
+},
+"Infraestrutura para eventos|2025-T2": {
+"marca": "cad30a3b-e008-43d4-9328-0db5105a5cd5|2026-03-18T20:47:09.348516",
+"sha": "c11032b9e4a253b0",
+"n": 2
+},
+"Infraestrutura para eventos|2025-T3": {
+"marca": "dd50c53b-3403-4797-a694-89dce04a6638|2026-03-19T11:56:17.504251",
+"sha": "8ceeba5ebd4e2ba4",
+"n": 3
+},
+"Infraestrutura para eventos|2025-T4": {
+"marca": "9b2af9e8-d63f-4dcf-956f-cd33f0324043|2026-12-02T18:04:59.425176",
+"sha": "971da0e081145132",
+"n": 3
+},
+"Infraestrutura para eventos|2026-T1": {
+"marca": "c3f1e75e-ee8b-4f73-9b1c-5aa1cf62115e|2026-12-02T20:14:53.138293",
+"sha": "e861b1642b01382a",
+"n": 3
+},
+"Infraestrutura para eventos|2026-T2": {
+"marca": "1dfe268e-b6f7-4da5-a5e3-58e05656c736|2026-12-02T23:56:57.166756",
+"sha": "8fa65d5b1c84c143",
+"n": 3
+},
+"Infraestrutura para eventos|2026-T3": {
+"marca": "0e03583a-cb1d-48f3-81c9-ae85f27af80a|2026-12-03T01:18:34.979096",
+"sha": "d9277fd7ba106f38",
+"n": 3
+},
+"Locadoras de veículos|2019-T1": {
+"marca": "9577a819-dd3f-485c-8a53-1b5d36f72289|2021-10-15T13:36:49.047317",
+"sha": "080338274d5e1033",
+"n": 0
+},
+"Locadoras de veículos|2019-T2": {
+"marca": "3b11a30f-9048-47d0-87c4-6263bbe01b72|2021-10-15T13:37:06.657711",
+"sha": "0e6ae56e7c6e5e24",
+"n": 0
+},
+"Locadoras de veículos|2019-T3": {
+"marca": "a23009b8-5e25-4f79-9948-00524b8683e9|2021-10-15T13:37:22.039861",
+"sha": "5eed5648bafd0164",
+"n": 0
+},
+"Locadoras de veículos|2019-T4": {
+"marca": "c6e61e0b-91b5-49bd-86b1-bed802bc730b|2021-10-15T13:37:38.288306",
+"sha": "36436b2be878a858",
+"n": 0
+},
+"Locadoras de veículos|2020-T1": {
+"marca": "a7733a61-539e-4d4e-9209-a238cc7019bd|2021-10-15T13:37:58.409444",
+"sha": "31762db664848dcb",
+"n": 0
+},
+"Locadoras de veículos|2020-T2": {
+"marca": "8010d1f2-4bf3-417f-82ef-bd788acbd099|2021-10-15T13:38:12.492314",
+"sha": "bbd714ee9bdf3918",
+"n": 0
+},
+"Locadoras de veículos|2020-T3": {
+"marca": "e6873696-5ea2-4f9a-b613-c4c1f3824ad7|2021-10-15T13:38:30.279667",
+"sha": "bdcd90752b4da6dc",
+"n": 0
+},
+"Locadoras de veículos|2020-T4": {
+"marca": "079180ea-e7de-411d-97f7-3619a9a4a109|2021-10-15T13:38:48.717383",
+"sha": "2d5ee1cfb3a532d1",
+"n": 0
+},
+"Locadoras de veículos|2021-T1": {
+"marca": "99aba2c7-3d62-4d9f-ba74-1f15581757ae|2021-10-15T13:39:04.407771",
+"sha": "e37d0c1f15147457",
+"n": 0
+},
+"Locadoras de veículos|2021-T2": {
+"marca": "844f3b2b-820d-4457-9303-297afc347836|2021-10-15T13:39:18.143278",
+"sha": "11976dd6e1b21024",
+"n": 1
+},
+"Locadoras de veículos|2021-T3": {
+"marca": "4e88763b-d75a-47a1-9182-01b9c0de416f|2021-10-28T14:50:50.693138",
+"sha": "4d21e7a68a1cc742",
+"n": 1
+},
+"Locadoras de veículos|2021-T4": {
+"marca": "e033705a-a5ff-46bb-bde1-2824f8d22b4a|2022-04-14T20:33:25.477361",
+"sha": "9565b57227176017",
+"n": 1
+},
+"Locadoras de veículos|2022-T1": {
+"marca": "9ef664d8-971b-432b-a3ec-add097aa3567|2022-04-28T18:21:27.386233",
+"sha": "bd1dd8e32a502b97",
+"n": 1
+},
+"Locadoras de veículos|2022-T2": {
+"marca": "35b931c2-d874-4674-83bf-dc3e64a6ad62|2022-08-04T20:29:25.344667",
+"sha": "7f1a0cd3771cbbc1",
+"n": 1
+},
+"Locadoras de veículos|2022-T3": {
+"marca": "de7d3620-688e-4bd5-8160-a5f9dae0ffa1|2022-11-09T17:35:15.264820",
+"sha": "d3bbee216072443b",
+"n": 1
+},
+"Locadoras de veículos|2022-T4": {
+"marca": "0f741b04-2515-44a4-b091-b7e2ca605d7d|2024-01-29T17:02:44.342386",
+"sha": "65904d7b8e222236",
+"n": 1
+},
+"Locadoras de veículos|2023-T1": {
+"marca": "dcd3f271-f183-4c25-aaa6-4a1e67014de9|2024-01-29T13:14:55.078932",
+"sha": "3f27b5ac18302ccf",
+"n": 1
+},
+"Locadoras de veículos|2023-T2": {
+"marca": "fa602659-ae83-43e8-8203-575ca188427a|2023-08-17T19:18:08.890917",
+"sha": "ce98ac011e3d4c69",
+"n": 0
+},
+"Locadoras de veículos|2023-T3": {
+"marca": "3f53e04a-73cb-4961-ba99-7e7c2f20a072|2023-10-02T11:58:05.768757",
+"sha": "adbeca5e1724b05d",
+"n": 0
+},
+"Locadoras de veículos|2023-T4": {
+"marca": "12e8c9b6-7315-47e1-bc6e-d20e27b1ed7a|2024-01-29T18:53:19.253449",
+"sha": "f0c986bb5cfbea5d",
+"n": 0
+},
+"Locadoras de veículos|2024-T1": {
+"marca": "6b28b3a7-c8da-444b-997f-a8352a696032|2024-04-03T17:38:28.291858",
+"sha": "884d3ab0a2789efa",
+"n": 0
+},
+"Locadoras de veículos|2024-T2": {
+"marca": "b7a443b8-d187-4908-835a-cb5620fb22c6|2024-07-03T14:31:13.712652",
+"sha": "e2e5c24d64a2dd76",
+"n": 0
+},
+"Locadoras de veículos|2024-T3": {
+"marca": "a865125f-3f68-45eb-b4fc-bd4c15fedce8|2024-10-08T13:55:10.253676",
+"sha": "75c58142e5414c86",
+"n": 0
+},
+"Locadoras de veículos|2024-T4": {
+"marca": "d66e862b-26fc-4f47-8e4f-26d20596463f|2026-03-16T17:41:46.115272",
+"sha": "1332f378884aa30e",
+"n": 1
+},
+"Locadoras de veículos|2025-T1": {
+"marca": "4811ed6c-c979-46a4-a0d4-1024a7d19b73|2026-03-18T20:14:50.728204",
+"sha": "139fc4b56281b2b1",
+"n": 1
+},
+"Locadoras de veículos|2025-T2": {
+"marca": "c534a84e-e3fd-4fad-a0f6-e4c6cd0a023a|2026-03-18T20:41:07.868779",
+"sha": "edff38ac9596e7ad",
+"n": 1
+},
+"Locadoras de veículos|2025-T3": {
+"marca": "f176df28-8f1c-44e7-a101-76312ddaf527|2026-03-19T12:06:18.321178",
+"sha": "071bcf371ad9c74c",
+"n": 1
+},
+"Locadoras de veículos|2025-T4": {
+"marca": "5d2c17da-0f00-4438-a595-637587e0ea13|2026-12-02T18:06:03.362115",
+"sha": "c0d219faa1a94769",
+"n": 1
+},
+"Locadoras de veículos|2026-T1": {
+"marca": "de613d5c-1463-4cd1-9ab1-e4b86223e920|2026-12-02T19:29:25.661632",
+"sha": "c0d219faa1a94769",
+"n": 1
+},
+"Locadoras de veículos|2026-T2": {
+"marca": "da3a3020-15f8-4439-ab89-f91d2fa42e8b|2026-12-02T23:59:42.623360",
+"sha": "8569aeec626510a4",
+"n": 1
+},
+"Locadoras de veículos|2026-T3": {
+"marca": "d73c4c36-99b0-4026-be48-a6fed1817ce2|2026-12-03T01:55:42.791582",
+"sha": "d33f9461a6b434d0",
+"n": 1
+},
+"Meios de hospedagem|2019-T1": {
+"marca": "971ceb98-7066-479b-8a42-f764ebcf4795|2021-10-04T15:04:23.368447",
+"sha": "8330050bba4853eb",
+"n": 6,
+"tipos": {
+"Hotel": 6
+},
+"unidades": 236,
+"leitos": 428,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 6,
+"unidades": 236,
+"leitos": 428,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2019-T2": {
+"marca": "569cf182-2f64-4ffb-9a62-26f167b90fa8|2021-10-04T15:04:42.859344",
+"sha": "10025ea9782bd605",
+"n": 6,
+"tipos": {
+"Hotel": 6
+},
+"unidades": 236,
+"leitos": 428,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 6,
+"unidades": 236,
+"leitos": 428,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2019-T3": {
+"marca": "6ccb906e-4b18-4de7-b9fb-a9593f916e22|2021-10-04T15:05:03.439275",
+"sha": "c849c1ee961fd0d9",
+"n": 5,
+"tipos": {
+"Hotel": 5
+},
+"unidades": 172,
+"leitos": 256,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 5,
+"unidades": 172,
+"leitos": 256,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2019-T4": {
+"marca": "23286999-972d-4f64-8108-190956001e5d|2021-10-04T15:05:24.096467",
+"sha": "13eaabdf74691bb7",
+"n": 5,
+"tipos": {
+"Hotel": 5
+},
+"unidades": 172,
+"leitos": 256,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 5,
+"unidades": 172,
+"leitos": 256,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2020-T1": {
+"marca": "3a889034-b544-493d-b1ee-866a470b763e|2021-10-04T15:05:42.167344",
+"sha": "25530b75de8682b6",
+"n": 6,
+"tipos": {
+"Hotel": 6
+},
+"unidades": 192,
+"leitos": 308,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 6,
+"unidades": 192,
+"leitos": 308,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2020-T2": {
+"marca": "7bca2b83-303d-4bc7-b28f-2638527230dd|2021-10-04T15:06:03.125409",
+"sha": "771fcc42ee3f606f",
+"n": 6,
+"tipos": {
+"Hotel": 6
+},
+"unidades": 185,
+"leitos": 400,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 6,
+"unidades": 185,
+"leitos": 400,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2020-T3": {
+"marca": "fbbb8947-fabd-4bdb-a166-41230cd66ca3|2021-10-04T15:06:28.767070",
+"sha": "b8844cdc4f1f41f7",
+"n": 9,
+"tipos": {
+"Hotel": 9
+},
+"unidades": 321,
+"leitos": 592,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 9,
+"unidades": 321,
+"leitos": 592,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2020-T4": {
+"marca": "1bd1346d-950d-4f5f-b5dd-8214a2c8e5db|2021-10-04T15:07:02.398687",
+"sha": "a8c920c6271d7593",
+"n": 9,
+"tipos": {
+"Hotel": 9
+},
+"unidades": 321,
+"leitos": 592,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 9,
+"unidades": 321,
+"leitos": 592,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2021-T1": {
+"marca": "bce30034-d2dc-4b2b-bc07-ed7b3f03437c|2021-10-04T15:08:26.805879",
+"sha": "c456614a10242d3d",
+"n": 8,
+"tipos": {
+"Hotel": 8
+},
+"unidades": 279,
+"leitos": 502,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 8,
+"unidades": 279,
+"leitos": 502,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2021-T2": {
+"marca": "bd4640b6-d98b-46f1-9ce9-0219f4dc8dba|2021-10-04T15:08:45.187414",
+"sha": "b1959fc34648f61e",
+"n": 9,
+"tipos": {
+"Hotel": 9
+},
+"unidades": 321,
+"leitos": 592,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 9,
+"unidades": 321,
+"leitos": 592,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2021-T3": {
+"marca": "a59bb412-6ee8-4309-bc27-56e205602dd7|2021-10-28T18:07:25.051260",
+"sha": "9a262717314a4e55",
+"n": 9,
+"tipos": {
+"Hotel": 9
+},
+"unidades": 321,
+"leitos": 592,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 9,
+"unidades": 321,
+"leitos": 592,
+"acessiveis": 0
+}
+]
+},
+"Meios de hospedagem|2021-T4": {
+"marca": "5edb741b-502c-4ded-be8e-8dcff9d8d157|2022-04-14T20:37:09.366174",
+"sha": "4148d2dc627afc63",
+"n": 8,
+"tipos": {
+"Hotel": 8
+},
+"unidades": 301,
+"leitos": 540,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 8,
+"unidades": 301,
+"leitos": 540,
+"acessiveis": 206
+}
+]
+},
+"Meios de hospedagem|2022-T1": {
+"marca": "0ab4dbc3-5f55-43b0-b3a5-b37239a9b23f|2022-04-28T18:20:28.411508",
+"sha": "a966ecb9f4b66556",
+"n": 8,
+"tipos": {
+"Hotel": 8
+},
+"unidades": 301,
+"leitos": 540,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 8,
+"unidades": 301,
+"leitos": 540,
+"acessiveis": 206
+}
+]
+},
+"Meios de hospedagem|2022-T2": {
+"marca": "7a9e1605-11af-4fe2-a0ce-994dafa83e29|2022-08-04T20:30:25.099329",
+"sha": "05340cd659b6d9a1",
+"n": 8,
+"tipos": {
+"Hotel": 8
+},
+"unidades": 408,
+"leitos": 640,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 8,
+"unidades": 408,
+"leitos": 640,
+"acessiveis": 110
+}
+]
+},
+"Meios de hospedagem|2022-T3": {
+"marca": "4794e774-66e7-42b9-8bbf-9cf19a1d7694|2022-11-09T17:39:12.222430",
+"sha": "b6eb0e0e44709777",
+"n": 3,
+"tipos": {
+"Hotel": 3
+},
+"unidades": 164,
+"leitos": 317,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 3,
+"unidades": 164,
+"leitos": 317,
+"acessiveis": 4
+}
+]
+},
+"Meios de hospedagem|2022-T4": {
+"marca": "28ea0906-6681-4059-9a3f-a532913f91b3|2024-01-29T17:03:30.167665",
+"sha": "e7136ec445c2a11f",
+"n": 5,
+"tipos": {
+"Hotel": 5
+},
+"unidades": 185,
+"leitos": 421,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 5,
+"unidades": 185,
+"leitos": 421,
+"acessiveis": 74
+}
+]
+},
+"Meios de hospedagem|2023-T1": {
+"marca": "4f4edad8-2670-429e-b438-47bc6ce9f724|2024-01-29T13:13:59.579827",
+"sha": "6ca9c0384b0c8aa3",
+"n": 6,
+"tipos": {
+"Hotel": 6
+},
+"unidades": 282,
+"leitos": 518,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 6,
+"unidades": 282,
+"leitos": 518,
+"acessiveis": 76
+}
+]
+},
+"Meios de hospedagem|2023-T2": {
+"marca": "4f8e3cba-8070-4715-8420-cdb7424f2340|2023-08-17T19:21:22.647185",
+"sha": "5a9d101b423bac88",
+"n": 6,
+"tipos": {
+"Hotel": 6
+},
+"unidades": 303,
+"leitos": 554,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 6,
+"unidades": 303,
+"leitos": 554,
+"acessiveis": 85
+}
+]
+},
+"Meios de hospedagem|2023-T3": {
+"marca": "6d5cb937-d66c-404d-9a02-7b7e59702d20|2023-10-02T11:59:36.676252",
+"sha": "f0561d7213a456d8",
+"n": 7,
+"tipos": {
+"Hotel": 7
+},
+"unidades": 354,
+"leitos": 644,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 7,
+"unidades": 354,
+"leitos": 644,
+"acessiveis": 85
+}
+]
+},
+"Meios de hospedagem|2023-T4": {
+"marca": "26e0f639-97eb-4682-8ebd-9856a7ff0610|2024-01-29T18:56:35.898293",
+"sha": "74c3794826a09d28",
+"n": 9,
+"tipos": {
+"Hotel": 9
+},
+"unidades": 421,
+"leitos": 733,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 9,
+"unidades": 421,
+"leitos": 733,
+"acessiveis": 166
+}
+]
+},
+"Meios de hospedagem|2024-T1": {
+"marca": "8e8d5e6e-dadf-47fc-9e41-15915422020f|2024-04-03T17:36:44.781294",
+"sha": "669e6a8e5691c71e",
+"n": 9,
+"tipos": {
+"Hotel": 9
+},
+"unidades": 421,
+"leitos": 733,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 9,
+"unidades": 421,
+"leitos": 733,
+"acessiveis": 166
+}
+]
+},
+"Meios de hospedagem|2024-T2": {
+"marca": "357776b4-4da1-4238-9b3a-3c3599a08a22|2024-07-03T14:33:15.286099",
+"sha": "597955202470b046",
+"n": 8,
+"tipos": {
+"Hotel": 8
+},
+"unidades": 313,
+"leitos": 533,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 8,
+"unidades": 313,
+"leitos": 533,
+"acessiveis": 162
+}
+]
+},
+"Meios de hospedagem|2024-T3": {
+"marca": "6d5aa8ff-9ed8-4bca-8704-17fb89f71eb7|2024-10-08T13:53:54.173104",
+"sha": "9db76d526c4772b0",
+"n": 6,
+"tipos": {
+"Hotel": 6
+},
+"unidades": 227,
+"leitos": 380,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 6,
+"unidades": 227,
+"leitos": 380,
+"acessiveis": 101
+}
+]
+},
+"Meios de hospedagem|2024-T4": {
+"marca": "ea5f4986-c468-4e2c-a873-12f35b7d04f1|2026-04-24T12:49:12.836429",
+"sha": "775f8264f5bfb280",
+"n": 11,
+"tipos": {
+"Hotel": 11
+},
+"unidades": 588,
+"leitos": 1072,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 11,
+"unidades": 588,
+"leitos": 1072,
+"acessiveis": 51
+}
+]
+},
+"Meios de hospedagem|2025-T1": {
+"marca": "c733c3c1-2451-4473-916b-7e436b77a40d|2026-05-06T13:47:36.788781",
+"sha": "a0ce428024079c61",
+"n": 11,
+"tipos": {
+"Hotel": 11
+},
+"unidades": 588,
+"leitos": 1072,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 11,
+"unidades": 588,
+"leitos": 1072,
+"acessiveis": 51
+}
+]
+},
+"Meios de hospedagem|2025-T2": {
+"marca": "7c35e6e0-b261-4f8f-ab51-b6adb6db0900|2026-05-06T13:54:09.172774",
+"sha": "5f50eb9d17a867b5",
+"n": 12,
+"tipos": {
+"Hotel": 12
+},
+"unidades": 648,
+"leitos": 1152,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 12,
+"unidades": 648,
+"leitos": 1152,
+"acessiveis": 53
+}
+]
+},
+"Meios de hospedagem|2025-T3": {
+"marca": "6a9643e6-6372-4d11-9b3d-51f8fd4cfa92|2026-05-06T13:57:38.590616",
+"sha": "b252eb4aa82edd53",
+"n": 12,
+"tipos": {
+"Hotel": 12
+},
+"unidades": 648,
+"leitos": 1152,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 12,
+"unidades": 648,
+"leitos": 1152,
+"acessiveis": 53
+}
+]
+},
+"Meios de hospedagem|2025-T4": {
+"marca": "7cccffb9-3b59-4cf1-a00c-4718e8a8f862|2026-12-02T18:01:56.366146",
+"sha": "c2c405214b079c79",
+"n": 12,
+"tipos": {
+"Hotel": 12
+},
+"unidades": 624,
+"leitos": 1162,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 12,
+"unidades": 624,
+"leitos": 1162,
+"acessiveis": 53
+}
+]
+},
+"Meios de hospedagem|2026-T1": {
+"marca": "53117698-2b60-4c36-8751-976842441451|2026-12-02T20:21:58.122917",
+"sha": "933dee911ff91983",
+"n": 14,
+"tipos": {
+"Hotel": 13,
+"Outros": 1
+},
+"unidades": 680,
+"leitos": 1146,
+"capacidade": null
+},
+"Meios de hospedagem|2026-T2": {
+"marca": "0b974e03-56b6-4f42-a82d-4841a2a54611|2026-12-02T23:49:16.183960",
+"sha": "49d0e17beffdc13c",
+"n": 17,
+"tipos": {
+"Hotel": 14,
+"Outros": 1,
+"Albergue/Hostel": 1,
+"Pousada": 1
+},
+"unidades": 716,
+"leitos": 1201,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 14,
+"unidades": 665,
+"leitos": 1132,
+"acessiveis": 121
+},
+{
+"tipo": "Demais tipos",
+"meios": 3,
+"unidades": 51,
+"leitos": 69,
+"acessiveis": 39
+}
+]
+},
+"Meios de hospedagem|2026-T3": {
+"marca": "fc27e819-6196-47c3-8929-07eac196f3e2|2026-12-03T01:29:35.055054",
+"sha": "8c253aee8d691395",
+"n": 17,
+"tipos": {
+"Hotel": 14,
+"Outros": 1,
+"Albergue/Hostel": 1,
+"Pousada": 1
+},
+"unidades": 716,
+"leitos": 1201,
+"capacidade": [
+{
+"tipo": "Hotel",
+"meios": 14,
+"unidades": 665,
+"leitos": 1132,
+"acessiveis": 121
+},
+{
+"tipo": "Demais tipos",
+"meios": 3,
+"unidades": 51,
+"leitos": 69,
+"acessiveis": 39
+}
+]
+},
+"Organizadores de eventos|2019-T1": {
+"marca": "b6f1a0a7-75d3-4994-9514-53711eeb97b4|2021-10-15T14:13:47.491114",
+"sha": "b5e7ceece1cec28f",
+"n": 2
+},
+"Organizadores de eventos|2019-T2": {
+"marca": "25f18e9b-a7a2-4c39-80ad-7f9f6d691ca5|2021-10-15T14:14:15.857920",
+"sha": "942788929b1815d2",
+"n": 2
+},
+"Organizadores de eventos|2019-T3": {
+"marca": "31b0d7c1-2ead-4120-a8e2-bf100472a82f|2021-10-15T14:14:47.284363",
+"sha": "2f3497c6baf4141c",
+"n": 3
+},
+"Organizadores de eventos|2019-T4": {
+"marca": "d84dc047-1367-44be-b32c-874db20f2f20|2021-10-15T14:15:04.084719",
+"sha": "ff57376a51c18f0b",
+"n": 3
+},
+"Organizadores de eventos|2020-T1": {
+"marca": "3b3cb23a-c436-4a48-a7a1-32816465cf67|2021-10-15T14:15:24.762971",
+"sha": "e29cf625ed901f9d",
+"n": 3
+},
+"Organizadores de eventos|2020-T2": {
+"marca": "6cd87050-6bcc-4228-aa3c-39b6438ec283|2021-10-15T14:15:40.824036",
+"sha": "c6caba66d4a6222c",
+"n": 2
+},
+"Organizadores de eventos|2020-T3": {
+"marca": "7df3d357-b357-427e-adaa-aa87f85cba50|2021-10-15T14:16:03.125607",
+"sha": "091f3a9758d01a7f",
+"n": 2
+},
+"Organizadores de eventos|2020-T4": {
+"marca": "00b01625-df42-43d4-989b-feaacea16a62|2021-10-15T14:16:18.969971",
+"sha": "29ee2c6ed6de18b5",
+"n": 3
+},
+"Organizadores de eventos|2021-T1": {
+"marca": "42429d62-d1ae-46ed-bf74-81b95235ff4b|2021-10-15T14:16:34.097632",
+"sha": "326192346f36e37b",
+"n": 3
+},
+"Organizadores de eventos|2021-T2": {
+"marca": "1a8eb99c-6364-4649-8f67-3d435586bfc2|2021-10-15T14:16:48.210090",
+"sha": "e86fbd6bd85c5b0a",
+"n": 4
+},
+"Organizadores de eventos|2021-T3": {
+"marca": "00073d79-44ac-4b5e-a5e7-ade943a4a0c3|2021-10-28T14:42:55.679489",
+"sha": "c74f333419e0e149",
+"n": 3
+},
+"Organizadores de eventos|2021-T4": {
+"marca": "81f21553-3a8b-4a26-abe5-6d3d342c02bb|2022-04-14T20:40:09.459794",
+"sha": "e8fa322ca943d094",
+"n": 3
+},
+"Organizadores de eventos|2022-T1": {
+"marca": "f13af91d-f07b-44bf-95da-1e732ad45a1d|2022-04-28T18:19:22.658459",
+"sha": "3f794a51e5d7b7a3",
+"n": 3
+},
+"Organizadores de eventos|2022-T2": {
+"marca": "4de39465-316c-4596-83e6-a76a964fae49|2022-08-04T20:31:14.823336",
+"sha": "fce8004edc38193a",
+"n": 3
+},
+"Organizadores de eventos|2022-T3": {
+"marca": "9b8581e8-309a-4bbd-9331-c745c183a92a|2022-11-09T17:42:57.821226",
+"sha": "71ff2412c62a0c3b",
+"n": 3
+},
+"Organizadores de eventos|2022-T4": {
+"marca": "eb1ce555-5bcb-49a0-9e3e-ca8fc23f76ce|2024-01-29T17:04:23.233926",
+"sha": "4200fecfce89977e",
+"n": 2
+},
+"Organizadores de eventos|2023-T1": {
+"marca": "fb6e0b8e-04d3-4885-8013-9b62d8305a41|2024-01-29T13:13:12.419223",
+"sha": "4dd2264512200f1b",
+"n": 2
+},
+"Organizadores de eventos|2023-T2": {
+"marca": "e58c14de-425f-4a61-9dfd-13b533012e33|2023-08-17T19:24:54.146066",
+"sha": "669e160f297a5a27",
+"n": 1
+},
+"Organizadores de eventos|2023-T3": {
+"marca": "1e210448-2075-48d4-b930-d121faf6fef6|2023-10-02T12:00:08.895745",
+"sha": "2609ed716795bdf6",
+"n": 1
+},
+"Organizadores de eventos|2023-T4": {
+"marca": "911cae90-f78d-4558-b5ef-36ca966d4ad5|2024-02-07T19:18:13.829234",
+"sha": "d7dcb510798f8744",
+"n": 1
+},
+"Organizadores de eventos|2024-T1": {
+"marca": "605db4c7-d1f7-4124-8c96-199bec21e173|2024-04-03T17:16:09.546769",
+"sha": "b1d1a8269e0c1b1c",
+"n": 2
+},
+"Organizadores de eventos|2024-T2": {
+"marca": "2f66d84a-6f2f-465e-ad0a-601bf9fdb4ac|2024-07-03T14:45:22.927539",
+"sha": "71a3ac60f3b3563d",
+"n": 2
+},
+"Organizadores de eventos|2024-T3": {
+"marca": "277c56ab-b756-42be-8f04-a2d5d71475fb|2024-10-08T13:43:00.919016",
+"sha": "be9797d1fbfa9423",
+"n": 2
+},
+"Organizadores de eventos|2024-T4": {
+"marca": "1c499aae-d335-4847-a701-eef9fb8cc979|2026-03-16T17:40:29.868659",
+"sha": "bc0b65453b3222ad",
+"n": 1
+},
+"Organizadores de eventos|2025-T1": {
+"marca": "326ff0c7-1ffc-44e9-aae3-56fda46e3b82|2026-03-18T20:15:55.886399",
+"sha": "8e9d359ab5a8672f",
+"n": 1
+},
+"Organizadores de eventos|2025-T2": {
+"marca": "94e01b75-21b1-41d2-b732-0fc82d98e931|2026-03-18T20:39:59.288075",
+"sha": "167c50038019baa3",
+"n": 1
+},
+"Organizadores de eventos|2025-T3": {
+"marca": "b7890465-7c50-40a7-b2ba-45b24d643ebf|2026-03-19T12:08:00.584719",
+"sha": "cda094da728e2384",
+"n": 1
+},
+"Organizadores de eventos|2025-T4": {
+"marca": "ae3f5c95-afec-4a51-83b7-4950832a458b|2026-12-02T18:05:31.427154",
+"sha": "6eaa6407ec7b5944",
+"n": 1
+},
+"Organizadores de eventos|2026-T1": {
+"marca": "278ca4ca-2ea2-422f-9a36-225e2ddcc6f7|2026-12-02T20:16:58.384642",
+"sha": "3a990cfbd393074c",
+"n": 2
+},
+"Organizadores de eventos|2026-T2": {
+"marca": "b146b787-c4a5-4ed1-8f0f-ec21c81afd0d|2026-12-02T23:55:35.338562",
+"sha": "cdbabddd648d1bd7",
+"n": 4
+},
+"Organizadores de eventos|2026-T3": {
+"marca": "4fb5fb3b-b5b1-4495-8dac-b2bab27084ce|2026-12-03T01:21:33.379705",
+"sha": "7db9c71827e74faf",
+"n": 4
+},
+"Parques temáticos|2019-T1": {
+"marca": "6c824d61-bedb-4913-9aff-96092335455d|2021-10-04T15:23:31.723370",
+"sha": "5373275da025695b",
+"n": 0
+},
+"Parques temáticos|2019-T2": {
+"marca": "e73a76bc-3e5c-4733-a6a3-e017a679d9ec|2021-10-04T15:23:48.944127",
+"sha": "254394fdc32240c0",
+"n": 0
+},
+"Parques temáticos|2019-T3": {
+"marca": "445df1d7-8246-454d-b70f-79dfb7353b78|2021-10-04T15:24:13.050389",
+"sha": "7c453bd12635d848",
+"n": 0
+},
+"Parques temáticos|2019-T4": {
+"marca": "6d0bf253-af56-48d8-904f-975e31c26f9e|2021-10-04T15:24:32.146531",
+"sha": "69bedd892f91a8ee",
+"n": 0
+},
+"Parques temáticos|2020-T1": {
+"marca": "d1096ba8-310c-49c0-a428-197ae411474c|2021-10-04T15:24:51.393084",
+"sha": "2405acb69406b43d",
+"n": 0
+},
+"Parques temáticos|2020-T2": {
+"marca": "02d1fd9f-580e-42c4-a8d4-9131f62bcd0a|2021-10-04T15:25:12.920604",
+"sha": "ea90d612d406c227",
+"n": 0
+},
+"Parques temáticos|2020-T3": {
+"marca": "a77becc4-c36c-4729-a75d-e7c81ca3434c|2021-10-04T15:25:36.190149",
+"sha": "8c26b96a03eed4a6",
+"n": 0
+},
+"Parques temáticos|2020-T4": {
+"marca": "d5d272be-5a6c-4477-bd04-ca66edb2a725|2021-10-04T15:25:56.934465",
+"sha": "c95033e3167b2b65",
+"n": 0
+},
+"Parques temáticos|2021-T1": {
+"marca": "7168a221-5c24-4a84-93cd-9629a3fdc1ac|2021-10-04T15:26:11.910550",
+"sha": "33b8d9e958f31105",
+"n": 0
+},
+"Parques temáticos|2021-T2": {
+"marca": "e48803c2-cf41-4dd8-b121-1142aa7da15e|2021-10-04T15:26:28.795496",
+"sha": "cb5b21e839361f5a",
+"n": 0
+},
+"Parques temáticos|2021-T3": {
+"marca": "789f86cc-14ba-485c-b8bb-4c138422986e|2021-10-28T18:02:18.299233",
+"sha": "aeb3f3ee6ad80e3a",
+"n": 0
+},
+"Parques temáticos|2021-T4": {
+"marca": "29241f32-6648-4186-bd96-924c574197ae|2022-04-14T20:42:29.429826",
+"sha": "95a913cf0599beab",
+"n": 0
+},
+"Parques temáticos|2022-T1": {
+"marca": "8a46a895-5b3a-4fc5-9a8c-c86cf22c2696|2022-04-28T18:18:15.253344",
+"sha": "490b8adc003197f7",
+"n": 0
+},
+"Parques temáticos|2022-T2": {
+"marca": "1ab276b1-89a7-4a41-90ef-211daa9abd0d|2022-08-04T20:32:00.061289",
+"sha": "d613705913ff46d0",
+"n": 0
+},
+"Parques temáticos|2022-T3": {
+"marca": "12be07a2-d985-43a8-929f-7b3c3bc5d756|2022-11-09T17:47:14.218026",
+"sha": "2de575033863cdce",
+"n": 0
+},
+"Parques temáticos|2022-T4": {
+"marca": "60447ffe-6555-4980-983c-71c359fc1f45|2024-01-29T17:05:46.870399",
+"sha": "f0203e0787ab96be",
+"n": 0
+},
+"Parques temáticos|2023-T1": {
+"marca": "fc7478be-af00-4691-a340-97c646287fb1|2024-01-29T13:11:13.775182",
+"sha": "4df44391bd0b9475",
+"n": 0
+},
+"Parques temáticos|2023-T2": {
+"marca": "043eec45-0427-495b-b40d-773e0d5baa64|2023-08-17T19:28:31.747178",
+"sha": "3b654173b7b1f933",
+"n": 0
+},
+"Parques temáticos|2023-T3": {
+"marca": "733296db-3486-4757-b1f2-9b523cce31fe|2023-10-02T12:00:38.272473",
+"sha": "6767a81acad2dfff",
+"n": 0
+},
+"Parques temáticos|2023-T4": {
+"marca": "4c490a4a-5501-4077-a895-3e3d2900a81c|2024-01-29T19:18:31.508076",
+"sha": "1e486f490da81acf",
+"n": 0
+},
+"Parques temáticos|2024-T1": {
+"marca": "65dc272d-41d6-4dd6-975d-c658af06c4dc|2024-04-03T17:31:02.161389",
+"sha": "3227002fa99afb82",
+"n": 0
+},
+"Parques temáticos|2024-T2": {
+"marca": "778ed644-8e59-4419-8831-7f64a57b979f|2024-07-03T14:36:44.829812",
+"sha": "c1cbda1c01340f95",
+"n": 0
+},
+"Parques temáticos|2024-T3": {
+"marca": "7a05923b-1ec1-47b8-b80c-bba0f222bdc1|2024-10-08T13:50:50.071409",
+"sha": "a6a44d243074878e",
+"n": 0
+},
+"Parques temáticos|2024-T4": {
+"marca": "fa1707a1-551f-4f76-9661-45ea332c3f84|2025-01-15T16:50:59.811154",
+"sha": "c2846c80c32638e4",
+"n": 0
+},
+"Restaurantes, cafeterias e bares|2019-T1": {
+"marca": "172cbccd-58bc-438a-b6c7-7a3c6b31ed04|2021-10-15T14:59:11.501241",
+"sha": "f1f157efb8e6b50a",
+"n": 3
+},
+"Restaurantes, cafeterias e bares|2019-T2": {
+"marca": "5529bc60-6d4c-46d2-bc0b-f013aad45586|2021-10-15T14:59:31.121412",
+"sha": "2b3128cab6746356",
+"n": 3
+},
+"Restaurantes, cafeterias e bares|2019-T3": {
+"marca": "98a85343-2198-429a-b862-6839844f3892|2021-10-15T14:59:47.130421",
+"sha": "2b364fb73d2d5d00",
+"n": 3
+},
+"Restaurantes, cafeterias e bares|2019-T4": {
+"marca": "8ce17ff4-bef3-4362-bc98-512ef02ae9e4|2021-10-15T15:00:02.053498",
+"sha": "5bf1f84122000246",
+"n": 4
+},
+"Restaurantes, cafeterias e bares|2020-T1": {
+"marca": "a440b83c-16c3-4b7a-a5c7-df3f41a648d2|2021-10-15T15:00:16.759865",
+"sha": "07748bb72e1e94bb",
+"n": 4
+},
+"Restaurantes, cafeterias e bares|2020-T2": {
+"marca": "e599acfd-e81e-4395-9b3d-ac2cc2add72f|2021-10-15T15:00:33.474921",
+"sha": "932a47bb978505af",
+"n": 2
+},
+"Restaurantes, cafeterias e bares|2020-T3": {
+"marca": "a66e17f7-a7f6-4578-9ced-5984e091ca62|2021-10-15T15:00:49.351057",
+"sha": "337b27eed0564f0c",
+"n": 4
+},
+"Restaurantes, cafeterias e bares|2020-T4": {
+"marca": "b57666ae-b7f2-49fc-87cd-c4fe11288bfc|2021-10-15T15:01:07.232176",
+"sha": "3824522dc1624387",
+"n": 6
+},
+"Restaurantes, cafeterias e bares|2021-T1": {
+"marca": "58279b0c-7abb-45ed-96cb-9d0a85449a07|2021-10-15T15:01:26.507554",
+"sha": "be1184cf15000c89",
+"n": 6
+},
+"Restaurantes, cafeterias e bares|2021-T2": {
+"marca": "6513521b-c008-41bf-ac02-d417a7e7c2ae|2021-10-15T15:01:56.312258",
+"sha": "54ad4f9deed6bd69",
+"n": 7
+},
+"Restaurantes, cafeterias e bares|2021-T3": {
+"marca": "209f2209-17e1-4370-b2aa-d230e0b24a8b|2021-10-28T13:41:35.142851",
+"sha": "c88f59da1d6fc880",
+"n": 7
+},
+"Restaurantes, cafeterias e bares|2021-T4": {
+"marca": "de5bbca7-2765-4f3d-b3b5-8ca8bc64e127|2022-04-14T20:50:25.196372",
+"sha": "1245722cdfc9dd86",
+"n": 6
+},
+"Restaurantes, cafeterias e bares|2022-T1": {
+"marca": "4160f5db-f1ae-4458-bc11-d8a2eb12cd15|2022-04-28T18:05:35.828134",
+"sha": "c3afa77d73f6e347",
+"n": 6
+},
+"Restaurantes, cafeterias e bares|2022-T2": {
+"marca": "9f12c73b-6464-4ff1-b0ea-20e5f36b940d|2022-08-04T20:34:51.941220",
+"sha": "411d32f38845c97d",
+"n": 6
+},
+"Restaurantes, cafeterias e bares|2022-T3": {
+"marca": "bc660708-1ca8-4984-a2a8-1053f964b4a9|2022-11-01T20:09:41.410546",
+"sha": "47ac005d4998bf02",
+"n": 5
+},
+"Restaurantes, cafeterias e bares|2022-T4": {
+"marca": "500e9d97-2840-47ff-85d0-fe93112c6109|2024-01-29T17:07:10.540235",
+"sha": "d224ab5ff5a03fb8",
+"n": 3
+},
+"Restaurantes, cafeterias e bares|2023-T1": {
+"marca": "d947e157-4df6-4eb0-84f7-65e7029dc954|2024-01-29T13:06:36.714997",
+"sha": "46448c8d53aa9371",
+"n": 2
+},
+"Restaurantes, cafeterias e bares|2023-T2": {
+"marca": "fc2df3db-a6fe-4141-9ac5-6f949cacc528|2023-08-17T18:25:33.918270",
+"sha": "e143602da55035c6",
+"n": 1
+},
+"Restaurantes, cafeterias e bares|2023-T3": {
+"marca": "bc577eeb-049e-4970-a43f-46ecf18e9a8a|2023-10-02T12:02:59.813129",
+"sha": "6c27514811e5f384",
+"n": 1
+},
+"Restaurantes, cafeterias e bares|2023-T4": {
+"marca": "a0e8b55b-856f-4321-a24f-3aadf18af6c7|2024-01-29T19:28:37.107930",
+"sha": "91959d2ddd0f8d9d",
+"n": 1
+},
+"Restaurantes, cafeterias e bares|2024-T1": {
+"marca": "77472527-1574-4ea4-b240-7a15897d184d|2024-04-03T17:20:56.802958",
+"sha": "93c37fbe6ae41a79",
+"n": 1
+},
+"Restaurantes, cafeterias e bares|2024-T2": {
+"marca": "116b39ea-70a9-4ed2-97c0-af8756ad1b7e|2024-07-03T14:41:33.811121",
+"sha": "c6fe486f1ab83add",
+"n": 1
+},
+"Restaurantes, cafeterias e bares|2024-T3": {
+"marca": "8b69eb0d-b8d5-4093-b362-35c1d1d50f88|2024-10-09T18:47:28.402234",
+"sha": "7cd163fdaae78eb8",
+"n": 0
+},
+"Restaurantes, cafeterias e bares|2024-T4": {
+"marca": "ba508a36-030e-4b8a-ac46-6266baf678b0|2026-03-16T17:48:24.346407",
+"sha": "c3a8891abfd56e19",
+"n": 0
+},
+"Restaurantes, cafeterias e bares|2025-T1": {
+"marca": "19eed266-6dd4-4fc3-a05c-cf62740dce41|2026-03-18T20:05:25.810233",
+"sha": "071f59981a3c26d0",
+"n": 0
+},
+"Restaurantes, cafeterias e bares|2025-T2": {
+"marca": "c1ef2726-6730-4038-a569-5f2db343a933|2026-03-18T20:46:19.301752",
+"sha": "cc137b3e4d6fafb6",
+"n": 0
+},
+"Restaurantes, cafeterias e bares|2025-T3": {
+"marca": "8bcb96ec-7dbe-4873-8b86-63402aaf6dab|2026-03-19T11:56:56.750234",
+"sha": "9f3861fc94fce486",
+"n": 2
+},
+"Restaurantes, cafeterias e bares|2025-T4": {
+"marca": "f6c211b0-acb3-4234-a36c-14368b48176e|2026-12-02T18:03:38.959692",
+"sha": "f49ca63ca0fb97fb",
+"n": 2
+},
+"Restaurantes, cafeterias e bares|2026-T1": {
+"marca": "cac4d783-21d7-47f5-bdb1-4da864f28c0a|2026-12-02T20:18:27.176515",
+"sha": "264b4bf59dbf908f",
+"n": 3
+},
+"Restaurantes, cafeterias e bares|2026-T2": {
+"marca": "5f8ad84f-574f-4af0-81f1-c0819c6dcc87|2026-12-02T23:53:13.149761",
+"sha": "7a4645805bfd1f0a",
+"n": 8
+},
+"Restaurantes, cafeterias e bares|2026-T3": {
+"marca": "c3c32322-97a9-41f1-9ce0-cf5f82f2e93c|2026-12-03T01:23:20.604647",
+"sha": "611d51dc093a46f4",
+"n": 8
+},
+"Segmentos turísticos especializados|2019-T1": {
+"marca": "3cb2577d-23fe-4a59-8a78-255a4ed43f04|2021-10-15T14:45:41.674912",
+"sha": "b106e28440dd34b9",
+"n": 0
+},
+"Segmentos turísticos especializados|2019-T2": {
+"marca": "2e6dce7a-cc05-4195-9753-471d348d0212|2021-10-15T14:45:57.235656",
+"sha": "086fcdb8dcdc68b4",
+"n": 0
+},
+"Segmentos turísticos especializados|2019-T3": {
+"marca": "7b2a5153-0dfc-489d-9914-43adc9b91030|2021-10-15T14:47:22.532734",
+"sha": "98f872dd971f264c",
+"n": 0
+},
+"Segmentos turísticos especializados|2019-T4": {
+"marca": "8aa84eb3-5f5d-4475-8ccb-6745665c94a9|2021-10-15T14:47:57.406941",
+"sha": "3f59435dd08fb2ed",
+"n": 0
+},
+"Segmentos turísticos especializados|2020-T1": {
+"marca": "48306f64-9c91-402a-aedd-f75a5d9a3605|2021-10-15T14:48:14.732690",
+"sha": "8496ee386466edaf",
+"n": 0
+},
+"Segmentos turísticos especializados|2020-T2": {
+"marca": "95f7ea2e-dd8f-4b51-bc98-8207ae213a96|2021-10-15T14:48:27.465863",
+"sha": "5adc3faa5ddc906d",
+"n": 0
+},
+"Segmentos turísticos especializados|2020-T3": {
+"marca": "01bc8f06-c7bd-473c-8787-c15268b8bd15|2021-10-15T14:48:44.898640",
+"sha": "1165bf1d7dcd3501",
+"n": 1
+},
+"Segmentos turísticos especializados|2020-T4": {
+"marca": "b184eafe-94e1-4cde-9726-7480397d5937|2021-10-15T14:49:01.045893",
+"sha": "c3012dcba9720066",
+"n": 2
+},
+"Segmentos turísticos especializados|2021-T1": {
+"marca": "06d00c5d-f17e-4402-9f92-6200314ddeef|2021-10-15T14:49:14.689950",
+"sha": "c9adaaeb9e12a0dc",
+"n": 3
+},
+"Segmentos turísticos especializados|2021-T2": {
+"marca": "d6e41f17-fe5e-4d10-baca-f3acf6eb4895|2021-10-15T14:49:32.952419",
+"sha": "dab1b96bde978795",
+"n": 3
+},
+"Segmentos turísticos especializados|2021-T3": {
+"marca": "68b462d3-dbfc-4ba0-86f5-732b627c2173|2021-10-28T13:47:18.803368",
+"sha": "cff8808a8e410924",
+"n": 3
+},
+"Segmentos turísticos especializados|2021-T4": {
+"marca": "50c100b3-6f72-418c-8a2d-66ab32c7c4ce|2022-04-14T20:48:01.377776",
+"sha": "d451e233644e24a9",
+"n": 3
+},
+"Segmentos turísticos especializados|2022-T1": {
+"marca": "de98bcc6-a7e8-4d7b-9f7c-57c5fb0f0dbe|2022-04-28T18:06:30.155758",
+"sha": "5f4b55d7e1a3977e",
+"n": 3
+},
+"Segmentos turísticos especializados|2022-T2": {
+"marca": "a819a9ef-5be7-4f3d-b3bf-f8f25a201710|2022-08-04T20:33:53.026893",
+"sha": "85626fef7110b0a4",
+"n": 3
+},
+"Segmentos turísticos especializados|2022-T3": {
+"marca": "838644e2-87da-44aa-bf3e-166adef8b326|2022-11-09T17:54:42.288840",
+"sha": "b1e4757c73397add",
+"n": 2
+},
+"Segmentos turísticos especializados|2022-T4": {
+"marca": "99f4ecb7-3882-4c0e-a960-9fbbed44d29c|2024-01-29T17:07:43.933279",
+"sha": "2e33e1615c237f5e",
+"n": 2
+},
+"Segmentos turísticos especializados|2023-T1": {
+"marca": "a2301c0c-7ae8-4bfd-9f29-62a7da848972|2024-01-29T13:07:10.601154",
+"sha": "91a99f91de27e07a",
+"n": 1
+},
+"Segmentos turísticos especializados|2023-T2": {
+"marca": "567f7d58-dedf-472d-a736-5d6c34c18828|2023-08-17T19:34:10.971831",
+"sha": "9f696a88c8691cf3",
+"n": 1
+},
+"Segmentos turísticos especializados|2023-T3": {
+"marca": "342ae7e1-deee-47e4-87f3-04aa03d923cc|2023-10-02T12:02:15.425484",
+"sha": "ab0b454bb2f7ab50",
+"n": 1
+},
+"Segmentos turísticos especializados|2023-T4": {
+"marca": "5c248648-782a-441a-8d66-9569a2028513|2024-01-29T19:24:49.243519",
+"sha": "e5d822c2183df6f1",
+"n": 1
+},
+"Segmentos turísticos especializados|2024-T1": {
+"marca": "9709fbdc-fc06-4dd7-bd75-892530c11660|2024-04-03T17:25:06.046523",
+"sha": "9a9920f82dbee3eb",
+"n": 3
+},
+"Segmentos turísticos especializados|2024-T2": {
+"marca": "f87abe9a-3152-4ba6-bfb8-f777fc72ffa0|2024-07-03T14:40:09.444967",
+"sha": "4040a98bce2c5730",
+"n": 3
+},
+"Segmentos turísticos especializados|2024-T3": {
+"marca": "4b5182dc-35f9-4134-a31b-ba4671dddbb8|2024-10-08T13:48:01.148466",
+"sha": "edc0040dcfa80ce6",
+"n": 3
+},
+"Segmentos turísticos especializados|2024-T4": {
+"marca": "b53de01d-28ee-4c35-b160-14ca62b5fa35|2026-03-16T17:38:41.514104",
+"sha": "d6fd39a27c695ff5",
+"n": 2
+},
+"Segmentos turísticos especializados|2025-T1": {
+"marca": "5471e462-b124-4dd9-8b34-4c123503832f|2026-03-18T20:16:27.879268",
+"sha": "aa644ece43407b9f",
+"n": 2
+},
+"Segmentos turísticos especializados|2025-T2": {
+"marca": "d82c3ccc-2662-45b4-ae58-87accc5ef70c|2026-03-18T20:39:27.171214",
+"sha": "23e6f76bd363c201",
+"n": 3
+},
+"Segmentos turísticos especializados|2025-T3": {
+"marca": "48dc4117-d775-4241-8519-87c9c7c6f1a3|2026-03-19T12:08:48.436282",
+"sha": "ecddc0c757a073f6",
+"n": 4
+},
+"Segmentos turísticos especializados|2025-T4": {
+"marca": "4469a492-3518-4207-8d06-bb27c5f5a6fe|2026-12-02T18:04:18.130150",
+"sha": "b1a42c220510d937",
+"n": 4
+},
+"Segmentos turísticos especializados|2026-T2": {
+"marca": "6c495fff-b86f-4684-88e2-af1d076e970c|2026-12-03T00:09:04.539497",
+"sha": "b890928cb1114fcd",
+"n": 7
+},
+"Segmentos turísticos especializados|2026-T3": {
+"marca": "fd79c116-0e65-4778-935b-a39fe4ae6503|2026-12-03T02:09:01.043002",
+"sha": "e5558075e16466dc",
+"n": 7
+},
+"Transportadoras turísticas|2019-T1": {
+"marca": "93714a3f-7234-4653-a5bf-bf39198e5627|2021-10-20T14:25:00.792947",
+"sha": "bd937f6c4dfc1c44",
+"n": 17
+},
+"Transportadoras turísticas|2019-T2": {
+"marca": "739820df-f5de-4af2-8fc3-f8efda103c8e|2021-10-20T14:25:19.725782",
+"sha": "8e200e7d2256fcea",
+"n": 17
+},
+"Transportadoras turísticas|2019-T3": {
+"marca": "81c3edec-d3c6-4319-b438-b4208b6b31e0|2021-10-20T14:25:42.089558",
+"sha": "4c561fd082bdecd9",
+"n": 16
+},
+"Transportadoras turísticas|2019-T4": {
+"marca": "c041a36d-e204-44ee-9d9f-9ff9effb6aa1|2021-10-20T14:32:39.658632",
+"sha": "d6b625fe476e8e5e",
+"n": 16
+},
+"Transportadoras turísticas|2020-T1": {
+"marca": "0db7739f-d697-43f7-96eb-136705367f95|2021-10-20T14:33:06.406429",
+"sha": "a120dbc0f50dfa23",
+"n": 16
+},
+"Transportadoras turísticas|2020-T2": {
+"marca": "e2e8d532-4a29-489f-8829-a26f27cb0809|2021-10-20T14:33:29.439522",
+"sha": "a7b4202dbdc6e97d",
+"n": 15
+},
+"Transportadoras turísticas|2020-T3": {
+"marca": "7a3818d2-b1aa-48f3-8dd3-576672eb0eed|2021-10-20T14:33:53.354754",
+"sha": "02d978d47c4454ba",
+"n": 13
+},
+"Transportadoras turísticas|2020-T4": {
+"marca": "a840420c-4c25-4825-9783-d71c68e31354|2021-10-20T14:34:10.204285",
+"sha": "f4a0bea17169791b",
+"n": 13
+},
+"Transportadoras turísticas|2021-T1": {
+"marca": "2e9b4036-1f90-4120-8398-2f48bcf0c638|2021-10-20T14:34:29.408869",
+"sha": "e54b424973d7f7ea",
+"n": 13
+},
+"Transportadoras turísticas|2021-T2": {
+"marca": "a1e1bcf5-3ee9-463e-ba04-a6134e916569|2021-10-20T14:34:46.394558",
+"sha": "7b08caf75adb8dd4",
+"n": 12
+},
+"Transportadoras turísticas|2021-T3": {
+"marca": "5595e3f1-053a-4346-b20a-199a5d2d3769|2021-10-27T19:29:09.060629",
+"sha": "cf175d8dab17a886",
+"n": 14
+},
+"Transportadoras turísticas|2021-T4": {
+"marca": "4a91bbb8-a8ff-4280-93d5-7132f281e666|2022-04-14T20:52:54.959642",
+"sha": "9150720765708a89",
+"n": 14
+},
+"Transportadoras turísticas|2022-T1": {
+"marca": "c5af424a-8478-49e7-8471-ead26e75ed5e|2022-04-28T17:56:38.674369",
+"sha": "6563ef07bd861c27",
+"n": 14
+},
+"Transportadoras turísticas|2022-T2": {
+"marca": "f4985c46-614b-457e-84a6-61a53ad586ba|2022-08-04T20:35:28.985957",
+"sha": "351f49f8b5cea442",
+"n": 15
+},
+"Transportadoras turísticas|2022-T3": {
+"marca": "15ae3c89-6219-4be9-bb78-6781725a23da|2022-11-01T20:05:43.661252",
+"sha": "1ee8268ed0b0e776",
+"n": 15
+},
+"Transportadoras turísticas|2022-T4": {
+"marca": "284bd3dc-4edc-491d-a50e-31ea7208668e|2024-01-29T17:08:22.578958",
+"sha": "19c1d6d31e1184d1",
+"n": 14
+},
+"Transportadoras turísticas|2023-T1": {
+"marca": "8812ad05-6a8a-4fdd-ae03-2ce4ab4738c5|2024-01-29T13:05:39.528998",
+"sha": "05bcac4a36dfeb14",
+"n": 13
+},
+"Transportadoras turísticas|2023-T2": {
+"marca": "a284aa91-6730-4590-a931-eb5aa52a2a0e|2023-08-17T18:09:50.664536",
+"sha": "880556222b790b85",
+"n": 13
+},
+"Transportadoras turísticas|2023-T3": {
+"marca": "00f734fe-ed5d-4cc3-aefd-fe04cea31eb9|2023-10-02T12:03:33.926446",
+"sha": "5bc26f97dd7816e4",
+"n": 12
+},
+"Transportadoras turísticas|2023-T4": {
+"marca": "5d768fea-36b0-465a-9f7f-26d425acf2bd|2024-01-29T19:31:59.606933",
+"sha": "4862fe21cb6f5aef",
+"n": 12
+},
+"Transportadoras turísticas|2024-T1": {
+"marca": "1db208d1-ac8e-44ab-927a-1f4a5ffb76db|2024-04-03T17:18:04.072266",
+"sha": "439809864533a844",
+"n": 12
+},
+"Transportadoras turísticas|2024-T2": {
+"marca": "d46dfe38-e748-4bb1-96b4-ca3dd4c2d324|2024-07-03T14:42:59.834605",
+"sha": "4d1097ec664d1c21",
+"n": 10
+},
+"Transportadoras turísticas|2024-T3": {
+"marca": "fb8e5f3c-e2b7-483d-b8d9-4984d62e8a47|2024-10-08T13:44:35.766657",
+"sha": "2299a4e31287dc1c",
+"n": 11
+},
+"Transportadoras turísticas|2024-T4": {
+"marca": "81823a1e-a05e-40aa-929f-51bfc1cdb8b9|2026-03-16T17:49:13.448895",
+"sha": "038b1b77152c66a7",
+"n": 12
+},
+"Transportadoras turísticas|2025-T1": {
+"marca": "20c67d44-9702-4482-8c21-5432b2951ec3|2026-03-18T20:04:33.646368",
+"sha": "60242c777d6e060a",
+"n": 12
+},
+"Transportadoras turísticas|2025-T2": {
+"marca": "843c1b64-02b8-44f6-9826-6f37fa86977e|2026-03-18T20:45:46.086026",
+"sha": "27ce2ec3288bc1ae",
+"n": 12
+},
+"Transportadoras turísticas|2025-T3": {
+"marca": "f78d05f5-005c-48c1-927d-461babd3e34e|2026-03-19T12:01:26.668495",
+"sha": "dc32fa8809f35d2e",
+"n": 12
+},
+"Transportadoras turísticas|2025-T4": {
+"marca": "d4f83eb4-e816-4880-bbc1-ba72b33cbe20|2026-12-02T18:02:58.092962",
+"sha": "86d81fe8fa34def2",
+"n": 12
+},
+"Transportadoras turísticas|2026-T1": {
+"marca": "d73738e9-d6ae-47a4-905a-9200f49f95a4|2026-12-02T20:20:19.082601",
+"sha": "6f73f607cd038fc0",
+"n": 12
+},
+"Transportadoras turísticas|2026-T2": {
+"marca": "8f2686f7-0b88-416b-906a-a821092fa7d0|2026-12-02T23:51:40.334399",
+"sha": "a0af56f7ea4de664",
+"n": 12
+},
+"Transportadoras turísticas|2026-T3": {
+"marca": "c5a2df2f-fba7-41d8-83c9-784b0cfbe103|2026-12-03T01:27:42.346032",
+"sha": "e22162385e7b8d2e",
+"n": 12
+},
+"Turismo náutico e pesca|2019-T1": {
+"marca": "992de719-0656-458e-87f7-a58116f4a214|2021-10-06T19:00:03.993500",
+"sha": "d23043994c6cb715",
+"n": 0
+},
+"Turismo náutico e pesca|2019-T2": {
+"marca": "fcac901a-0859-4c07-8add-3ed99c6ba501|2021-10-15T13:02:44.889512",
+"sha": "6a6ba8f2dac1eb83",
+"n": 0
+},
+"Turismo náutico e pesca|2019-T3": {
+"marca": "59d6ac28-a5fc-4bdf-a8ab-a62e5e9d0e31|2021-10-15T13:03:02.363665",
+"sha": "f6226295e483bcab",
+"n": 0
+},
+"Turismo náutico e pesca|2019-T4": {
+"marca": "7515de9a-25e6-4ee2-8ae1-49c8475c222c|2021-10-15T13:03:29.392379",
+"sha": "2eb8e91e5d9e1cd4",
+"n": 0
+},
+"Turismo náutico e pesca|2020-T1": {
+"marca": "a5b41a0b-272f-441c-9389-7aa90e5f5b26|2021-10-15T13:03:51.228458",
+"sha": "ec3020ebdcfe5c93",
+"n": 0
+},
+"Turismo náutico e pesca|2020-T2": {
+"marca": "b2f55126-fde8-4faf-b52a-53b4df045ae8|2021-10-15T13:04:10.570399",
+"sha": "3ea2bc58310d2059",
+"n": 0
+},
+"Turismo náutico e pesca|2020-T3": {
+"marca": "de860515-3743-4f77-b1c4-bd802a78e2af|2021-10-15T13:04:37.292421",
+"sha": "bd01ea0d5f78f775",
+"n": 0
+},
+"Turismo náutico e pesca|2020-T4": {
+"marca": "2e1607d3-cdf9-4192-bae9-13baa73b4613|2021-10-15T13:05:07.408673",
+"sha": "f186c7f0fb9778c2",
+"n": 0
+},
+"Turismo náutico e pesca|2021-T1": {
+"marca": "09f3a0d0-c14b-4443-adbb-1dd0f6fc52d5|2021-10-15T13:05:27.838306",
+"sha": "9b20a3bc2eaa4f30",
+"n": 0
+},
+"Turismo náutico e pesca|2021-T2": {
+"marca": "6d3a59a3-29d5-499f-8cd7-4c56bc60d76d|2021-10-15T13:05:49.287122",
+"sha": "011674daab6e20c9",
+"n": 0
+},
+"Turismo náutico e pesca|2021-T3": {
+"marca": "e56077d5-8553-4231-bb9a-201b6b7924b2|2021-10-28T17:43:19.365516",
+"sha": "ac33958370b7828e",
+"n": 0
+},
+"Turismo náutico e pesca|2021-T4": {
+"marca": "f32074fc-c772-4011-bfdd-a3769b14f42f|2022-04-14T20:24:31.056919",
+"sha": "fb4db7ef71f332ef",
+"n": 0
+},
+"Turismo náutico e pesca|2022-T1": {
+"marca": "9bb83160-485b-42eb-aa48-8f811c02096a|2022-04-28T18:25:24.907050",
+"sha": "3e31ed113830ceae",
+"n": 0
+},
+"Turismo náutico e pesca|2022-T2": {
+"marca": "e8d3ee45-4988-41c3-9d5d-597170b5959f|2022-08-04T20:26:08.373360",
+"sha": "34435a7ffdabaae7",
+"n": 0
+},
+"Turismo náutico e pesca|2022-T3": {
+"marca": "17a942f3-5e38-496f-a110-c31711b5f326|2022-11-09T17:21:30.611346",
+"sha": "1c108315b6fded2b",
+"n": 0
+},
+"Turismo náutico e pesca|2022-T4": {
+"marca": "397c807c-3210-4207-855a-aaaaea3da133|2024-01-29T17:01:30.212820",
+"sha": "de0bd158d21bd664",
+"n": 0
+},
+"Turismo náutico e pesca|2023-T1": {
+"marca": "5c8b4eb3-5e57-41ae-b634-5b0c4ae542ef|2024-01-29T13:16:35.599284",
+"sha": "39dbe5ccd3ae8347",
+"n": 0
+},
+"Turismo náutico e pesca|2023-T2": {
+"marca": "3e5857c7-38e3-4ad2-84e0-8439ce8d175f|2023-08-17T19:06:58.124459",
+"sha": "c772537df420c982",
+"n": 0
+},
+"Turismo náutico e pesca|2023-T3": {
+"marca": "f277a7ed-9f54-4e13-bc31-87f34290b64d|2023-10-02T11:56:05.086193",
+"sha": "9c45255d4fc5a9b7",
+"n": 0
+},
+"Turismo náutico e pesca|2023-T4": {
+"marca": "9a395a72-68d1-4aed-ad49-8dee797b38bb|2024-01-29T18:43:35.251534",
+"sha": "f3a46e681a8d756c",
+"n": 0
+},
+"Turismo náutico e pesca|2024-T1": {
+"marca": "a4962539-154a-431f-b7c2-4cfde6802ce9|2024-04-03T17:40:11.941414",
+"sha": "8f99084ccf6d253f",
+"n": 0
+},
+"Turismo náutico e pesca|2024-T2": {
+"marca": "8827ed32-1c21-4ff9-be72-01e683fe591e|2024-07-03T14:29:26.293067",
+"sha": "fb0c305be6a60d7c",
+"n": 0
+},
+"Turismo náutico e pesca|2024-T3": {
+"marca": "17b830ae-453c-4c58-885d-4f16476f49ba|2024-10-08T14:11:57.689704",
+"sha": "cfdd6f9c410fe1ce",
+"n": 0
+},
+"Turismo náutico e pesca|2024-T4": {
+"marca": "a45243e5-8013-4d07-80fb-077ee8feb276|2026-03-16T17:43:45.776229",
+"sha": "23411d5d0967b258",
+"n": 0
+},
+"Turismo náutico e pesca|2025-T1": {
+"marca": "5fc22e93-44cd-4aca-9c1e-ae9ea952864f|2026-03-18T20:13:42.955594",
+"sha": "e5ca5e28064c2397",
+"n": 0
+},
+"Turismo náutico e pesca|2025-T2": {
+"marca": "dccc240a-b234-493a-8e39-04506c16f10f|2026-03-18T20:42:24.829623",
+"sha": "a856831d39dab64c",
+"n": 0
+},
+"Turismo náutico e pesca|2025-T3": {
+"marca": "9b4747e7-8236-42d2-9b95-c543d7504f83|2026-03-19T12:04:40.530216",
+"sha": "9be8d1cbe15a147e",
+"n": 0
+},
+"Turismo náutico e pesca|2025-T4": {
+"marca": "90e122b3-5d5b-4c01-b174-c19028420193|2026-12-01T20:27:17.435870",
+"sha": "fff7ec915a8f9768",
+"n": 0
+},
+"Turismo náutico e pesca|2026-T1": {
+"marca": "00176ec4-8fd1-4423-8a0a-75a3e3d38c7b|2026-12-02T19:23:16.803347",
+"sha": "fff7ec915a8f9768",
+"n": 0
+},
+"Turismo náutico e pesca|2026-T2": {
+"marca": "e0753aa0-17ab-46f4-81ff-8dbeac1fa6ac|2026-12-03T00:06:43.630523",
+"sha": "3186fb2b1bc0f722",
+"n": 0
+},
+"Turismo náutico e pesca|2026-T3": {
+"marca": "940690b4-55de-4c07-bf74-02cda6b96a69|2026-12-03T02:02:52.129140",
+"sha": "69c4869e942ff30a",
+"n": 0
+}
+}
+}

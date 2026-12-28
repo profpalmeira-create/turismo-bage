@@ -36,3 +36,4 @@ footer{border-top:1px solid var(--linha);margin-top:34px;padding:20px 0 46px;fon
 .mes{table-layout:fixed}
 
 .rec{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin:22px 0 0;font-size:14px;color:var(--suave)}.rec .sel{margin:0}.rec+section{padding-top:22px}
+.fonte{color:var(--suave);font-size:12.5px;line-height:1.45;margin:12px 0 0;padding-top:8px;border-top:1px solid var(--linha)}.fonte span{display:block}.k+.fonte{border:0;padding:0;margin:-6px 0 16px}

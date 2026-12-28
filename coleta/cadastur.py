@@ -4,7 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from comum import grava,meta
 from regiao import M
 ANO0=2023
-CAT={"meios-de-hospedagem":"Meios de hospedagem","agencia-de-turismo":"Agências de turismo","prestadores-de-servicos-turisticos-guia-turismo_2":"Guias de turismo","restaurantes-cafeterias-e-bares":"Restaurantes, cafeterias e bares","transportadora-turistica":"Transportadoras turísticas","organizador-de-eventos":"Organizadores de eventos","locadora-de-veiculos":"Locadoras de veículos","prestador-de-servicos-de-infraestrutura-de-apoio-a-eventos":"Infraestrutura para eventos","prestador-especializado-em-segmentos-turisticos":"Segmentos turísticos especializados","casas-de-espetaculos-e-equipamentos-de-animacao-turistica":"Casas de espetáculos","centro-de-convencoes":"Centros de convenções","empreendimento-de-entretenimento-e-lazer-e-parques-aquaticos":"Entretenimento e lazer","acampamento-turistico":"Acampamentos turísticos","parque-tematico":"Parques temáticos","empreendimento-de-apoio-ao-turismo-nautico-ou-a-pesca-desportiva":"Turismo náutico e pesca"}
+from cadastur_serie import CAT
 ORD={"primeiro":1,"segundo":2,"segunto":2,"terceiro":3,"quarto":4,"1":1,"2":2,"3":3,"4":4}
 sem=lambda s:unicodedata.normalize("NFD",str(s)).encode("ascii","ignore").decode().upper().strip()
 def get(u,t=180): return subprocess.run(["curl","-sL","--retry","3","-m",str(t),u],capture_output=True).stdout
