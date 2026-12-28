@@ -10,7 +10,7 @@ Três painéis, uma coleta: `site/index.html` (Bagé), `site/regiao/index.html` 
 | Ministério do Trabalho, Novo Caged | `coleta/caged.py` | mensal |
 | Ministério do Trabalho, RAIS Vínculos | `coleta/rais.py` | anual (mudar `ANO` quando sair a nova base) |
 | Ministério do Turismo (chegadas), Banco Central e Anac | `coleta/fronteira.py` | mensal |
-| Ministério do Turismo, Cadastur | `coleta/cadastur.py` e `coleta/cadastur_rs.py` (todo o Estado) | trimestral |
+| Ministério do Turismo, Cadastur | `coleta/cadastur.py`, `coleta/cadastur_rs.py` (todo o Estado) e `coleta/cadastur_serie.py` (Bagé desde 2019, por categoria e tipo de hospedagem) | trimestral |
 | Ministério do Turismo, Mapa do Turismo Brasileiro | `coleta/mapatur.py` | contínuo (categoria, notas e respostas dos municípios) |
 | Ministério do Turismo, Fungetur | `coleta/fungetur.py` | periódico, um arquivo por ano |
 | ANTT, licenças de fretamento | `coleta/antt.py` | mensal |
