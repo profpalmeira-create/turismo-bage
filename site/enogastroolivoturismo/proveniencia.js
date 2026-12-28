@@ -2,17 +2,19 @@
 (function(root){
   'use strict';
   const data=(x)=>{if(!x)return 'Não informada';if(/^\d{4}-\d{2}-\d{2}$/.test(String(x)))return String(x).split('-').reverse().join('/');if(/^\d{2}\/\d{2}\/\d{4}$/.test(String(x)))return String(x);const d=new Date(x);return Number.isNaN(d.getTime())?String(x):d.toLocaleDateString('pt-BR',{timeZone:'America/Sao_Paulo'});};
+  // A Secretaria da Agricultura grava a data e a hora do envio no endereço do arquivo: /arquivos/AAAAMM/DDhhmmss-nome.
+  const dataArquivo=u=>{const m=String(u||'').match(/agricultura\.rs\.gov\.br\/upload\/arquivos\/(20\d{2})(0[1-9]|1[0-2])\/(0[1-9]|[12]\d|3[01])([01]\d|2[0-3])[0-5]\d[0-5]\d-/);return m?m[1]+'-'+m[2]+'-'+m[3]:null;};
   function catalogo(d){
     const m=d.meta||{},a=d.azeite_setor||{},u=d.uva_municipio||{},w=d.vinho_vendas||{},ppm=d.egot_alimentos||{},pam=d.egot_pam||{},perfil=d.egot_perfil||{};
     const execucao=id=>d.status_fontes?.fontes?.find(f=>f.id===id)?.ultima_execucao_ok;
     const vinculo={pam:'ibge',vendas:'sisdevin',cad:'cadastur',ppm:'egot_ppm',pam1612:'egot_pam',pam1613:'egot_pam',pop:'egot_perfil',pib:'egot_perfil',cnpj:'cnpj',caged:'caged',rais:'rais'};
     const f=a.fontes||{};
-    const src=(nome,url,ref,periodicidade,coletado,publicado)=>({nome,url,ref:ref??'Não informada',periodicidade,coletado_em:coletado??null,publicado_em:publicado??null});
+    const src=(nome,url,ref,periodicidade,coletado,publicado)=>({nome,url,ref:ref??'Não informada',periodicidade,coletado_em:coletado??null,publicado_em:publicado??dataArquivo(url)});
     const fontes={
       cadastro:src('SEAPI-RS · Cadastro Olivícola',f.cadastro||'https://www.agricultura.rs.gov.br/pro-oliva','2022','Sem calendário de divulgação informado',null),
       prooliva:src('SEAPI-RS · Pró-Oliva',f.pagina||'https://www.agricultura.rs.gov.br/pro-oliva','Lista sem referência datada','Sem calendário de divulgação informado','25/12/2026'),
       safras:src('SEAPI-RS · Pró-Oliva / safras',f.safras||'https://www.agricultura.rs.gov.br/pro-oliva',a.litros?.slice(0,-1).at(-1)?.[0]??'2025','Por safra; calendário de divulgação não informado',null),
-      evolucao:src('SEAPI-RS · Série de azeites',f.evolucao||'https://www.agricultura.rs.gov.br/pro-oliva','2010–2024','Divulgação em publicações setoriais, sem calendário fixo informado',null),
+      evolucao:src('SEAPI-RS · Série de azeites',f.evolucao||'https://www.agricultura.rs.gov.br/pro-oliva','2010 a 2024','Divulgação em publicações setoriais, sem calendário fixo informado',null),
       rag:src('SEAPI-RS · Radiografia da Agropecuária Gaúcha',f.rag||'https://www.agricultura.rs.gov.br/','2026','Anual (edição)',null),
       ibraoliva:src('Ibraoliva · levantamento setorial',f.ibraoliva||'https://www.ibraoliva.com.br/','2026','Por safra; calendário de divulgação não informado',null),
       pam:src('IBGE · PAM (tabela 1613)','https://sidra.ibge.gov.br/tabela/1613',d.egot?.ate,'Anual',null),
@@ -34,7 +36,9 @@
     return fontes;
   }
   function detalhes(x){return 'Referência: '+(x.ref??'Não informada')+' · Divulgação: '+(x.periodicidade||'Não informada')+' · Última publicação na origem: '+data(x.publicado_em)+' · Última coleta/consulta registrada: '+data(x.coletado_em)+(x.monitor_id?' · Última execução bem-sucedida da rotina: '+data(x.ultima_execucao_ok):'');}
-  const api={catalogo,detalhes,data};
+  // Nos números do topo só entra o que se conhece; a ficha completa, com o que a fonte não informa, fica junto de cada gráfico.
+  function resumo(x){const t=['Dado de '+(x.ref??'período não informado')];if(x.publicado_em)t.push('arquivo publicado em '+data(x.publicado_em));if(x.coletado_em)t.push('coleta em '+data(x.coletado_em));t.push('divulgação: '+String(x.periodicidade||'não informada').replace(/^./,c=>c.toLowerCase()).replace(/; calendário de divulgação não informado$/,''));return t.join(' · ');}
+  const api={catalogo,detalhes,resumo,data,dataArquivo};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   if(!root?.document)return;
   root.EGOTProveniencia=api;
@@ -69,7 +73,7 @@
     [['safras','ibraoliva'],['evolucao','rag'],['cadastro'],['resumo']].forEach((ks,i)=>{
       if(!dt[i])return;
       const note=doc.createElement('small');note.className='egot-kp-fonte';
-      for(const k of ks){const x=cat[k];const link=doc.createElement('a');link.href=x.url;link.textContent=x.nome;note.append(link,doc.createTextNode(' · '+detalhes(x)+' '));}
+      for(const k of ks){const x=cat[k];const link=doc.createElement('a');link.href=x.url;link.textContent=x.nome;const linha=doc.createElement('span');linha.style.display='block';linha.append(link,doc.createTextNode(' · '+resumo(x)));note.append(linha);}
       dt[i].append(note);
     });
   });

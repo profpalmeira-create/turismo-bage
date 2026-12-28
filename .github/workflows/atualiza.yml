@@ -2,7 +2,9 @@ name: Atualizar dados e publicar o site
 on:
   schedule: [{cron: "17 9 * * 2,5"}]   # tercas e sextas; bases ja processadas nao sao baixadas de novo
   workflow_dispatch:
-  push: {branches: [main], paths: ["site/**", "coleta/**", ".github/workflows/**"]}
+    inputs:
+      aceitar: {description: "Arquivos recusados pela validacao que ja foram conferidos (ex.: regiao_cadastur)", required: false, default: ""}
+  push: {branches: [main], paths: ["site/**", ".github/workflows/atualiza.yml"]}   # mudanca na pagina so testa e republica, sem coletar
 permissions: {contents: write, pages: write, id-token: write}
 concurrency: {group: site, cancel-in-progress: false}
 jobs:
@@ -14,33 +16,63 @@ jobs:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with: {python-version: "3.12"}
-      - run: pip install -r requirements.txt && sudo apt-get update -q && sudo apt-get install -yq p7zip-full unzip
-      - uses: actions/cache@v6   # registros mensais do Caged ja filtrados; se o cache sumir, sao baixados de novo
+      - run: pip install -r requirements.txt && playwright install --with-deps chromium
+      - if: github.event_name != 'push'
+        run: sudo apt-get update -q && sudo apt-get install -yq p7zip-full unzip
+      - if: github.event_name != 'push'
+        uses: actions/cache@v6   # registros mensais do Caged ja filtrados; se o cache sumir, sao baixados de novo
         with: {path: raw/caged, key: "caged22-${{ github.run_id }}", restore-keys: "caged22-"}
       # cada fonte falha sozinha: se uma cair, o site mantem o ultimo dado dela
-      - {name: IBGE, id: ibge, continue-on-error: true, run: python coleta/ibge.py && python coleta/egot.py}
-      - {name: EGOT PPM, id: egot_ppm, continue-on-error: true, run: python coleta/egot_alimentos.py --output site/data/egot_alimentos.json}
-      - {name: EGOT PAM, id: egot_pam, continue-on-error: true, run: python coleta/egot_expansao.py pam --output site/data/egot_pam.json}
-      - {name: EGOT Perfil, id: egot_perfil, continue-on-error: true, run: python coleta/egot_expansao.py perfil --output site/data/egot_perfil.json}
-      - {name: Cadastur, id: cadastur, continue-on-error: true, run: python coleta/cadastur.py && python coleta/cadastur_rs.py && python coleta/cadastur_serie.py}
-      - {name: Mapa do Turismo, id: mapatur, continue-on-error: true, run: python coleta/mapatur.py}
-      - {name: Fungetur, id: fungetur, continue-on-error: true, run: python coleta/fungetur.py}
-      - {name: Fronteira, id: fronteira, continue-on-error: true, run: python coleta/fronteira.py}
-      - {name: Fretamento ANTT, id: antt, continue-on-error: true, run: python coleta/antt.py}
-      - {name: Valor adicionado DEE, id: valor, continue-on-error: true, run: python coleta/valor.py}
-      - {name: Indice IBGE de turismo, id: iatur, continue-on-error: true, run: python coleta/iatur.py}
-      - {name: Sisdevin, id: sisdevin, continue-on-error: true, run: python coleta/sisdevin.py}
-      - {name: RAIS, id: rais, continue-on-error: true, run: python coleta/rais.py}
-      - {name: Novo Caged, id: caged, continue-on-error: true, run: python coleta/caged.py}
-      - {name: Receita Federal, id: cnpj, continue-on-error: true, run: python coleta/cnpj.py}
+      - {name: IBGE, id: ibge, if: github.event_name != 'push', continue-on-error: true, run: python coleta/ibge.py && python coleta/egot.py}
+      - {name: EGOT PPM, id: egot_ppm, if: github.event_name != 'push', continue-on-error: true, run: python coleta/egot_alimentos.py --output site/data/egot_alimentos.json}
+      - {name: EGOT PAM, id: egot_pam, if: github.event_name != 'push', continue-on-error: true, run: python coleta/egot_expansao.py pam --output site/data/egot_pam.json}
+      - {name: EGOT Perfil, id: egot_perfil, if: github.event_name != 'push', continue-on-error: true, run: python coleta/egot_expansao.py perfil --output site/data/egot_perfil.json}
+      - {name: Cadastur, id: cadastur, if: github.event_name != 'push', continue-on-error: true, run: python coleta/cadastur.py && python coleta/cadastur_rs.py && python coleta/cadastur_serie.py}
+      - {name: Mapa do Turismo, id: mapatur, if: github.event_name != 'push', continue-on-error: true, run: python coleta/mapatur.py}
+      - {name: Fungetur, id: fungetur, if: github.event_name != 'push', continue-on-error: true, run: python coleta/fungetur.py}
+      - {name: Fronteira, id: fronteira, if: github.event_name != 'push', continue-on-error: true, run: python coleta/fronteira.py}
+      - {name: Fretamento ANTT, id: antt, if: github.event_name != 'push', continue-on-error: true, run: python coleta/antt.py}
+      - {name: Valor adicionado DEE, id: valor, if: github.event_name != 'push', continue-on-error: true, run: python coleta/valor.py}
+      - {name: Indice IBGE de turismo, id: iatur, if: github.event_name != 'push', continue-on-error: true, run: python coleta/iatur.py}
+      - {name: Sisdevin, id: sisdevin, if: github.event_name != 'push', continue-on-error: true, run: python coleta/sisdevin.py}
+      - {name: RAIS, id: rais, if: github.event_name != 'push', continue-on-error: true, run: python coleta/rais.py}
+      - {name: Novo Caged, id: caged, if: github.event_name != 'push', continue-on-error: true, run: python coleta/caged.py}
+      - {name: Receita Federal, id: cnpj, if: github.event_name != 'push', continue-on-error: true, run: python coleta/cnpj.py}
+      # trava: dado incoerente nao sai; todos os dados voltam a ultima versao validada
+      - name: Validar os dados coletados
+        id: valida
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env: {ACEITAR: "${{ inputs.aceitar }}"}
+        run: python coleta/valida_dados.py
+      - name: Voltar a ultima versao validada
+        id: reserva
+        if: github.event_name != 'push' && steps.valida.outcome != 'success'
+        run: git checkout HEAD -- site/data && git clean -fdq site/data && echo "recusadas=sim" >> "$GITHUB_OUTPUT"
+      - name: Testes da pagina
+        if: github.event_name == 'push'
+        run: node --test tests/test_egot_inteligencia.cjs && python tests/validar_egot_interface.py
+      - name: Testes antes de publicar
+        id: testes
+        env: {EVENTO: "${{ github.event_name }}"}
+        run: |
+          testa() { python -m unittest discover -s tests && python tests/navegador.py; }
+          if testa; then exit 0; fi
+          if [ "$EVENTO" = push ]; then echo "::error::Testes falharam: nada foi publicado, o site segue na versao anterior"; exit 1; fi
+          echo "::error::Os dados novos nao passaram nos testes; volta a ultima versao validada"
+          git checkout HEAD -- site/data && git clean -fdq site/data
+          testa
+          echo "recusadas=sim" >> "$GITHUB_OUTPUT"
       - name: Registrar monitoramento das fontes
-        if: "!cancelled()"
+        if: github.event_name != 'push' && !cancelled()
         continue-on-error: true
         env:
           RESULTADOS: >-
             {"ibge":"${{ steps.ibge.outcome }}","cadastur":"${{ steps.cadastur.outcome }}","mapatur":"${{ steps.mapatur.outcome }}","fungetur":"${{ steps.fungetur.outcome }}","fronteira":"${{ steps.fronteira.outcome }}","antt":"${{ steps.antt.outcome }}","valor":"${{ steps.valor.outcome }}","iatur":"${{ steps.iatur.outcome }}","rais":"${{ steps.rais.outcome }}","caged":"${{ steps.caged.outcome }}","cnpj":"${{ steps.cnpj.outcome }}","sisdevin":"${{ steps.sisdevin.outcome }}","egot_ppm":"${{ steps.egot_ppm.outcome }}","egot_pam":"${{ steps.egot_pam.outcome }}","egot_perfil":"${{ steps.egot_perfil.outcome }}"}
+          RECUSADAS: ${{ steps.testes.outputs.recusadas || steps.reserva.outputs.recusadas }}
         run: python coleta/monitor_fontes.py
       - name: Guardar dados novos
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -51,7 +83,7 @@ jobs:
       - {id: p, uses: actions/deploy-pages@v5}
       - name: Avisar se alguma fonte falhou
         if: >-
-          ${{ contains(toJSON(steps), '"outcome": "failure"') }}
+          ${{ contains(toJSON(steps), '"outcome": "failure"') || steps.testes.outputs.recusadas != '' }}
         run: |
-          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Mapa ${{ steps.mapatur.outcome }}, Fungetur ${{ steps.fungetur.outcome }}, Fronteira ${{ steps.fronteira.outcome }}, ANTT ${{ steps.antt.outcome }}, Valor ${{ steps.valor.outcome }}, Indice ${{ steps.iatur.outcome }}, RAIS ${{ steps.rais.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}, EGOT PPM ${{ steps.egot_ppm.outcome }}, EGOT PAM ${{ steps.egot_pam.outcome }}, EGOT Perfil ${{ steps.egot_perfil.outcome }}"
+          echo "IBGE ${{ steps.ibge.outcome }}, Cadastur ${{ steps.cadastur.outcome }}, Mapa ${{ steps.mapatur.outcome }}, Fungetur ${{ steps.fungetur.outcome }}, Fronteira ${{ steps.fronteira.outcome }}, ANTT ${{ steps.antt.outcome }}, Valor ${{ steps.valor.outcome }}, Indice ${{ steps.iatur.outcome }}, RAIS ${{ steps.rais.outcome }}, Caged ${{ steps.caged.outcome }}, Receita ${{ steps.cnpj.outcome }}, EGOT PPM ${{ steps.egot_ppm.outcome }}, EGOT PAM ${{ steps.egot_pam.outcome }}, EGOT Perfil ${{ steps.egot_perfil.outcome }}. Validacao ${{ steps.valida.outcome }}, dados recusados: ${{ steps.testes.outputs.recusadas || steps.reserva.outputs.recusadas || 'nao' }}"
           exit 1

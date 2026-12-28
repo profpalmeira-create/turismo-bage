@@ -132,7 +132,10 @@ def main():
     anterior=ler(destino) if destino.exists() else {}
     config=ler(RAIZ/"coleta"/"monitor_fontes.json")
     agora=dt.datetime.now(dt.timezone.utc)
-    rel=relatorio(config,json.loads(os.environ["RESULTADOS"]),pasta,anterior,agora,os.environ.get("GITHUB_RUN_ID","local"))
+    resultados=json.loads(os.environ["RESULTADOS"])
+    if os.environ.get("RECUSADAS"):      # coleta feita, mas recusada pela validacao: nada novo entrou no site
+        resultados={k:"failure" if v=="success" else v for k,v in resultados.items()}
+    rel=relatorio(config,resultados,pasta,anterior,agora,os.environ.get("GITHUB_RUN_ID","local"))
     with tempfile.NamedTemporaryFile(mode="w",encoding="utf-8",dir=pasta,delete=False) as f:
         tmp=Path(f.name)
         try:

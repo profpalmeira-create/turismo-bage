@@ -69,4 +69,12 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 - Capacidade por tipo só com 3 ou mais estabelecimentos no grupo; os demais vão somados.
 - Fonte, período, periodicidade e última execução da rotina junto de cada gráfico e tabela do painel de Bagé. A data de publicação só aparece quando conhecida (Cadastur e Fungetur).
 - A série trimestral não acompanha a consulta pública do Cadastur, que é contínua: em 28/12/2026 a consulta mostrava 22 agências e o arquivo do 3º trimestre, 21.
-- Pendente: as contagens fixas de `validar-monitor.yml` (11 fontes e 16 indicadores) estão defasadas em relação a `coleta/monitor_fontes.json`.
+- As contagens fixas de `validar-monitor.yml` foram atualizadas para 15 fontes e 22 indicadores em 28/12/2026.
+
+## Trava antes da publicação (28/12/2026)
+- A rotina de atualização publicava sem teste. A pedido do titular, passa a validar os dados (`coleta/valida_dados.py`) e a abrir os três painéis no navegador antes de publicar, como já faz o painel de desenvolvimento.
+- Os arquivos dividem o `meta.json`. Por isso, se um for recusado, todos voltam à última versão validada, e o monitor registra a coleta como falha.
+- Os limites da trava são escolhas operacionais, não regras das fontes. Os acumulados do ano não têm limite de variação, porque recomeçam em janeiro.
+- Mudança na página não dispara mais a coleta.
+- Enogastroolivoturismo: a data de publicação dos arquivos da Secretaria da Agricultura vem do endereço do arquivo. Nos números do topo, só aparece o que se conhece; a ficha completa segue junto dos gráficos.
+- Pendente: a coleta da ANTT falha desde antes desta mudança; o painel mantém o último dado. A correção experimental não foi tocada.

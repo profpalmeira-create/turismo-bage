@@ -21,6 +21,8 @@ Três painéis, uma coleta: `site/index.html` (Bagé), `site/regiao/index.html` 
 | Secretaria da Agricultura do RS, Sisdevin (vendas de vinhos e derivados) | `coleta/sisdevin.py` | mensal |
 | Secretaria da Agricultura do RS e Ibraoliva (publicações do setor) | `coleta/setor_fixo.py` | sem calendário fixo; rodar à mão quando sair edição nova |
 
+Antes de publicar, `coleta/valida_dados.py` compara os dados novos com a última versão validada e `tests/navegador.py` abre os três painéis em computador e celular. Dado que não passa não sai: o site segue na última versão validada, e a execução aparece com erro. Mudança grande e verdadeira, depois de conferida, passa com o nome do arquivo em **aceitar**. Alterar a página só testa e republica, sem coletar.
+
 A rotina roda às terças e sextas e só baixa bases novas. Para rodar na hora: aba **Actions**, "Atualizar dados e publicar o site", **Run workflow**.
 Se uma fonte falhar, o site mantém o último dado dela e a execução aparece com erro.
 

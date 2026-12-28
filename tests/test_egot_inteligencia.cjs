@@ -207,3 +207,10 @@ test('O2: listas regionais vazias preservam IDs, mas são bases indisponíveis, 
   }
  }
 });
+test('data de publicação sai do endereço do arquivo da Secretaria, e só dele',()=>{
+ const p=require('../site/enogastroolivoturismo/proveniencia.js'),c=p.catalogo(completo());
+ assert.equal(c.cadastro.publicado_em,'2022-08-25');assert.equal(c.safras.publicado_em,'2026-08-05');assert.equal(c.rag.publicado_em,'2026-09-01');
+ assert.equal(c.pam.publicado_em,null);assert.equal(c.ibraoliva.publicado_em,null);assert.equal(c.vendas.publicado_em,null);
+ assert.equal(p.dataArquivo('https://www.agricultura.rs.gov.br/upload/arquivos/202213/25095747-x.pdf'),null);
+ assert.ok(!p.resumo(c.ibraoliva).includes('Não informada'));assert.match(p.resumo(c.cadastro),/arquivo publicado em 25\/08\/2022/);
+});

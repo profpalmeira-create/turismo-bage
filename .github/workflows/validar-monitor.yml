@@ -20,10 +20,11 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - run: pip install -r requirements.txt
       - run: python -m unittest discover -s tests -v
       - name: Simular status e validar referencias dos dados reais do repositorio
         env:
-          RESULTADOS: '{"ibge":"success","cadastur":"success","mapatur":"success","fungetur":"success","fronteira":"success","antt":"failure","valor":"success","iatur":"success","rais":"success","caged":"success","cnpj":"success","sisdevin":"success"}'
+          RESULTADOS: '{"ibge":"success","cadastur":"success","mapatur":"success","fungetur":"success","fronteira":"success","antt":"failure","valor":"success","iatur":"success","rais":"success","caged":"success","cnpj":"success","sisdevin":"success","egot_ppm":"success","egot_pam":"success","egot_perfil":"success"}'
         run: |
           mkdir -p "$RUNNER_TEMP/monitor/coleta" "$RUNNER_TEMP/monitor/site/data"
           cp coleta/monitor_fontes.{py,json} "$RUNNER_TEMP/monitor/coleta/"
@@ -33,12 +34,12 @@ jobs:
           import json,sys
           with open(sys.argv[1],encoding="utf-8") as f:
               d=json.load(f)
-          assert len(d["fontes"])==11
+          assert len(d["fontes"])==15
           indicadores=[i for fonte in d["fontes"] for i in fonte["indicadores"]]
-          assert len(indicadores)==16
+          assert len(indicadores)==22
           assert all((i["referencia"] or i.get("consultado_em")) and i["hash"] for i in indicadores)
           assert all(i["sinal_referencia"] not in ("sem_dados","referencia_nao_interpretada") for i in indicadores)
-          print("16 indicadores com referência e conteúdo válidos; resultados de coleta simulados.")
+          print("22 indicadores com referência e conteúdo válidos; resultados de coleta simulados.")
           PY
       - name: Verificar que os dados do repositorio ficaram intactos
         if: always()
