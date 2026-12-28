@@ -63,3 +63,10 @@ Execute `node --test tests/test_egot_inteligencia.cjs` e `python -m unittest dis
 - R3: CI de validação inclui alterações nos coletores históricos e monitor, sem modificar a rotina de publicação.
 - R4: documentação alinhada com os IDs estáveis do esquema 2.
 - R5: aprofundar definições e evidências de publicação e licenciamento em etapa posterior.
+
+## Painel de Bagé: matriz hoteleira e procedência por gráfico (dez/2026)
+- Série trimestral do Cadastur para Bagé desde 2019, por categoria e por tipo de hospedagem (`coleta/cadastur_serie.py`). Trimestre sem arquivo na origem fica nulo; arquivo idêntico ao do trimestre anterior é sinalizado.
+- Capacidade por tipo só com 3 ou mais estabelecimentos no grupo; os demais vão somados.
+- Fonte, período, periodicidade e última execução da rotina junto de cada gráfico e tabela do painel de Bagé. A data de publicação só aparece quando conhecida (Cadastur e Fungetur).
+- A série trimestral não acompanha a consulta pública do Cadastur, que é contínua: em 28/12/2026 a consulta mostrava 22 agências e o arquivo do 3º trimestre, 21.
+- Pendente: as contagens fixas de `validar-monitor.yml` (11 fontes e 16 indicadores) estão defasadas em relação a `coleta/monitor_fontes.json`.

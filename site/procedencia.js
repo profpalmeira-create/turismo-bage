@@ -1,5 +1,5 @@
 /* Procedencia junto de cada grafico, tabela e grupo de indicadores do painel de Bage: fonte com link, periodo do dado, ritmo de publicacao
-   e ultima coleta com exito. O periodo e a coleta vem de data/status_fontes.json; o ritmo e o do README. O que nao se sabe nao e escrito. */
+   e ultima execucao da rotina de coleta com exito (nao e a data de publicacao). O periodo e a coleta vem de data/status_fontes.json; o ritmo e o do README. O que nao se sabe nao e escrito. */
 (async()=>{
 const pega=n=>fetch('data/'+n+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).catch(()=>null),[st,cs]=await Promise.all([pega('status_fontes'),pega('cadastur_serie')]);
 const MTE='https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/estatisticas-trabalho/';
@@ -18,7 +18,7 @@ const partes=k=>{const [,,ritmo,fid,iid]=F[k],f=(st?.fontes||[]).find(x=>x.id===
   t.push('publicação '+ritmo);
   if(k==='cadastur'&&cs?.publicado_em)t.push('arquivo publicado em '+iso(cs.publicado_em));
   if(f&&f.resultado_coleta!=='success')t.push('sem resposta na última tentativa, mantido o dado anterior');
-  if(k!=='mapatur'&&f?.ultima_execucao_ok)t.push('coleta em '+dia(f.ultima_execucao_ok));
+  if(k!=='mapatur'&&f?.ultima_execucao_ok)t.push('rotina de coleta em '+dia(f.ultima_execucao_ok));
   return t.join(' · ');};
 for(const [alvo,ks] of Object.entries(USO)){const e=document.getElementById(alvo);if(!e)continue;const g=e.closest('.k'),cx=g||e.closest('.c');if(!cx)continue;
   const p=document.createElement('p');p.className='fonte';ks.forEach((k,n)=>{const l=document.createElement('span'),a=document.createElement('a');a.href=F[k][1];a.textContent=F[k][0];l.append(n?'':ks.length>1?'Fontes: ':'Fonte: ',a,' · '+partes(k));p.append(l);});
