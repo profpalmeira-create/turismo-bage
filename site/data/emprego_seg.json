@@ -2,10 +2,10 @@
 {
 "segmento": "Agências e operadoras",
 "dez": 8,
-"estoque": 4,
-"admissoes": 1,
-"desligamentos": 5,
-"saldo": -4,
+"estoque": 3,
+"admissoes": 2,
+"desligamentos": 7,
+"saldo": -5,
 "saldo_ant": 0,
 "adm_ant": 1,
 "desl_ant": 1
@@ -13,13 +13,13 @@
 {
 "segmento": "Bares e bebidas",
 "dez": 18,
-"estoque": 12,
-"admissoes": 1,
+"estoque": 13,
+"admissoes": 2,
 "desligamentos": 7,
-"saldo": -6,
-"saldo_ant": 1,
+"saldo": -5,
+"saldo_ant": 0,
 "adm_ant": 9,
-"desl_ant": 8
+"desl_ant": 9
 },
 {
 "segmento": "Cultura e atrações",
@@ -39,9 +39,9 @@
 "admissoes": 0,
 "desligamentos": 1,
 "saldo": -1,
-"saldo_ant": -6,
+"saldo_ant": -7,
 "adm_ant": 1,
-"desl_ant": 7
+"desl_ant": 8
 },
 {
 "segmento": "Eventos e feiras",
@@ -57,24 +57,24 @@
 {
 "segmento": "Hospedagem",
 "dez": 174,
-"estoque": 181,
-"admissoes": 81,
-"desligamentos": 74,
-"saldo": 7,
-"saldo_ant": -5,
-"adm_ant": 94,
-"desl_ant": 99
+"estoque": 180,
+"admissoes": 88,
+"desligamentos": 82,
+"saldo": 6,
+"saldo_ant": -4,
+"adm_ant": 104,
+"desl_ant": 108
 },
 {
 "segmento": "Lanchonetes e ambulantes",
 "dez": 188,
-"estoque": 167,
-"admissoes": 57,
-"desligamentos": 78,
-"saldo": -21,
-"saldo_ant": 18,
-"adm_ant": 96,
-"desl_ant": 78
+"estoque": 164,
+"admissoes": 64,
+"desligamentos": 88,
+"saldo": -24,
+"saldo_ant": 23,
+"adm_ant": 111,
+"desl_ant": 88
 },
 {
 "segmento": "Locação de veículos",
@@ -91,22 +91,22 @@
 "segmento": "Restaurantes",
 "dez": 317,
 "estoque": 318,
-"admissoes": 113,
-"desligamentos": 112,
+"admissoes": 120,
+"desligamentos": 119,
 "saldo": 1,
-"saldo_ant": -28,
-"adm_ant": 121,
-"desl_ant": 149
+"saldo_ant": -31,
+"adm_ant": 132,
+"desl_ant": 163
 },
 {
 "segmento": "Transporte de passageiros",
 "dez": 131,
-"estoque": 141,
-"admissoes": 69,
-"desligamentos": 59,
-"saldo": 10,
-"saldo_ant": -2,
-"adm_ant": 33,
-"desl_ant": 35
+"estoque": 140,
+"admissoes": 71,
+"desligamentos": 62,
+"saldo": 9,
+"saldo_ant": 0,
+"adm_ant": 38,
+"desl_ant": 38
 }
 ]

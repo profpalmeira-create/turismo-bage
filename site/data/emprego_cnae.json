@@ -15,8 +15,8 @@
 "admissoes": 0,
 "desligamentos": 6,
 "saldo": -6,
-"saldo_ant": 5,
-"adm_ant": 5,
+"saldo_ant": 6,
+"adm_ant": 6,
 "desl_ant": 0
 },
 {
@@ -31,13 +31,13 @@
 },
 {
 "cnae": "4929902",
-"estoque": 119,
-"admissoes": 64,
-"desligamentos": 44,
-"saldo": 20,
-"saldo_ant": -7,
-"adm_ant": 23,
-"desl_ant": 30
+"estoque": 118,
+"admissoes": 66,
+"desligamentos": 47,
+"saldo": 19,
+"saldo_ant": -6,
+"adm_ant": 27,
+"desl_ant": 33
 },
 {
 "cnae": "4929904",
@@ -52,12 +52,12 @@
 {
 "cnae": "5510801",
 "estoque": 171,
-"admissoes": 79,
-"desligamentos": 70,
+"admissoes": 86,
+"desligamentos": 77,
 "saldo": 9,
-"saldo_ant": -6,
-"adm_ant": 90,
-"desl_ant": 96
+"saldo_ant": -4,
+"adm_ant": 100,
+"desl_ant": 104
 },
 {
 "cnae": "5590602",
@@ -71,10 +71,10 @@
 },
 {
 "cnae": "5590603",
-"estoque": 6,
+"estoque": 5,
 "admissoes": 2,
-"desligamentos": 3,
-"saldo": -1,
+"desligamentos": 4,
+"saldo": -2,
 "saldo_ant": 1,
 "adm_ant": 3,
 "desl_ant": 2
@@ -85,36 +85,36 @@
 "admissoes": 0,
 "desligamentos": 1,
 "saldo": -1,
-"saldo_ant": 0,
+"saldo_ant": -1,
 "adm_ant": 1,
-"desl_ant": 1
+"desl_ant": 2
 },
 {
 "cnae": "5611201",
 "estoque": 318,
-"admissoes": 113,
-"desligamentos": 112,
+"admissoes": 120,
+"desligamentos": 119,
 "saldo": 1,
-"saldo_ant": -28,
-"adm_ant": 121,
-"desl_ant": 149
+"saldo_ant": -31,
+"adm_ant": 132,
+"desl_ant": 163
 },
 {
 "cnae": "5611203",
-"estoque": 156,
-"admissoes": 56,
-"desligamentos": 73,
-"saldo": -17,
-"saldo_ant": 23,
-"adm_ant": 95,
-"desl_ant": 72
+"estoque": 153,
+"admissoes": 63,
+"desligamentos": 83,
+"saldo": -20,
+"saldo_ant": 28,
+"adm_ant": 110,
+"desl_ant": 82
 },
 {
 "cnae": "5611204",
-"estoque": 7,
-"admissoes": 1,
+"estoque": 8,
+"admissoes": 2,
 "desligamentos": 3,
-"saldo": -2,
+"saldo": -1,
 "saldo_ant": -2,
 "adm_ant": 2,
 "desl_ant": 4
@@ -125,9 +125,9 @@
 "admissoes": 0,
 "desligamentos": 4,
 "saldo": -4,
-"saldo_ant": 3,
+"saldo_ant": 2,
 "adm_ant": 7,
-"desl_ant": 4
+"desl_ant": 5
 },
 {
 "cnae": "5612100",
@@ -161,10 +161,10 @@
 },
 {
 "cnae": "7911200",
-"estoque": 4,
-"admissoes": 1,
-"desligamentos": 4,
-"saldo": -3,
+"estoque": 3,
+"admissoes": 2,
+"desligamentos": 6,
+"saldo": -4,
 "saldo_ant": 0,
 "adm_ant": 1,
 "desl_ant": 1
@@ -205,8 +205,8 @@
 "admissoes": 0,
 "desligamentos": 1,
 "saldo": -1,
-"saldo_ant": -6,
+"saldo_ant": -7,
 "adm_ant": 1,
-"desl_ant": 7
+"desl_ant": 8
 }
 ]

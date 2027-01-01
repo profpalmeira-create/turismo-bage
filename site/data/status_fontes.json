@@ -1,14 +1,14 @@
 {
   "versao": 1,
-  "verificado_em": "2026-12-29T10:07:48.453997+00:00",
-  "execucao": "52496970330",
+  "verificado_em": "2027-01-01T10:19:03.701515+00:00",
+  "execucao": "53122602724",
   "nota": "Sucesso da rotina não confirma publicação nova na origem. Os limites são janelas operacionais para revisão, não calendários oficiais. Falhas podem coexistir com alterações parciais.",
   "fontes": [
     {
       "id": "ibge",
       "nome": "IBGE",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "pop",
@@ -36,7 +36,7 @@
             "0.ano_pib"
           ],
           "alteracao": "sem_alteracao",
-          "sinal_referencia": "dentro_da_janela"
+          "sinal_referencia": "revisar_defasagem"
         },
         {
           "id": "agro",
@@ -64,7 +64,7 @@
       "id": "cadastur",
       "nome": "Ministério do Turismo • Cadastur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "cadastur",
@@ -92,7 +92,7 @@
       "id": "mapatur",
       "nome": "Ministério do Turismo • Mapa",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "mapatur",
@@ -100,9 +100,9 @@
           "arquivo": "mapatur.json",
           "limite_meses": null,
           "referencia": null,
-          "hash": "0da0c1ab28025dde7a70a21b1f3970bd924152c2ff6ebcaeaade30e519349bc9",
-          "alteracao": "sem_alteracao",
-          "consultado_em": "29/12/2026",
+          "hash": "e15d012f26b7e1dec25e506ddb5d9fcca26c51eaded721f985d78519dfdbb1e7",
+          "alteracao": "alterado",
+          "consultado_em": "01/01/2027",
           "sinal_referencia": "fonte_sem_data_de_referencia"
         }
       ]
@@ -111,7 +111,7 @@
       "id": "fungetur",
       "nome": "Ministério do Turismo • Fungetur",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "fungetur",
@@ -129,7 +129,7 @@
       "id": "fronteira",
       "nome": "MTur / Banco Central / ANAC",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "chegadas",
@@ -185,7 +185,7 @@
       "id": "valor",
       "nome": "DEE-RS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "valor",
@@ -195,7 +195,7 @@
           "referencia": "2023",
           "hash": "a03ef9dfcd4cbe9b1267a969151ba66d146c21250cadf19e22424e5be9d3bdc3",
           "alteracao": "sem_alteracao",
-          "sinal_referencia": "dentro_da_janela"
+          "sinal_referencia": "revisar_defasagem"
         }
       ]
     },
@@ -203,7 +203,7 @@
       "id": "iatur",
       "nome": "IBGE • PMS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "iatur",
@@ -221,7 +221,7 @@
       "id": "rais",
       "nome": "MTE • RAIS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "rais",
@@ -239,16 +239,16 @@
       "id": "caged",
       "nome": "MTE • Novo Caged",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "caged",
           "nome": "Fluxo de empregos",
           "arquivo": "emprego_mes.json",
           "limite_meses": 4,
-          "referencia": "2026-10",
-          "hash": "a95d98848317502814929cfc6d782bb2100712f0e4330133dd370ee00d9e224f",
-          "alteracao": "sem_alteracao",
+          "referencia": "2026-11",
+          "hash": "98f5d7baac87c134b8118364cef164a62be5c12876f779d727f661b4002541b6",
+          "alteracao": "alterado",
           "sinal_referencia": "dentro_da_janela"
         }
       ]
@@ -257,7 +257,7 @@
       "id": "cnpj",
       "nome": "Receita Federal",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "cnpj",
@@ -275,7 +275,7 @@
       "id": "sisdevin",
       "nome": "Secretaria da Agricultura RS • Sisdevin",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "vendas",
@@ -293,7 +293,7 @@
       "id": "egot_ppm",
       "nome": "IBGE • PPM (tabela 74)",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "ppm",
@@ -316,7 +316,7 @@
       "id": "egot_pam",
       "nome": "IBGE • PAM (tabelas 1612 e 1613)",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "pam_alimentos",
@@ -340,7 +340,7 @@
       "id": "egot_perfil",
       "nome": "IBGE • Perfil municipal RS",
       "resultado_coleta": "success",
-      "ultima_execucao_ok": "2026-12-29T10:07:48.453997+00:00",
+      "ultima_execucao_ok": "2027-01-01T10:19:03.701515+00:00",
       "indicadores": [
         {
           "id": "pop_rs",
@@ -368,7 +368,7 @@
             "series"
           ],
           "alteracao": "sem_alteracao",
-          "sinal_referencia": "dentro_da_janela"
+          "sinal_referencia": "revisar_defasagem"
         }
       ]
     }

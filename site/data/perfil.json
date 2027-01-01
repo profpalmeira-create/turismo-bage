@@ -3,37 +3,37 @@
 "dim": "Sexo",
 "classe": "Mulheres",
 "grupo": "turismo",
-"pct": 59
+"pct": 60
 },
 {
 "dim": "Sexo",
 "classe": "Homens",
 "grupo": "turismo",
-"pct": 41
+"pct": 40
 },
 {
 "dim": "Sexo",
 "classe": "Homens",
 "grupo": "demais",
-"pct": 59
+"pct": 58
 },
 {
 "dim": "Sexo",
 "classe": "Mulheres",
 "grupo": "demais",
-"pct": 41
+"pct": 42
 },
 {
 "dim": "Idade",
 "classe": "Até 24 anos",
 "grupo": "turismo",
-"pct": 22
+"pct": 23
 },
 {
 "dim": "Idade",
 "classe": "50 anos ou mais",
 "grupo": "turismo",
-"pct": 10
+"pct": 9
 },
 {
 "dim": "Idade",
@@ -45,7 +45,7 @@
 "dim": "Idade",
 "classe": "40 a 49",
 "grupo": "turismo",
-"pct": 20
+"pct": 19
 },
 {
 "dim": "Idade",
@@ -93,7 +93,7 @@
 "dim": "Escolaridade",
 "classe": "Médio completo",
 "grupo": "turismo",
-"pct": 77
+"pct": 78
 },
 {
 "dim": "Escolaridade",
@@ -117,7 +117,7 @@
 "dim": "Escolaridade",
 "classe": "Médio completo",
 "grupo": "demais",
-"pct": 62
+"pct": 63
 },
 {
 "dim": "Escolaridade",

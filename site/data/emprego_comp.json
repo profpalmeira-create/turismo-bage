@@ -1,49 +1,49 @@
 [
 {
 "territorio": "Turismo, Bagé",
-"admissoes": 328,
-"desligamentos": 339,
-"saldo": -11,
+"admissoes": 353,
+"desligamentos": 369,
+"saldo": -16,
 "dez": 851,
-"variacao": -1.29
+"variacao": -1.88
 },
 {
 "territorio": "Todos os setores, Bagé",
-"admissoes": 5187,
-"desligamentos": 5652,
-"saldo": -465,
+"admissoes": 5637,
+"desligamentos": 6104,
+"saldo": -467,
 "dez": 17845,
-"variacao": -2.61
+"variacao": -2.62
 },
 {
 "territorio": "Turismo, RS",
-"admissoes": 75958,
-"desligamentos": 75324,
-"saldo": 634,
+"admissoes": 83020,
+"desligamentos": 82013,
+"saldo": 1007,
 "dez": 128553,
-"variacao": 0.49
+"variacao": 0.78
 },
 {
 "territorio": "Todos os setores, RS",
-"admissoes": 1348592,
-"desligamentos": 1315423,
-"saldo": 33169,
+"admissoes": 1460646,
+"desligamentos": 1429356,
+"saldo": 31290,
 "dez": 2799674,
-"variacao": 1.18
+"variacao": 1.12
 },
 {
 "territorio": "Turismo, Brasil",
-"admissoes": 1465300,
-"desligamentos": 1401743,
-"saldo": 63557,
+"admissoes": 1606517,
+"desligamentos": 1529418,
+"saldo": 77099,
 "dez": null,
 "variacao": null
 },
 {
 "territorio": "Todos os setores, Brasil",
-"admissoes": 23020424,
-"desligamentos": 21756489,
-"saldo": 1263935,
+"admissoes": 24998819,
+"desligamentos": 23750435,
+"saldo": 1248384,
 "dez": null,
 "variacao": null
 }

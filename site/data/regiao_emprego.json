@@ -2,12 +2,12 @@
 {
 "municipio": "Bagé",
 "dez": 851,
-"admissoes": 328,
-"desligamentos": 339,
-"saldo": -11,
-"saldo_ant": -21,
-"adm_ant": 356,
-"desl_ant": 377
+"admissoes": 353,
+"desligamentos": 369,
+"saldo": -16,
+"saldo_ant": -18,
+"adm_ant": 397,
+"desl_ant": 415
 },
 {
 "municipio": "Aceguá",
@@ -15,9 +15,9 @@
 "admissoes": 6,
 "desligamentos": 5,
 "saldo": 1,
-"saldo_ant": 0,
-"adm_ant": 5,
-"desl_ant": 5
+"saldo_ant": 1,
+"adm_ant": 7,
+"desl_ant": 6
 },
 {
 "municipio": "Hulha Negra",
@@ -32,48 +32,48 @@
 {
 "municipio": "Candiota",
 "dez": 119,
-"admissoes": 59,
-"desligamentos": 52,
+"admissoes": 65,
+"desligamentos": 58,
 "saldo": 7,
-"saldo_ant": 16,
-"adm_ant": 66,
-"desl_ant": 50
+"saldo_ant": 18,
+"adm_ant": 73,
+"desl_ant": 55
 },
 {
 "municipio": "Dom Pedrito",
 "dez": 229,
-"admissoes": 107,
-"desligamentos": 101,
-"saldo": 6,
-"saldo_ant": 6,
-"adm_ant": 113,
-"desl_ant": 107
+"admissoes": 116,
+"desligamentos": 107,
+"saldo": 9,
+"saldo_ant": 9,
+"adm_ant": 125,
+"desl_ant": 116
 },
 {
 "municipio": "Lavras do Sul",
 "dez": 35,
 "admissoes": 2,
-"desligamentos": 10,
-"saldo": -8,
-"saldo_ant": 2,
-"adm_ant": 13,
+"desligamentos": 11,
+"saldo": -9,
+"saldo_ant": 3,
+"adm_ant": 14,
 "desl_ant": 11
 },
 {
 "municipio": "Caçapava do Sul",
 "dez": 427,
-"admissoes": 216,
-"desligamentos": 188,
-"saldo": 28,
-"saldo_ant": 0,
-"adm_ant": 185,
-"desl_ant": 185
+"admissoes": 235,
+"desligamentos": 203,
+"saldo": 32,
+"saldo_ant": -7,
+"adm_ant": 193,
+"desl_ant": 200
 },
 {
 "municipio": "Pinheiro Machado",
 "dez": 27,
-"admissoes": 25,
-"desligamentos": 15,
+"admissoes": 26,
+"desligamentos": 16,
 "saldo": 10,
 "saldo_ant": 5,
 "adm_ant": 14,
@@ -82,69 +82,69 @@
 {
 "municipio": "Sant'Ana do Livramento",
 "dez": 1032,
-"admissoes": 496,
-"desligamentos": 531,
-"saldo": -35,
-"saldo_ant": 48,
-"adm_ant": 515,
-"desl_ant": 467
+"admissoes": 542,
+"desligamentos": 572,
+"saldo": -30,
+"saldo_ant": 61,
+"adm_ant": 566,
+"desl_ant": 505
 },
 {
 "municipio": "Rosário do Sul",
 "dez": 232,
-"admissoes": 74,
-"desligamentos": 76,
+"admissoes": 85,
+"desligamentos": 87,
 "saldo": -2,
-"saldo_ant": 6,
-"adm_ant": 102,
-"desl_ant": 96
+"saldo_ant": 13,
+"adm_ant": 114,
+"desl_ant": 101
 },
 {
 "municipio": "Quaraí",
 "dez": 156,
-"admissoes": 80,
-"desligamentos": 82,
-"saldo": -2,
+"admissoes": 86,
+"desligamentos": 92,
+"saldo": -6,
 "saldo_ant": 22,
-"adm_ant": 117,
-"desl_ant": 95
+"adm_ant": 125,
+"desl_ant": 103
 },
 {
 "municipio": "São Gabriel",
 "dez": 375,
-"admissoes": 139,
-"desligamentos": 134,
-"saldo": 5,
-"saldo_ant": -5,
-"adm_ant": 130,
-"desl_ant": 135
+"admissoes": 153,
+"desligamentos": 146,
+"saldo": 7,
+"saldo_ant": 3,
+"adm_ant": 146,
+"desl_ant": 143
 },
 {
 "municipio": "Alegrete",
 "dez": 521,
-"admissoes": 247,
-"desligamentos": 259,
-"saldo": -12,
-"saldo_ant": -26,
-"adm_ant": 220,
-"desl_ant": 246
+"admissoes": 262,
+"desligamentos": 288,
+"saldo": -26,
+"saldo_ant": -21,
+"adm_ant": 233,
+"desl_ant": 254
 },
 {
 "municipio": "Manoel Viana",
 "dez": 16,
-"admissoes": 10,
+"admissoes": 9,
 "desligamentos": 5,
-"saldo": 5,
-"saldo_ant": 4,
-"adm_ant": 10,
-"desl_ant": 6
+"saldo": 4,
+"saldo_ant": 5,
+"adm_ant": 12,
+"desl_ant": 7
 },
 {
 "municipio": "Barra do Quaraí",
 "dez": 7,
-"admissoes": 3,
+"admissoes": 4,
 "desligamentos": 5,
-"saldo": -2,
+"saldo": -1,
 "saldo_ant": -1,
 "adm_ant": 5,
 "desl_ant": 6
@@ -152,42 +152,42 @@
 {
 "municipio": "Uruguaiana",
 "dez": 866,
-"admissoes": 352,
-"desligamentos": 389,
-"saldo": -37,
-"saldo_ant": 94,
-"adm_ant": 469,
-"desl_ant": 375
+"admissoes": 380,
+"desligamentos": 411,
+"saldo": -31,
+"saldo_ant": 102,
+"adm_ant": 516,
+"desl_ant": 414
 },
 {
 "municipio": "Itaqui",
 "dez": 200,
-"admissoes": 83,
-"desligamentos": 91,
-"saldo": -8,
+"admissoes": 93,
+"desligamentos": 98,
+"saldo": -5,
 "saldo_ant": 11,
-"adm_ant": 94,
-"desl_ant": 83
+"adm_ant": 99,
+"desl_ant": 88
 },
 {
 "municipio": "São Borja",
 "dez": 457,
-"admissoes": 260,
-"desligamentos": 274,
+"admissoes": 284,
+"desligamentos": 298,
 "saldo": -14,
-"saldo_ant": 30,
-"adm_ant": 333,
-"desl_ant": 303
+"saldo_ant": 38,
+"adm_ant": 373,
+"desl_ant": 335
 },
 {
 "municipio": "Jaguarão",
 "dez": 255,
-"admissoes": 121,
-"desligamentos": 90,
-"saldo": 31,
-"saldo_ant": 18,
-"adm_ant": 120,
-"desl_ant": 102
+"admissoes": 137,
+"desligamentos": 101,
+"saldo": 36,
+"saldo_ant": 17,
+"adm_ant": 130,
+"desl_ant": 113
 },
 {
 "municipio": "Santa Margarida do Sul",
@@ -213,10 +213,10 @@
 "municipio": "Piratini",
 "dez": 35,
 "admissoes": 7,
-"desligamentos": 9,
-"saldo": -2,
-"saldo_ant": 4,
+"desligamentos": 10,
+"saldo": -3,
+"saldo_ant": 3,
 "adm_ant": 15,
-"desl_ant": 11
+"desl_ant": 12
 }
 ]
